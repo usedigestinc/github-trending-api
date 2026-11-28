@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 28 Nov 2026 08:56:02 GMT",
+  "pubDate": "Sat, 28 Nov 2026 20:56:39 GMT",
   "items": [
     {
       "title": "pbakaus/impeccable",
@@ -10,8 +10,8 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "118,220",
-      "forks": "7,077",
+      "stars": "118,455",
+      "forks": "7,092",
       "addStars": "28,497",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "54,384",
-      "forks": "3,795",
+      "stars": "54,456",
+      "forks": "3,792",
       "addStars": "9,765",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,806",
-      "forks": "516",
+      "stars": "12,817",
+      "forks": "514",
       "addStars": "3,323",
       "contributors": [
         {
@@ -101,8 +101,8 @@
       "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "95,878",
-      "forks": "11,898",
+      "stars": "95,906",
+      "forks": "11,899",
       "addStars": "4,090",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "40,565",
-      "forks": "3,831",
+      "stars": "40,629",
+      "forks": "3,837",
       "addStars": "5,727",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,488",
-      "forks": "1,141",
+      "stars": "6,493",
+      "forks": "1,143",
       "addStars": "803",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,162",
-      "forks": "2,043",
+      "stars": "27,227",
+      "forks": "2,044",
       "addStars": "25,411",
       "contributors": [
         {
@@ -229,8 +229,8 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,483",
-      "forks": "2,819",
+      "stars": "51,477",
+      "forks": "2,825",
       "addStars": "2,227",
       "contributors": [
         {
@@ -261,8 +261,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "105,384",
-      "forks": "13,681",
+      "stars": "105,408",
+      "forks": "13,682",
       "addStars": "5,540",
       "contributors": [
         {
@@ -293,8 +293,8 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,424",
-      "forks": "1,375",
+      "stars": "22,527",
+      "forks": "1,376",
       "addStars": "7,954",
       "contributors": [
         {
@@ -330,8 +330,8 @@
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,575",
-      "forks": "621",
+      "stars": "6,591",
+      "forks": "622",
       "addStars": "1,503",
       "contributors": [
         {
@@ -367,8 +367,8 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,334",
-      "forks": "346",
+      "stars": "3,336",
+      "forks": "347",
       "addStars": "1,544",
       "contributors": [
         {
@@ -399,8 +399,8 @@
       "description": "The open-source CapCut alternative.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,572",
-      "forks": "2,784",
+      "stars": "22,824",
+      "forks": "2,816",
       "addStars": "10,491",
       "contributors": [
         {
@@ -436,8 +436,8 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,222",
-      "forks": "544",
+      "stars": "5,262",
+      "forks": "553",
       "addStars": "2,967",
       "contributors": [
         {
@@ -468,8 +468,8 @@
       "description": "Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,239",
-      "forks": "538",
+      "stars": "4,243",
+      "forks": "540",
       "addStars": "693",
       "contributors": [
         {
@@ -505,8 +505,8 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "113,207",
-      "forks": "4,238",
+      "stars": "113,222",
+      "forks": "4,240",
       "addStars": "1,808",
       "contributors": [
         {
@@ -537,8 +537,8 @@
       "description": "A modern runtime for JavaScript and TypeScript.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "108,947",
-      "forks": "6,665",
+      "stars": "108,955",
+      "forks": "6,660",
       "addStars": "1,107",
       "contributors": [
         {
@@ -574,8 +574,8 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "96,978",
-      "forks": "5,229",
+      "stars": "96,996",
+      "forks": "5,233",
       "addStars": "1,020",
       "contributors": [
         {
@@ -606,8 +606,8 @@
       "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "16,540",
-      "forks": "1,271",
+      "stars": "16,555",
+      "forks": "1,269",
       "addStars": "2,585",
       "contributors": [
         {
@@ -643,8 +643,8 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,714",
-      "forks": "2,455",
+      "stars": "25,736",
+      "forks": "2,457",
       "addStars": "1,846",
       "contributors": [
         {
@@ -680,8 +680,8 @@
       "description": "The Rust package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,808",
-      "forks": "3,285",
+      "stars": "15,817",
+      "forks": "3,300",
       "addStars": "203",
       "contributors": [
         {

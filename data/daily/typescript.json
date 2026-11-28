@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 28 Nov 2026 08:56:02 GMT",
+  "pubDate": "Sat, 28 Nov 2026 20:56:39 GMT",
   "items": [
     {
       "title": "cursor/plugins",
@@ -10,9 +10,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "20,074",
-      "forks": "2,249",
-      "addStars": "243",
+      "stars": "20,161",
+      "forks": "2,295",
+      "addStars": "214",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "211,891",
-      "forks": "11,158",
-      "addStars": "822",
+      "stars": "212,208",
+      "forks": "11,209",
+      "addStars": "717",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,684",
-      "forks": "1,638",
-      "addStars": "311",
+      "stars": "13,859",
+      "forks": "1,681",
+      "addStars": "293",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "79,606",
-      "forks": "5,856",
-      "addStars": "474",
+      "stars": "79,849",
+      "forks": "5,902",
+      "addStars": "495",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25152247?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSL https://bend-lang.com/install.sh | sh",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "25,999",
-      "forks": "828",
-      "addStars": "58",
+      "stars": "26,010",
+      "forks": "829",
+      "addStars": "41",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13090166?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "58,617",
-      "forks": "5,917",
-      "addStars": "55",
+      "stars": "58,605",
+      "forks": "5,911",
+      "addStars": "40",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1297371?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,866",
-      "forks": "3,151",
-      "addStars": "26",
+      "stars": "29,876",
+      "forks": "3,152",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2359375?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,707",
-      "forks": "1,900",
-      "addStars": "63",
+      "stars": "3,730",
+      "forks": "1,908",
+      "addStars": "85",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5895871?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "The open alternative to Salesforce, designed for AI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "61,583",
-      "forks": "10,213",
-      "addStars": "46",
+      "stars": "61,605",
+      "forks": "10,218",
+      "addStars": "60",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/12035771?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Email for professionals and teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,797",
-      "forks": "1,404",
-      "addStars": "41",
+      "stars": "7,867",
+      "forks": "1,421",
+      "addStars": "57",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8464869?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "78,991",
-      "forks": "5,269",
-      "addStars": "114",
+      "stars": "79,050",
+      "forks": "5,273",
+      "addStars": "163",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18431132?s=40&v=4",
@@ -392,9 +392,9 @@
       "description": "WebGL2 powered visualization framework",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,833",
-      "forks": "2,311",
-      "addStars": "2",
+      "stars": "14,839",
+      "forks": "2,312",
+      "addStars": "3",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2059298?s=40&v=4",
@@ -429,9 +429,9 @@
       "description": "Spec-driven development (SDD) for AI coding assistants.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "75,924",
-      "forks": "5,207",
-      "addStars": "92",
+      "stars": "75,938",
+      "forks": "5,208",
+      "addStars": "74",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30385142?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "36,991",
-      "forks": "1,216",
-      "addStars": "17",
+      "stars": "37,005",
+      "forks": "1,220",
+      "addStars": "24",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2768267?s=40&v=4",
@@ -488,8 +488,8 @@
       "description": "Open-source document signature platform. Not affiliated with DocuSign.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,608",
-      "forks": "772",
+      "stars": "3,687",
+      "forks": "788",
       "addStars": "197",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,729",
-      "forks": "368",
+      "stars": "2,739",
+      "forks": "369",
       "addStars": "29",
       "contributors": [
         {
@@ -557,9 +557,9 @@
       "description": "The open source coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "229,681",
-      "forks": "31,283",
-      "addStars": "277",
+      "stars": "229,786",
+      "forks": "31,296",
+      "addStars": "249",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63023139?s=40&v=4",
@@ -589,9 +589,9 @@
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,411",
-      "forks": "16,074",
-      "addStars": "235",
+      "stars": "124,504",
+      "forks": "16,089",
+      "addStars": "234",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/514052?s=40&v=4",

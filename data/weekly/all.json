@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 28 Nov 2026 08:56:02 GMT",
+  "pubDate": "Sat, 28 Nov 2026 20:56:39 GMT",
   "items": [
     {
       "title": "backnotprop/plannotator",
@@ -10,7 +10,7 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,471",
+      "stars": "15,540",
       "forks": "1,479",
       "addStars": "1,596",
       "contributors": [
@@ -47,8 +47,8 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,683",
-      "forks": "1,638",
+      "stars": "13,859",
+      "forks": "1,681",
       "addStars": "2,616",
       "contributors": [
         {
@@ -84,7 +84,7 @@
       "description": "Keep your coding agent up to date with the latest web best practices",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,519",
+      "stars": "11,600",
       "forks": "850",
       "addStars": "2,008",
       "contributors": [
@@ -116,8 +116,8 @@
       "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,513",
-      "forks": "680",
+      "stars": "4,796",
+      "forks": "720",
       "addStars": "1,424",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "56,979",
-      "forks": "4,710",
+      "stars": "57,055",
+      "forks": "4,719",
       "addStars": "2,335",
       "contributors": [
         {
@@ -190,8 +190,8 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "76,515",
-      "forks": "6,813",
+      "stars": "76,784",
+      "forks": "6,859",
       "addStars": "5,072",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "59,662",
-      "forks": "4,850",
+      "stars": "59,707",
+      "forks": "4,851",
       "addStars": "1,150",
       "contributors": [
         {
@@ -254,7 +254,7 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,771",
+      "stars": "8,827",
       "forks": "1,577",
       "addStars": "1,332",
       "contributors": [
@@ -286,8 +286,8 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,989",
-      "forks": "2,194",
+      "stars": "22,053",
+      "forks": "2,193",
       "addStars": "1,185",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,573",
-      "forks": "2,619",
+      "stars": "33,675",
+      "forks": "2,628",
       "addStars": "2,306",
       "contributors": [
         {
@@ -355,7 +355,7 @@
       "description": "Enable Hermès Watch Faces on any Apple Watch devices",
       "language": "Objective-C",
       "languageColor": "#438eff",
-      "stars": "2,593",
+      "stars": "2,603",
       "forks": "207",
       "addStars": "296",
       "contributors": [
@@ -392,8 +392,8 @@
       "description": "The personal finance app for everyone (by everyone)",
       "language": "Ruby",
       "languageColor": "#701516",
-      "stars": "18,257",
-      "forks": "1,592",
+      "stars": "18,316",
+      "forks": "1,601",
       "addStars": "1,375",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "54,439",
-      "forks": "3,873",
+      "stars": "54,573",
+      "forks": "3,881",
       "addStars": "950",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "32,088",
-      "forks": "2,887",
+      "stars": "32,066",
+      "forks": "2,865",
       "addStars": "1,280",
       "contributors": [
         {
@@ -498,8 +498,8 @@
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,074",
-      "forks": "997",
+      "stars": "12,255",
+      "forks": "1,016",
       "addStars": "3,169",
       "contributors": [
         {
