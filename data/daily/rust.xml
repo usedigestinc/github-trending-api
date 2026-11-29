@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Rust Languages in GitHub</description>
-    <pubDate>Sat, 28 Nov 2026 20:56:39 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 08:48:01 GMT</pubDate>
     <item>
       <title>janhq/jan</title>
       <link>https://github.com/janhq/jan</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/janhq/jan</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>46,262</stars>
-      <forks>3,286</forks>
+      <stars>46,274</stars>
+      <forks>3,289</forks>
       <addStars>28</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/malisper/pgrust</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,233</stars>
-      <forks>252</forks>
+      <stars>6,272</stars>
+      <forks>254</forks>
       <addStars>98</addStars>
       <contributors>
         <contributor>
@@ -72,9 +72,9 @@
       <guid>https://github.com/pola-rs/polars</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>40,565</stars>
-      <forks>3,275</forks>
-      <addStars>23</addStars>
+      <stars>40,577</stars>
+      <forks>3,278</forks>
+      <addStars>24</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/3023000?s=40&amp;v=4</avatar>
@@ -82,14 +82,14 @@
           <url>https://github.com/ritchie46</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2613171?s=40&amp;v=4</avatar>
-          <name>alexander-beedie</name>
-          <url>https://github.com/alexander-beedie</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/202547?s=40&amp;v=4</avatar>
           <name>orlp</name>
           <url>https://github.com/orlp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2613171?s=40&amp;v=4</avatar>
+          <name>alexander-beedie</name>
+          <url>https://github.com/alexander-beedie</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/93244543?s=40&amp;v=4</avatar>
@@ -110,9 +110,9 @@
       <guid>https://github.com/t8y2/dbx</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>31,766</stars>
-      <forks>2,892</forks>
-      <addStars>77</addStars>
+      <stars>31,798</stars>
+      <forks>2,895</forks>
+      <addStars>76</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4</avatar>
@@ -143,8 +143,8 @@
       <guid>https://github.com/juspay/hyperswitch</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>45,939</stars>
-      <forks>6,708</forks>
+      <stars>45,938</stars>
+      <forks>6,709</forks>
       <addStars>18</addStars>
       <contributors>
         <contributor>
@@ -171,8 +171,8 @@
       <guid>https://github.com/lbjlaq/Antigravity-Manager</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>34,447</stars>
-      <forks>3,617</forks>
+      <stars>34,498</stars>
+      <forks>3,620</forks>
       <addStars>114</addStars>
       <contributors>
         <contributor>
@@ -209,8 +209,8 @@
       <guid>https://github.com/SaladDay/cc-switch-cli</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,602</stars>
-      <forks>403</forks>
+      <stars>5,605</stars>
+      <forks>431</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>
@@ -247,8 +247,8 @@
       <guid>https://github.com/0xPlaygrounds/rig</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,306</stars>
-      <forks>1,036</forks>
+      <stars>9,308</stars>
+      <forks>1,037</forks>
       <addStars>16</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/rtk-ai/rtk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>88,106</stars>
-      <forks>5,666</forks>
+      <stars>88,160</stars>
+      <forks>5,671</forks>
       <addStars>99</addStars>
       <contributors>
         <contributor>
@@ -295,14 +295,14 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/43991222?s=40&amp;v=4</avatar>
-          <name>aeppling</name>
-          <url>https://github.com/aeppling</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/60970?s=40&amp;v=4</avatar>
           <name>KuSh</name>
           <url>https://github.com/KuSh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/43991222?s=40&amp;v=4</avatar>
+          <name>aeppling</name>
+          <url>https://github.com/aeppling</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/52030887?s=40&amp;v=4</avatar>
@@ -323,9 +323,9 @@
       <guid>https://github.com/rustdesk/rustdesk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>131,933</stars>
-      <forks>21,372</forks>
-      <addStars>132</addStars>
+      <stars>131,996</stars>
+      <forks>21,393</forks>
+      <addStars>130</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/71636191?s=40&amp;v=4</avatar>
@@ -361,7 +361,7 @@
       <guid>https://github.com/perspective-dev/perspective</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>11,856</stars>
+      <stars>11,867</stars>
       <forks>1,388</forks>
       <addStars>28</addStars>
       <contributors>
@@ -399,8 +399,8 @@
       <guid>https://github.com/louis-e/arnis</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>18,882</stars>
-      <forks>1,596</forks>
+      <stars>18,888</stars>
+      <forks>1,595</forks>
       <addStars>16</addStars>
       <contributors>
         <contributor>
@@ -432,8 +432,8 @@
       <guid>https://github.com/wealthfolio/wealthfolio</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,822</stars>
-      <forks>857</forks>
+      <stars>9,825</stars>
+      <forks>858</forks>
       <addStars>21</addStars>
       <contributors>
         <contributor>
@@ -470,7 +470,7 @@
       <guid>https://github.com/ruffle-rs/ruffle</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>18,982</stars>
+      <stars>18,986</stars>
       <forks>1,208</forks>
       <addStars>16</addStars>
       <contributors>

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 28 Nov 2026 20:56:39 GMT",
+  "pubDate": "Sun, 29 Nov 2026 08:48:01 GMT",
   "items": [
     {
       "title": "janhq/jan",
@@ -10,8 +10,8 @@
       "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "46,262",
-      "forks": "3,286",
+      "stars": "46,274",
+      "forks": "3,289",
       "addStars": "28",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,233",
-      "forks": "252",
+      "stars": "6,272",
+      "forks": "254",
       "addStars": "98",
       "contributors": [
         {
@@ -69,9 +69,9 @@
       "description": "Extremely fast Query Engine for DataFrames, written in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "40,565",
-      "forks": "3,275",
-      "addStars": "23",
+      "stars": "40,577",
+      "forks": "3,278",
+      "addStars": "24",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3023000?s=40&v=4",
@@ -79,14 +79,14 @@
           "url": "https://github.com/ritchie46"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2613171?s=40&v=4",
-          "name": "alexander-beedie",
-          "url": "https://github.com/alexander-beedie"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/202547?s=40&v=4",
           "name": "orlp",
           "url": "https://github.com/orlp"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2613171?s=40&v=4",
+          "name": "alexander-beedie",
+          "url": "https://github.com/alexander-beedie"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/93244543?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "31,766",
-      "forks": "2,892",
-      "addStars": "77",
+      "stars": "31,798",
+      "forks": "2,895",
+      "addStars": "76",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/77960507?s=40&v=4",
@@ -138,8 +138,8 @@
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "45,939",
-      "forks": "6,708",
+      "stars": "45,938",
+      "forks": "6,709",
       "addStars": "18",
       "contributors": [
         {
@@ -165,8 +165,8 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,447",
-      "forks": "3,617",
+      "stars": "34,498",
+      "forks": "3,620",
       "addStars": "114",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,602",
-      "forks": "403",
+      "stars": "5,605",
+      "forks": "431",
       "addStars": "8",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,306",
-      "forks": "1,036",
+      "stars": "9,308",
+      "forks": "1,037",
       "addStars": "16",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "88,106",
-      "forks": "5,666",
+      "stars": "88,160",
+      "forks": "5,671",
       "addStars": "99",
       "contributors": [
         {
@@ -286,14 +286,14 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43991222?s=40&v=4",
-          "name": "aeppling",
-          "url": "https://github.com/aeppling"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/60970?s=40&v=4",
           "name": "KuSh",
           "url": "https://github.com/KuSh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43991222?s=40&v=4",
+          "name": "aeppling",
+          "url": "https://github.com/aeppling"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/52030887?s=40&v=4",
@@ -313,9 +313,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "131,933",
-      "forks": "21,372",
-      "addStars": "132",
+      "stars": "131,996",
+      "forks": "21,393",
+      "addStars": "130",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -350,7 +350,7 @@
       "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,856",
+      "stars": "11,867",
       "forks": "1,388",
       "addStars": "28",
       "contributors": [
@@ -387,8 +387,8 @@
       "description": "Generate any location from the real world in Minecraft with a high level of detail.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "18,882",
-      "forks": "1,596",
+      "stars": "18,888",
+      "forks": "1,595",
       "addStars": "16",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,822",
-      "forks": "857",
+      "stars": "9,825",
+      "forks": "858",
       "addStars": "21",
       "contributors": [
         {
@@ -456,7 +456,7 @@
       "description": "A Flash Player emulator written in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "18,982",
+      "stars": "18,986",
       "forks": "1,208",
       "addStars": "16",
       "contributors": [
