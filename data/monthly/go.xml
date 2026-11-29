@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Go Languages in GitHub</description>
-    <pubDate>Sun, 29 Nov 2026 08:48:01 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 21:18:47 GMT</pubDate>
     <item>
       <title>yetone/magpie</title>
       <link>https://github.com/yetone/magpie</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/yetone/magpie</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>43,036</stars>
-      <forks>3,953</forks>
+      <stars>43,213</stars>
+      <forks>3,964</forks>
       <addStars>18,815</addStars>
       <contributors>
         <contributor>
@@ -26,6 +26,11 @@
           <url>https://github.com/ggbdpq</url>
         </contributor>
         <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/86464031?s=40&amp;v=4</avatar>
+          <name>qq01-hub</name>
+          <url>https://github.com/qq01-hub</url>
+        </contributor>
+        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/71250493?s=40&amp;v=4</avatar>
           <name>yinwu01</name>
           <url>https://github.com/yinwu01</url>
@@ -34,11 +39,6 @@
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5812318?s=40&amp;v=4</avatar>
-          <name>waitingsnow</name>
-          <url>https://github.com/waitingsnow</url>
         </contributor>
       </contributors>
     </item>
@@ -49,8 +49,8 @@
       <guid>https://github.com/egoist/mygo</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>7,130</stars>
-      <forks>462</forks>
+      <stars>7,167</stars>
+      <forks>464</forks>
       <addStars>3,601</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>188,446</stars>
-      <forks>19,271</forks>
+      <stars>188,521</stars>
+      <forks>19,283</forks>
       <addStars>4,240</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/prometheus/prometheus</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>68,017</stars>
-      <forks>11,062</forks>
+      <stars>68,034</stars>
+      <forks>11,069</forks>
       <addStars>1,583</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/docker/compose</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>39,062</stars>
-      <forks>6,084</forks>
+      <stars>39,083</stars>
+      <forks>6,096</forks>
       <addStars>1,587</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/getarcaneapp/arcane</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>10,690</stars>
-      <forks>602</forks>
+      <stars>10,711</stars>
+      <forks>604</forks>
       <addStars>2,618</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>39,869</stars>
-      <forks>967</forks>
+      <stars>39,884</stars>
+      <forks>970</forks>
       <addStars>1,096</addStars>
       <contributors>
         <contributor>
@@ -252,7 +252,7 @@
       <guid>https://github.com/strelov1/freehire</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,791</stars>
+      <stars>3,794</stars>
       <forks>410</forks>
       <addStars>750</addStars>
       <contributors>
@@ -280,8 +280,8 @@
       <guid>https://github.com/moby/moby</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>72,330</stars>
-      <forks>19,394</forks>
+      <stars>72,332</stars>
+      <forks>19,407</forks>
       <addStars>451</addStars>
       <contributors>
         <contributor>
@@ -318,7 +318,7 @@
       <guid>https://github.com/netbirdio/netbird</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>31,369</stars>
+      <stars>31,384</stars>
       <forks>1,893</forks>
       <addStars>1,129</addStars>
       <contributors>
@@ -356,8 +356,8 @@
       <guid>https://github.com/argoproj/argo-cd</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>24,713</stars>
-      <forks>8,127</forks>
+      <stars>24,719</stars>
+      <forks>8,128</forks>
       <addStars>260</addStars>
       <contributors>
         <contributor>
@@ -389,8 +389,8 @@
       <guid>https://github.com/cli/cli</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>47,315</stars>
-      <forks>9,521</forks>
+      <stars>47,335</stars>
+      <forks>9,528</forks>
       <addStars>645</addStars>
       <contributors>
         <contributor>
@@ -427,8 +427,8 @@
       <guid>https://github.com/infiniflow/ragflow</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>94,889</stars>
-      <forks>11,432</forks>
+      <stars>94,901</stars>
+      <forks>11,436</forks>
       <addStars>2,058</addStars>
       <contributors>
         <contributor>
@@ -465,7 +465,7 @@
       <guid>https://github.com/opensandbox-group/OpenSandbox</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>18,004</stars>
+      <stars>18,010</stars>
       <forks>1,747</forks>
       <addStars>1,806</addStars>
       <contributors>
@@ -503,8 +503,8 @@
       <guid>https://github.com/gosom/google-maps-scraper</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>8,477</stars>
-      <forks>1,349</forks>
+      <stars>8,494</stars>
+      <forks>1,355</forks>
       <addStars>1,534</addStars>
       <contributors>
         <contributor>
@@ -541,8 +541,8 @@
       <guid>https://github.com/go-gitea/gitea</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>59,350</stars>
-      <forks>7,448</forks>
+      <stars>59,358</stars>
+      <forks>7,452</forks>
       <addStars>739</addStars>
       <contributors>
         <contributor>
@@ -579,8 +579,8 @@
       <guid>https://github.com/multica-ai/multica</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>58,318</stars>
-      <forks>7,676</forks>
+      <stars>58,367</stars>
+      <forks>7,680</forks>
       <addStars>4,375</addStars>
       <contributors>
         <contributor>
@@ -617,8 +617,8 @@
       <guid>https://github.com/rclone/rclone</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>61,364</stars>
-      <forks>5,767</forks>
+      <stars>61,376</stars>
+      <forks>5,775</forks>
       <addStars>869</addStars>
       <contributors>
         <contributor>
@@ -655,8 +655,8 @@
       <guid>https://github.com/google/osv-scanner</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>11,654</stars>
-      <forks>876</forks>
+      <stars>11,655</stars>
+      <forks>879</forks>
       <addStars>364</addStars>
       <contributors>
         <contributor>
@@ -693,8 +693,8 @@
       <guid>https://github.com/etcd-io/etcd</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>52,673</stars>
-      <forks>10,639</forks>
+      <stars>52,675</stars>
+      <forks>10,643</forks>
       <addStars>504</addStars>
       <contributors>
         <contributor>
@@ -731,8 +731,8 @@
       <guid>https://github.com/tailscale/tailscale</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>39,835</stars>
-      <forks>3,576</forks>
+      <stars>39,866</stars>
+      <forks>3,581</forks>
       <addStars>1,670</addStars>
       <contributors>
         <contributor>
@@ -769,8 +769,8 @@
       <guid>https://github.com/VictoriaMetrics/VictoriaMetrics</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>18,237</stars>
-      <forks>1,817</forks>
+      <stars>18,244</stars>
+      <forks>1,820</forks>
       <addStars>334</addStars>
       <contributors>
         <contributor>

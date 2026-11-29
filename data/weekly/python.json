@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 29 Nov 2026 08:48:01 GMT",
+  "pubDate": "Sun, 29 Nov 2026 21:18:47 GMT",
   "items": [
     {
       "title": "mvanhorn/last30days-skill",
@@ -10,8 +10,8 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,025",
-      "forks": "6,901",
+      "stars": "77,391",
+      "forks": "6,947",
       "addStars": "5,043",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,883",
-      "forks": "1,580",
+      "stars": "9,010",
+      "forks": "1,594",
       "addStars": "1,279",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,417",
-      "forks": "1,025",
+      "stars": "12,604",
+      "forks": "1,036",
       "addStars": "3,065",
       "contributors": [
         {
@@ -101,8 +101,8 @@
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,247",
-      "forks": "58,998",
+      "stars": "75,341",
+      "forks": "59,053",
       "addStars": "1,608",
       "contributors": [
         {
@@ -138,7 +138,7 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "19,657",
+      "stars": "19,678",
       "forks": "2,819",
       "addStars": "148",
       "contributors": [
@@ -175,8 +175,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "202,060",
-      "forks": "23,644",
+      "stars": "202,287",
+      "forks": "23,663",
       "addStars": "3,625",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "72,681",
-      "forks": "9,561",
+      "stars": "72,940",
+      "forks": "9,612",
       "addStars": "4,565",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "An open-source OpusClip alternative",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,307",
-      "forks": "1,017",
+      "stars": "4,320",
+      "forks": "1,021",
       "addStars": "343",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "34,267",
-      "forks": "4,155",
+      "stars": "34,279",
+      "forks": "4,157",
       "addStars": "212",
       "contributors": [
         {
@@ -308,8 +308,8 @@
       "description": "Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web UI.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,176",
-      "forks": "1,149",
+      "stars": "5,190",
+      "forks": "1,152",
       "addStars": "162",
       "contributors": [
         {
@@ -340,8 +340,8 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,412",
-      "forks": "3,369",
+      "stars": "41,431",
+      "forks": "3,373",
       "addStars": "293",
       "contributors": [
         {
@@ -367,8 +367,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,694",
-      "forks": "2,875",
+      "stars": "28,431",
+      "forks": "2,937",
       "addStars": "11,632",
       "contributors": [
         {
@@ -399,8 +399,8 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "80,544",
-      "forks": "9,957",
+      "stars": "80,602",
+      "forks": "9,966",
       "addStars": "567",
       "contributors": [
         {
@@ -436,8 +436,8 @@
       "description": "🦔 PostHog is the leading platform for building self-driving products. Our developer tools – AI observability, analytics, session replay, flags, experiments, error tracking, logs, and more – capture all the context agents need to diagnose problems, uncover opportunities, and ship fixes. Steer it all from Slack, web, desktop, or the MCP.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,232",
-      "forks": "3,753",
+      "stars": "41,239",
+      "forks": "3,756",
       "addStars": "242",
       "contributors": [
         {
@@ -463,8 +463,8 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,322",
-      "forks": "2,610",
+      "stars": "18,593",
+      "forks": "2,664",
       "addStars": "5,360",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sun, 29 Nov 2026 08:48:01 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 21:18:47 GMT</pubDate>
     <item>
       <title>affaan-m/ECC</title>
       <link>https://github.com/affaan-m/ECC</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/affaan-m/ECC</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>312,646</stars>
-      <forks>45,913</forks>
-      <addStars>700</addStars>
+      <stars>312,922</stars>
+      <forks>45,959</forks>
+      <addStars>572</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/124439313?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/sveltejs/svelte</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>89,945</stars>
-      <forks>6,003</forks>
-      <addStars>95</addStars>
+      <stars>89,976</stars>
+      <forks>6,004</forks>
+      <addStars>117</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1162160?s=40&amp;v=4</avatar>
@@ -77,9 +77,9 @@
       <guid>https://github.com/wonderwhy-er/DesktopCommanderMCP</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>10,462</stars>
+      <stars>10,469</stars>
       <forks>1,318</forks>
-      <addStars>11</addStars>
+      <addStars>18</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/70798?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/vercel-labs/agent-skills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>35,113</stars>
-      <forks>3,065</forks>
-      <addStars>61</addStars>
+      <stars>35,162</stars>
+      <forks>3,069</forks>
+      <addStars>69</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/66901228?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/michael-denyer/pstack-claude</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>4,993</stars>
-      <forks>468</forks>
-      <addStars>31</addStars>
+      <stars>5,005</stars>
+      <forks>473</forks>
+      <addStars>25</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/97485362?s=40&amp;v=4</avatar>
@@ -188,7 +188,7 @@
       <languageColor>#f1e05a</languageColor>
       <stars>1,344</stars>
       <forks>209</forks>
-      <addStars>3</addStars>
+      <addStars>0</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/383994?s=40&amp;v=4</avatar>
@@ -224,9 +224,9 @@
       <guid>https://github.com/babygoton/WorkDaddy</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>3,563</stars>
+      <stars>3,571</stars>
       <forks>392</forks>
-      <addStars>24</addStars>
+      <addStars>19</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/29622572?s=40&amp;v=4</avatar>
@@ -262,9 +262,9 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>201,014</stars>
-      <forks>11,449</forks>
-      <addStars>817</addStars>
+      <stars>201,373</stars>
+      <forks>11,477</forks>
+      <addStars>634</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/137048761?s=40&amp;v=4</avatar>
@@ -300,9 +300,9 @@
       <guid>https://github.com/openai/codex-plugin-cc</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>35,516</stars>
-      <forks>2,480</forks>
-      <addStars>26</addStars>
+      <stars>35,529</stars>
+      <forks>2,483</forks>
+      <addStars>22</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/200841172?s=40&amp;v=4</avatar>
@@ -332,53 +332,15 @@
       </contributors>
     </item>
     <item>
-      <title>HaD0Yun/CozyClay</title>
-      <link>https://github.com/HaD0Yun/CozyClay</link>
-      <description>Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model.</description>
-      <guid>https://github.com/HaD0Yun/CozyClay</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>1,846</stars>
-      <forks>212</forks>
-      <addStars>31</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/102889891?s=40&amp;v=4</avatar>
-          <name>HaD0Yun</name>
-          <url>https://github.com/HaD0Yun</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/238992291?s=40&amp;v=4</avatar>
-          <name>sisyphus-dev-ai</name>
-          <url>https://github.com/sisyphus-dev-ai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/86390053?s=40&amp;v=4</avatar>
-          <name>Eastsidegunn</name>
-          <url>https://github.com/Eastsidegunn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/69761728?s=40&amp;v=4</avatar>
-          <name>jeongpiano</name>
-          <url>https://github.com/jeongpiano</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>jquery/jquery</title>
       <link>https://github.com/jquery/jquery</link>
       <description>jQuery JavaScript Library</description>
       <guid>https://github.com/jquery/jquery</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>60,059</stars>
-      <forks>20,634</forks>
-      <addStars>14</addStars>
+      <stars>60,074</stars>
+      <forks>20,635</forks>
+      <addStars>26</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1615?s=40&amp;v=4</avatar>

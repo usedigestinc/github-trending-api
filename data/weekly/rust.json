@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 29 Nov 2026 08:48:01 GMT",
+  "pubDate": "Sun, 29 Nov 2026 21:18:47 GMT",
   "items": [
     {
       "title": "vercel-labs/agent-browser",
@@ -10,8 +10,8 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "54,542",
-      "forks": "3,799",
+      "stars": "54,626",
+      "forks": "3,807",
       "addStars": "1,290",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "A hive mind communication platform",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,832",
-      "forks": "4,972",
+      "stars": "37,839",
+      "forks": "4,970",
       "addStars": "196",
       "contributors": [
         {
@@ -79,7 +79,7 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,342",
+      "stars": "3,353",
       "forks": "347",
       "addStars": "174",
       "contributors": [
@@ -111,8 +111,8 @@
       "description": "A WiFi security auditing software",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,223",
-      "forks": "1,153",
+      "stars": "7,241",
+      "forks": "1,154",
       "addStars": "385",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,301",
-      "forks": "558",
+      "stars": "5,335",
+      "forks": "564",
       "addStars": "400",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,626",
-      "forks": "1,699",
+      "stars": "36,644",
+      "forks": "1,701",
       "addStars": "281",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,904",
-      "forks": "215",
+      "stars": "1,922",
+      "forks": "219",
       "addStars": "231",
       "contributors": [
         {

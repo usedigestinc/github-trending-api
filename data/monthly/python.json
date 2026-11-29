@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 29 Nov 2026 08:48:01 GMT",
+  "pubDate": "Sun, 29 Nov 2026 21:18:47 GMT",
   "items": [
     {
       "title": "anthropics/skills",
@@ -10,8 +10,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "202,060",
-      "forks": "23,644",
+      "stars": "202,287",
+      "forks": "23,663",
       "addStars": "17,984",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,210",
-      "forks": "1,685",
+      "stars": "10,364",
+      "forks": "1,704",
       "addStars": "6,628",
       "contributors": [
         {
@@ -69,8 +69,8 @@
       "description": "DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "64,119",
-      "forks": "7,737",
+      "stars": "64,261",
+      "forks": "7,750",
       "addStars": "17,009",
       "contributors": [
         {
@@ -101,8 +101,8 @@
       "description": "Hunt down social media accounts by username across social networks",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "119,042",
-      "forks": "13,578",
+      "stars": "119,226",
+      "forks": "13,598",
       "addStars": "24,113",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,155",
-      "forks": "4,000",
+      "stars": "33,287",
+      "forks": "4,015",
       "addStars": "10,084",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,694",
-      "forks": "2,875",
+      "stars": "28,431",
+      "forks": "2,937",
       "addStars": "21,662",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,417",
-      "forks": "1,025",
+      "stars": "12,604",
+      "forks": "1,036",
       "addStars": "9,025",
       "contributors": [
         {
@@ -229,8 +229,8 @@
       "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "37,284",
-      "forks": "4,148",
+      "stars": "37,332",
+      "forks": "4,154",
       "addStars": "3,768",
       "contributors": [
         {
@@ -261,8 +261,8 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,074",
-      "forks": "23,744",
+      "stars": "124,123",
+      "forks": "23,752",
       "addStars": "6,704",
       "contributors": [
         {
@@ -298,8 +298,8 @@
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "28,111",
-      "forks": "2,526",
+      "stars": "28,183",
+      "forks": "2,533",
       "addStars": "5,138",
       "contributors": [
         {
@@ -330,8 +330,8 @@
       "description": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ and follow here for daily tips and tricks: https://x.com/Scrapling_dev",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "106,924",
-      "forks": "11,240",
+      "stars": "107,048",
+      "forks": "11,256",
       "addStars": "17,022",
       "contributors": [
         {
@@ -367,8 +367,8 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,025",
-      "forks": "6,901",
+      "stars": "77,391",
+      "forks": "6,947",
       "addStars": "11,241",
       "contributors": [
         {
@@ -399,8 +399,8 @@
       "description": "AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,703",
-      "forks": "3,699",
+      "stars": "47,725",
+      "forks": "3,701",
       "addStars": "3,508",
       "contributors": [
         {
@@ -436,7 +436,7 @@
       "description": "🚀 PR Agent: The Original Open-Source PR Reviewer. This project is not the Qodo free tier.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,752",
+      "stars": "16,757",
       "forks": "2,265",
       "addStars": "3,150",
       "contributors": [
@@ -468,8 +468,8 @@
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "146,344",
-      "forks": "23,604",
+      "stars": "146,543",
+      "forks": "23,641",
       "addStars": "10,707",
       "contributors": [
         {
@@ -505,8 +505,8 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "74,777",
-      "forks": "5,881",
+      "stars": "74,975",
+      "forks": "5,898",
       "addStars": "13,011",
       "contributors": [
         {
@@ -542,8 +542,8 @@
       "description": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "105,056",
-      "forks": "10,427",
+      "stars": "105,083",
+      "forks": "10,438",
       "addStars": "2,435",
       "contributors": [
         {

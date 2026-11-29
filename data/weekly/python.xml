@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Sun, 29 Nov 2026 08:48:01 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 21:18:47 GMT</pubDate>
     <item>
       <title>mvanhorn/last30days-skill</title>
       <link>https://github.com/mvanhorn/last30days-skill</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>77,025</stars>
-      <forks>6,901</forks>
+      <stars>77,391</stars>
+      <forks>6,947</forks>
       <addStars>5,043</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/tradermonty/claude-trading-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,883</stars>
-      <forks>1,580</forks>
+      <stars>9,010</stars>
+      <forks>1,594</forks>
       <addStars>1,279</addStars>
       <contributors>
         <contributor>
@@ -77,8 +77,8 @@
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,417</stars>
-      <forks>1,025</forks>
+      <stars>12,604</stars>
+      <forks>1,036</forks>
       <addStars>3,065</addStars>
       <contributors>
         <contributor>
@@ -105,8 +105,8 @@
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>75,247</stars>
-      <forks>58,998</forks>
+      <stars>75,341</stars>
+      <forks>59,053</forks>
       <addStars>1,608</addStars>
       <contributors>
         <contributor>
@@ -143,7 +143,7 @@
       <guid>https://github.com/andrewyng/openworker</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>19,657</stars>
+      <stars>19,678</stars>
       <forks>2,819</forks>
       <addStars>148</addStars>
       <contributors>
@@ -181,8 +181,8 @@
       <guid>https://github.com/anthropics/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>202,060</stars>
-      <forks>23,644</forks>
+      <stars>202,287</stars>
+      <forks>23,663</forks>
       <addStars>3,625</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>72,681</stars>
-      <forks>9,561</forks>
+      <stars>72,940</stars>
+      <forks>9,612</forks>
       <addStars>4,565</addStars>
       <contributors>
         <contributor>
@@ -257,8 +257,8 @@
       <guid>https://github.com/FujiwaraChoki/supoclip</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>4,307</stars>
-      <forks>1,017</forks>
+      <stars>4,320</stars>
+      <forks>1,021</forks>
       <addStars>343</addStars>
       <contributors>
         <contributor>
@@ -295,8 +295,8 @@
       <guid>https://github.com/davila7/claude-code-templates</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>34,267</stars>
-      <forks>4,155</forks>
+      <stars>34,279</stars>
+      <forks>4,157</forks>
       <addStars>212</addStars>
       <contributors>
         <contributor>
@@ -318,8 +318,8 @@
       <guid>https://github.com/microsoft/PyRIT</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>5,176</stars>
-      <forks>1,149</forks>
+      <stars>5,190</stars>
+      <forks>1,152</forks>
       <addStars>162</addStars>
       <contributors>
         <contributor>
@@ -351,8 +351,8 @@
       <guid>https://github.com/soxoj/maigret</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>41,412</stars>
-      <forks>3,369</forks>
+      <stars>41,431</stars>
+      <forks>3,373</forks>
       <addStars>293</addStars>
       <contributors>
         <contributor>
@@ -379,8 +379,8 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>27,694</stars>
-      <forks>2,875</forks>
+      <stars>28,431</stars>
+      <forks>2,937</forks>
       <addStars>11,632</addStars>
       <contributors>
         <contributor>
@@ -412,8 +412,8 @@
       <guid>https://github.com/ComposioHQ/awesome-claude-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>80,544</stars>
-      <forks>9,957</forks>
+      <stars>80,602</stars>
+      <forks>9,966</forks>
       <addStars>567</addStars>
       <contributors>
         <contributor>
@@ -450,8 +450,8 @@
       <guid>https://github.com/PostHog/posthog</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>41,232</stars>
-      <forks>3,753</forks>
+      <stars>41,239</stars>
+      <forks>3,756</forks>
       <addStars>242</addStars>
       <contributors>
         <contributor>
@@ -478,8 +478,8 @@
       <guid>https://github.com/zhouxiaoka/autoclip</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,322</stars>
-      <forks>2,610</forks>
+      <stars>18,593</stars>
+      <forks>2,664</forks>
       <addStars>5,360</addStars>
       <contributors>
         <contributor>

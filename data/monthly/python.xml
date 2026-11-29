@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Python Languages in GitHub</description>
-    <pubDate>Sun, 29 Nov 2026 08:48:01 GMT</pubDate>
+    <pubDate>Sun, 29 Nov 2026 21:18:47 GMT</pubDate>
     <item>
       <title>anthropics/skills</title>
       <link>https://github.com/anthropics/skills</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/anthropics/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>202,060</stars>
-      <forks>23,644</forks>
+      <stars>202,287</stars>
+      <forks>23,663</forks>
       <addStars>17,984</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/Jakeschincariol/instagram-agent-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,210</stars>
-      <forks>1,685</forks>
+      <stars>10,364</stars>
+      <forks>1,704</forks>
       <addStars>6,628</addStars>
       <contributors>
         <contributor>
@@ -72,8 +72,8 @@
       <guid>https://github.com/HKUDS/DeepTutor</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>64,119</stars>
-      <forks>7,737</forks>
+      <stars>64,261</stars>
+      <forks>7,750</forks>
       <addStars>17,009</addStars>
       <contributors>
         <contributor>
@@ -105,8 +105,8 @@
       <guid>https://github.com/sherlock-project/sherlock</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>119,042</stars>
-      <forks>13,578</forks>
+      <stars>119,226</stars>
+      <forks>13,598</forks>
       <addStars>24,113</addStars>
       <contributors>
         <contributor>
@@ -143,8 +143,8 @@
       <guid>https://github.com/AgriciDaniel/claude-seo</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>33,155</stars>
-      <forks>4,000</forks>
+      <stars>33,287</stars>
+      <forks>4,015</forks>
       <addStars>10,084</addStars>
       <contributors>
         <contributor>
@@ -176,8 +176,8 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>27,694</stars>
-      <forks>2,875</forks>
+      <stars>28,431</stars>
+      <forks>2,937</forks>
       <addStars>21,662</addStars>
       <contributors>
         <contributor>
@@ -209,8 +209,8 @@
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,417</stars>
-      <forks>1,025</forks>
+      <stars>12,604</stars>
+      <forks>1,036</forks>
       <addStars>9,025</addStars>
       <contributors>
         <contributor>
@@ -237,8 +237,8 @@
       <guid>https://github.com/anthropics/knowledge-work-plugins</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>37,284</stars>
-      <forks>4,148</forks>
+      <stars>37,332</stars>
+      <forks>4,154</forks>
       <addStars>3,768</addStars>
       <contributors>
         <contributor>
@@ -270,8 +270,8 @@
       <guid>https://github.com/TauricResearch/TradingAgents</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>124,074</stars>
-      <forks>23,744</forks>
+      <stars>124,123</stars>
+      <forks>23,752</forks>
       <addStars>6,704</addStars>
       <contributors>
         <contributor>
@@ -308,8 +308,8 @@
       <guid>https://github.com/NVIDIA/SkillSpector</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>28,111</stars>
-      <forks>2,526</forks>
+      <stars>28,183</stars>
+      <forks>2,533</forks>
       <addStars>5,138</addStars>
       <contributors>
         <contributor>
@@ -341,8 +341,8 @@
       <guid>https://github.com/D4Vinci/Scrapling</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>106,924</stars>
-      <forks>11,240</forks>
+      <stars>107,048</stars>
+      <forks>11,256</forks>
       <addStars>17,022</addStars>
       <contributors>
         <contributor>
@@ -379,8 +379,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>77,025</stars>
-      <forks>6,901</forks>
+      <stars>77,391</stars>
+      <forks>6,947</forks>
       <addStars>11,241</addStars>
       <contributors>
         <contributor>
@@ -412,8 +412,8 @@
       <guid>https://github.com/AstrBotDevs/AstrBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>47,703</stars>
-      <forks>3,699</forks>
+      <stars>47,725</stars>
+      <forks>3,701</forks>
       <addStars>3,508</addStars>
       <contributors>
         <contributor>
@@ -450,7 +450,7 @@
       <guid>https://github.com/The-PR-Agent/pr-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,752</stars>
+      <stars>16,757</stars>
       <forks>2,265</forks>
       <addStars>3,150</addStars>
       <contributors>
@@ -483,8 +483,8 @@
       <guid>https://github.com/harry0703/MoneyPrinterTurbo</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>146,344</stars>
-      <forks>23,604</forks>
+      <stars>146,543</stars>
+      <forks>23,641</forks>
       <addStars>10,707</addStars>
       <contributors>
         <contributor>
@@ -521,8 +521,8 @@
       <guid>https://github.com/blader/humanizer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>74,777</stars>
-      <forks>5,881</forks>
+      <stars>74,975</stars>
+      <forks>5,898</forks>
       <addStars>13,011</addStars>
       <contributors>
         <contributor>
@@ -559,8 +559,8 @@
       <guid>https://github.com/fastapi/fastapi</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>105,056</stars>
-      <forks>10,427</forks>
+      <stars>105,083</stars>
+      <forks>10,438</forks>
       <addStars>2,435</addStars>
       <contributors>
         <contributor>
