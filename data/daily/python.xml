@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Python Languages in GitHub</description>
-    <pubDate>Sun, 29 Nov 2026 21:18:47 GMT</pubDate>
+    <pubDate>Mon, 30 Nov 2026 09:53:11 GMT</pubDate>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>28,431</stars>
-      <forks>2,937</forks>
-      <addStars>1,219</addStars>
+      <stars>29,213</stars>
+      <forks>2,980</forks>
+      <addStars>1,221</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>68,107</stars>
-      <forks>6,313</forks>
-      <addStars>617</addStars>
+      <stars>68,499</stars>
+      <forks>6,373</forks>
+      <addStars>622</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43330997?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>72,940</stars>
-      <forks>9,612</forks>
-      <addStars>355</addStars>
+      <stars>73,348</stars>
+      <forks>9,690</forks>
+      <addStars>353</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/62287848?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>77,391</stars>
-      <forks>6,947</forks>
-      <addStars>556</addStars>
+      <stars>77,811</stars>
+      <forks>6,989</forks>
+      <addStars>552</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/Tracer-Cloud/opensre</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,670</stars>
-      <forks>2,263</forks>
-      <addStars>308</addStars>
+      <stars>16,837</stars>
+      <forks>2,291</forks>
+      <addStars>309</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/33206282?s=40&amp;v=4</avatar>
@@ -191,9 +191,9 @@
       <guid>https://github.com/XiaoYouChR/Ghost-Downloader-3</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>21,057</stars>
-      <forks>1,409</forks>
-      <addStars>609</addStars>
+      <stars>21,542</stars>
+      <forks>1,472</forks>
+      <addStars>614</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/87308195?s=40&amp;v=4</avatar>
@@ -224,9 +224,9 @@
       <guid>https://github.com/zhouxiaoka/autoclip</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,593</stars>
-      <forks>2,664</forks>
-      <addStars>559</addStars>
+      <stars>19,057</stars>
+      <forks>2,724</forks>
+      <addStars>557</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/78066887?s=40&amp;v=4</avatar>
@@ -262,9 +262,9 @@
       <guid>https://github.com/Imbad0202/academic-research-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>59,016</stars>
-      <forks>4,490</forks>
-      <addStars>86</addStars>
+      <stars>59,090</stars>
+      <forks>4,497</forks>
+      <addStars>84</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/132531341?s=40&amp;v=4</avatar>
@@ -300,8 +300,8 @@
       <guid>https://github.com/wshobson/agents</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,060</stars>
-      <forks>4,568</forks>
+      <stars>43,083</stars>
+      <forks>4,572</forks>
       <addStars>49</addStars>
       <contributors>
         <contributor>
@@ -333,8 +333,8 @@
       <guid>https://github.com/apache/airflow</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>47,747</stars>
-      <forks>18,428</forks>
+      <stars>47,756</stars>
+      <forks>18,436</forks>
       <addStars>17</addStars>
       <contributors>
         <contributor>
@@ -371,9 +371,9 @@
       <guid>https://github.com/microsoft/markitdown</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>198,988</stars>
-      <forks>15,122</forks>
-      <addStars>135</addStars>
+      <stars>199,065</stars>
+      <forks>15,128</forks>
+      <addStars>132</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4017093?s=40&amp;v=4</avatar>
@@ -404,9 +404,9 @@
       <guid>https://github.com/SWE-agent/mini-swe-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,177</stars>
-      <forks>1,379</forks>
-      <addStars>16</addStars>
+      <stars>10,201</stars>
+      <forks>1,381</forks>
+      <addStars>15</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/13602468?s=40&amp;v=4</avatar>
@@ -432,8 +432,8 @@
       <guid>https://github.com/pytorch/torchtitan</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,005</stars>
-      <forks>1,111</forks>
+      <stars>6,012</stars>
+      <forks>1,112</forks>
       <addStars>3</addStars>
       <contributors>
         <contributor>
@@ -470,9 +470,9 @@
       <guid>https://github.com/awslabs/cli-agent-orchestrator</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,747</stars>
+      <stars>1,768</stars>
       <forks>358</forks>
-      <addStars>12</addStars>
+      <addStars>11</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/58756168?s=40&amp;v=4</avatar>
@@ -503,8 +503,8 @@
       <guid>https://github.com/vllm-project/vllm-ascend</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,167</stars>
-      <forks>2,877</forks>
+      <stars>3,173</stars>
+      <forks>2,883</forks>
       <addStars>4</addStars>
       <contributors>
         <contributor>
@@ -541,9 +541,9 @@
       <guid>https://github.com/FlashML-org/FreeVideo</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>5,350</stars>
-      <forks>751</forks>
-      <addStars>95</addStars>
+      <stars>5,465</stars>
+      <forks>768</forks>
+      <addStars>94</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/53334628?s=40&amp;v=4</avatar>
@@ -569,8 +569,8 @@
       <guid>https://github.com/superdesigndev/treg</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,914</stars>
-      <forks>1,040</forks>
+      <stars>9,932</stars>
+      <forks>1,046</forks>
       <addStars>56</addStars>
       <contributors>
         <contributor>
@@ -607,9 +607,9 @@
       <guid>https://github.com/p-e-w/heretic</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,908</stars>
-      <forks>6,128</forks>
-      <addStars>262</addStars>
+      <stars>43,987</stars>
+      <forks>6,326</forks>
+      <addStars>265</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2702526?s=40&amp;v=4</avatar>
@@ -634,53 +634,15 @@
       </contributors>
     </item>
     <item>
-      <title>samuelgursky/davinci-resolve-mcp</title>
-      <link>https://github.com/samuelgursky/davinci-resolve-mcp</link>
-      <description>MCP server integration for DaVinci Resolve Studio</description>
-      <guid>https://github.com/samuelgursky/davinci-resolve-mcp</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>4,492</stars>
-      <forks>514</forks>
-      <addStars>17</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50971170?s=40&amp;v=4</avatar>
-          <name>samuelgursky</name>
-          <url>https://github.com/samuelgursky</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188639646?s=40&amp;v=4</avatar>
-          <name>Dev-next-gen</name>
-          <url>https://github.com/Dev-next-gen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72123375?s=40&amp;v=4</avatar>
-          <name>denvital</name>
-          <url>https://github.com/denvital</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>github/spec-kit</title>
       <link>https://github.com/github/spec-kit</link>
       <description>💫 Toolkit to help you get started with SDD or any other process!</description>
       <guid>https://github.com/github/spec-kit</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>152,897</stars>
-      <forks>13,732</forks>
-      <addStars>285</addStars>
+      <stars>153,020</stars>
+      <forks>13,744</forks>
+      <addStars>284</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/15701806?s=40&amp;v=4</avatar>
@@ -706,9 +668,9 @@
       <guid>https://github.com/phone-harness/phone-harness</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,433</stars>
-      <forks>680</forks>
-      <addStars>138</addStars>
+      <stars>6,491</stars>
+      <forks>684</forks>
+      <addStars>140</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/129362299?s=40&amp;v=4</avatar>
@@ -744,8 +706,8 @@
       <guid>https://github.com/odoo/odoo</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>56,195</stars>
-      <forks>34,442</forks>
+      <stars>56,205</stars>
+      <forks>34,448</forks>
       <addStars>19</addStars>
       <contributors>
         <contributor>
@@ -782,9 +744,9 @@
       <guid>https://github.com/agentscope-ai/agentscope</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>36,894</stars>
-      <forks>3,952</forks>
-      <addStars>43</addStars>
+      <stars>36,925</stars>
+      <forks>3,955</forks>
+      <addStars>42</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/102287034?s=40&amp;v=4</avatar>
@@ -820,9 +782,9 @@
       <guid>https://github.com/google-research/paper-orchestra</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,870</stars>
-      <forks>871</forks>
-      <addStars>105</addStars>
+      <stars>6,938</stars>
+      <forks>861</forks>
+      <addStars>107</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/34639474?s=40&amp;v=4</avatar>

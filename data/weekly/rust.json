@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 29 Nov 2026 21:18:47 GMT",
+  "pubDate": "Mon, 30 Nov 2026 09:53:11 GMT",
   "items": [
     {
       "title": "vercel-labs/agent-browser",
@@ -10,8 +10,8 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "54,626",
-      "forks": "3,807",
+      "stars": "54,715",
+      "forks": "3,813",
       "addStars": "1,290",
       "contributors": [
         {
@@ -42,9 +42,9 @@
       "description": "A hive mind communication platform",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,839",
-      "forks": "4,970",
-      "addStars": "196",
+      "stars": "37,849",
+      "forks": "4,967",
+      "addStars": "198",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/51647?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,353",
-      "forks": "347",
-      "addStars": "174",
+      "stars": "3,362",
+      "forks": "349",
+      "addStars": "154",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "A WiFi security auditing software",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,241",
-      "forks": "1,154",
-      "addStars": "385",
+      "stars": "7,248",
+      "forks": "1,136",
+      "addStars": "404",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/58467105?s=40&v=4",
@@ -138,9 +138,9 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,335",
-      "forks": "564",
-      "addStars": "400",
+      "stars": "5,357",
+      "forks": "570",
+      "addStars": "420",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/106617?s=40&v=4",
@@ -170,9 +170,9 @@
       "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,644",
+      "stars": "36,665",
       "forks": "1,701",
-      "addStars": "281",
+      "addStars": "283",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1472352?s=40&v=4",
@@ -207,9 +207,9 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,922",
-      "forks": "219",
-      "addStars": "231",
+      "stars": "1,952",
+      "forks": "221",
+      "addStars": "221",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/67194087?s=40&v=4",

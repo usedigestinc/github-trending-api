@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sun, 29 Nov 2026 21:18:47 GMT</pubDate>
+    <pubDate>Mon, 30 Nov 2026 09:53:11 GMT</pubDate>
     <item>
       <title>affaan-m/ECC</title>
       <link>https://github.com/affaan-m/ECC</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/affaan-m/ECC</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>312,922</stars>
-      <forks>45,959</forks>
-      <addStars>572</addStars>
+      <stars>313,226</stars>
+      <forks>45,990</forks>
+      <addStars>547</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/124439313?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/sveltejs/svelte</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>89,976</stars>
-      <forks>6,004</forks>
-      <addStars>117</addStars>
+      <stars>90,006</stars>
+      <forks>5,988</forks>
+      <addStars>120</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1162160?s=40&amp;v=4</avatar>
@@ -77,9 +77,9 @@
       <guid>https://github.com/wonderwhy-er/DesktopCommanderMCP</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>10,469</stars>
+      <stars>10,474</stars>
       <forks>1,318</forks>
-      <addStars>18</addStars>
+      <addStars>17</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/70798?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/vercel-labs/agent-skills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>35,162</stars>
-      <forks>3,069</forks>
-      <addStars>69</addStars>
+      <stars>35,200</stars>
+      <forks>3,070</forks>
+      <addStars>70</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/66901228?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/michael-denyer/pstack-claude</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>5,005</stars>
-      <forks>473</forks>
-      <addStars>25</addStars>
+      <stars>5,031</stars>
+      <forks>477</forks>
+      <addStars>23</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/97485362?s=40&amp;v=4</avatar>
@@ -186,8 +186,8 @@
       <guid>https://github.com/micromatch/picomatch</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>1,344</stars>
-      <forks>209</forks>
+      <stars>1,346</stars>
+      <forks>208</forks>
       <addStars>0</addStars>
       <contributors>
         <contributor>
@@ -224,9 +224,9 @@
       <guid>https://github.com/babygoton/WorkDaddy</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>3,571</stars>
+      <stars>3,594</stars>
       <forks>392</forks>
-      <addStars>19</addStars>
+      <addStars>17</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/29622572?s=40&amp;v=4</avatar>
@@ -262,9 +262,9 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>201,373</stars>
-      <forks>11,477</forks>
-      <addStars>634</addStars>
+      <stars>201,785</stars>
+      <forks>11,508</forks>
+      <addStars>638</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/137048761?s=40&amp;v=4</avatar>
@@ -300,9 +300,9 @@
       <guid>https://github.com/openai/codex-plugin-cc</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>35,529</stars>
-      <forks>2,483</forks>
-      <addStars>22</addStars>
+      <stars>35,551</stars>
+      <forks>2,482</forks>
+      <addStars>21</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/200841172?s=40&amp;v=4</avatar>
@@ -338,9 +338,9 @@
       <guid>https://github.com/jquery/jquery</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>60,074</stars>
+      <stars>60,093</stars>
       <forks>20,635</forks>
-      <addStars>26</addStars>
+      <addStars>23</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1615?s=40&amp;v=4</avatar>
