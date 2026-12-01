@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Mon, 30 Nov 2026 09:53:11 GMT",
+  "pubDate": "Tue, 01 Dec 2026 03:52:19 GMT",
   "items": [
     {
       "title": "affaan-m/ECC",
@@ -10,9 +10,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "313,226",
-      "forks": "45,990",
-      "addStars": "547",
+      "stars": "313,775",
+      "forks": "46,060",
+      "addStars": "657",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "90,006",
-      "forks": "5,988",
-      "addStars": "120",
+      "stars": "90,048",
+      "forks": "5,990",
+      "addStars": "67",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1162160?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "This is MCP server for Claude that gives it terminal control, file system search and diff file editing capabilities",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,474",
-      "forks": "1,318",
-      "addStars": "17",
+      "stars": "10,482",
+      "forks": "1,319",
+      "addStars": "16",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/70798?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,200",
-      "forks": "3,070",
-      "addStars": "70",
+      "stars": "35,247",
+      "forks": "3,077",
+      "addStars": "81",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/66901228?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "5,031",
-      "forks": "477",
-      "addStars": "23",
+      "stars": "5,058",
+      "forks": "481",
+      "addStars": "44",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97485362?s=40&v=4",
@@ -168,9 +168,9 @@
           "url": "https://github.com/donbeave"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/55299417?s=40&v=4",
+          "name": "xinlihhh",
+          "url": "https://github.com/xinlihhh"
         }
       ]
     },
@@ -182,7 +182,7 @@
       "languageColor": "#f1e05a",
       "stars": "1,346",
       "forks": "208",
-      "addStars": "0",
+      "addStars": "2",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/383994?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "WorkBuddy、CodeBuddy 桌面端增强助手：签到猫猫旅行成长计划查询、多账号独立备份、点切即用；免打扰模式让 AI 无人值守跑长任务；跨账号会话迁移、异常中断自动续接；暂存/快捷提示词；毛玻璃主题与更多实用功能。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "3,594",
-      "forks": "392",
-      "addStars": "17",
+      "stars": "3,609",
+      "forks": "396",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/29622572?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "201,785",
-      "forks": "11,508",
-      "addStars": "638",
+      "stars": "202,365",
+      "forks": "11,565",
+      "addStars": "857",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "Use Codex from Claude Code to review code or delegate tasks.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,551",
-      "forks": "2,482",
-      "addStars": "21",
+      "stars": "35,574",
+      "forks": "2,485",
+      "addStars": "45",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "jQuery JavaScript Library",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "60,093",
-      "forks": "20,635",
-      "addStars": "23",
+      "stars": "60,107",
+      "forks": "20,631",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1615?s=40&v=4",
