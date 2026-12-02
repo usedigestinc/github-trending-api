@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Tue, 01 Dec 2026 03:52:19 GMT",
+  "pubDate": "Wed, 02 Dec 2026 04:29:38 GMT",
   "items": [
     {
       "title": "vercel-labs/agent-browser",
@@ -10,9 +10,9 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "54,841",
-      "forks": "3,821",
-      "addStars": "1,238",
+      "stars": "55,008",
+      "forks": "3,833",
+      "addStars": "1,236",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "A hive mind communication platform",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,854",
-      "forks": "4,968",
-      "addStars": "180",
+      "stars": "37,867",
+      "forks": "4,969",
+      "addStars": "161",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/51647?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,370",
-      "forks": "351",
-      "addStars": "139",
+      "stars": "3,387",
+      "forks": "352",
+      "addStars": "136",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "A WiFi security auditing software",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,274",
-      "forks": "1,130",
-      "addStars": "320",
+      "stars": "7,296",
+      "forks": "1,132",
+      "addStars": "297",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/58467105?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,410",
-      "forks": "575",
-      "addStars": "419",
+      "stars": "5,451",
+      "forks": "583",
+      "addStars": "422",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/106617?s=40&v=4",
@@ -175,9 +175,9 @@
       "description": "RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,709",
-      "forks": "1,707",
-      "addStars": "279",
+      "stars": "36,781",
+      "forks": "1,718",
+      "addStars": "302",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1472352?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,982",
-      "forks": "225",
-      "addStars": "240",
+      "stars": "2,005",
+      "forks": "228",
+      "addStars": "253",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/67194087?s=40&v=4",
@@ -222,14 +222,14 @@
           "url": "https://github.com/dfrnoch"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/64079894?s=40&v=4",
-          "name": "Atsukoro1",
-          "url": "https://github.com/Atsukoro1"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/64079894?s=40&v=4",
+          "name": "Atsukoro1",
+          "url": "https://github.com/Atsukoro1"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/26310745?s=40&v=4",
