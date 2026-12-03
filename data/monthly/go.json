@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 02 Dec 2026 04:29:38 GMT",
+  "pubDate": "Thu, 03 Dec 2026 09:03:40 GMT",
   "items": [
     {
       "title": "yetone/magpie",
@@ -10,9 +10,9 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "44,490",
-      "forks": "4,097",
-      "addStars": "17,257",
+      "stars": "45,140",
+      "forks": "4,148",
+      "addStars": "17,005",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Develop desktop apps with native UI or web frontend in Go",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "7,348",
-      "forks": "476",
-      "addStars": "3,394",
+      "stars": "7,435",
+      "forks": "490",
+      "addStars": "3,304",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "188,787",
-      "forks": "19,325",
-      "addStars": "4,129",
+      "stars": "188,956",
+      "forks": "19,357",
+      "addStars": "4,136",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "68,089",
-      "forks": "11,079",
-      "addStars": "1,643",
+      "stars": "68,130",
+      "forks": "11,088",
+      "addStars": "1,665",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,186",
-      "forks": "6,096",
-      "addStars": "1,708",
+      "stars": "39,218",
+      "forks": "6,083",
+      "addStars": "1,742",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/132757?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,772",
-      "forks": "579",
-      "addStars": "2,671",
+      "stars": "10,797",
+      "forks": "568",
+      "addStars": "2,679",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25576967?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,949",
-      "forks": "984",
-      "addStars": "1,102",
+      "stars": "39,988",
+      "forks": "987",
+      "addStars": "1,109",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&v=4",
@@ -244,9 +244,9 @@
       "description": "freehire — the open-source search engine for job seekers",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,820",
-      "forks": "408",
-      "addStars": "607",
+      "stars": "3,859",
+      "forks": "411",
+      "addStars": "599",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10761735?s=40&v=4",
@@ -271,9 +271,9 @@
       "description": "The Moby Project - a collaborative project for the container ecosystem to assemble container-based systems",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "72,339",
-      "forks": "19,393",
-      "addStars": "454",
+      "stars": "72,342",
+      "forks": "19,382",
+      "addStars": "451",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1804568?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "31,444",
-      "forks": "1,900",
-      "addStars": "1,013",
+      "stars": "31,492",
+      "forks": "1,901",
+      "addStars": "973",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7747744?s=40&v=4",
@@ -345,8 +345,8 @@
       "description": "Declarative Continuous Deployment for Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "24,734",
-      "forks": "8,138",
+      "stars": "24,738",
+      "forks": "8,146",
       "addStars": "270",
       "contributors": [
         {
@@ -377,9 +377,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,404",
-      "forks": "9,519",
-      "addStars": "677",
+      "stars": "47,453",
+      "forks": "9,513",
+      "addStars": "719",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/887?s=40&v=4",
@@ -414,9 +414,9 @@
       "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "95,030",
-      "forks": "11,464",
-      "addStars": "1,925",
+      "stars": "95,089",
+      "forks": "11,488",
+      "addStars": "1,903",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8089971?s=40&v=4",
@@ -451,9 +451,9 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,090",
-      "forks": "1,761",
-      "addStars": "1,764",
+      "stars": "18,125",
+      "forks": "1,772",
+      "addStars": "1,765",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62273713?s=40&v=4",
@@ -488,9 +488,9 @@
       "description": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP server.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,565",
-      "forks": "1,360",
-      "addStars": "1,429",
+      "stars": "8,595",
+      "forks": "1,364",
+      "addStars": "1,416",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/454718?s=40&v=4",
@@ -525,9 +525,9 @@
       "description": "Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,409",
-      "forks": "7,463",
-      "addStars": "735",
+      "stars": "59,438",
+      "forks": "7,464",
+      "addStars": "742",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81045?s=40&v=4",
@@ -562,9 +562,9 @@
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "58,732",
-      "forks": "7,731",
-      "addStars": "4,381",
+      "stars": "58,930",
+      "forks": "7,761",
+      "addStars": "4,424",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
@@ -599,9 +599,9 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "61,450",
-      "forks": "5,787",
-      "addStars": "858",
+      "stars": "61,485",
+      "forks": "5,801",
+      "addStars": "870",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/536803?s=40&v=4",
@@ -636,9 +636,9 @@
       "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,682",
+      "stars": "11,694",
       "forks": "883",
-      "addStars": "349",
+      "addStars": "345",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3151613?s=40&v=4",
@@ -673,7 +673,7 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,690",
+      "stars": "52,695",
       "forks": "10,645",
       "addStars": "523",
       "contributors": [
@@ -710,9 +710,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,042",
-      "forks": "3,605",
-      "addStars": "1,640",
+      "stars": "40,150",
+      "forks": "3,622",
+      "addStars": "1,673",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
@@ -747,9 +747,9 @@
       "description": "VictoriaMetrics: fast, cost-effective monitoring solution and time series database",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,272",
-      "forks": "1,822",
-      "addStars": "315",
+      "stars": "18,293",
+      "forks": "1,824",
+      "addStars": "322",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/283442?s=40&v=4",

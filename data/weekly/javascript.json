@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 02 Dec 2026 04:29:38 GMT",
+  "pubDate": "Thu, 03 Dec 2026 09:03:40 GMT",
   "items": [
     {
       "title": "Anil-matcha/Open-Generative-AI",
@@ -10,9 +10,9 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "37,300",
-      "forks": "7,144",
-      "addStars": "1,163",
+      "stars": "37,477",
+      "forks": "7,190",
+      "addStars": "1,200",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4326215?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "9,817",
-      "forks": "1,212",
-      "addStars": "710",
+      "stars": "9,904",
+      "forks": "1,223",
+      "addStars": "669",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9414763?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "63,844",
-      "forks": "9,313",
-      "addStars": "1,384",
+      "stars": "64,087",
+      "forks": "9,427",
+      "addStars": "1,419",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "jQuery JavaScript Library",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "60,135",
-      "forks": "20,632",
-      "addStars": "187",
+      "stars": "60,153",
+      "forks": "20,636",
+      "addStars": "179",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1615?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "314,658",
-      "forks": "46,151",
-      "addStars": "4,580",
+      "stars": "315,519",
+      "forks": "46,244",
+      "addStars": "4,813",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "90,115",
-      "forks": "5,994",
-      "addStars": "576",
+      "stars": "90,175",
+      "forks": "5,989",
+      "addStars": "511",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1162160?s=40&v=4",
@@ -222,8 +222,8 @@
       "description": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "95,111",
-      "forks": "8,896",
+      "stars": "95,146",
+      "forks": "8,901",
       "addStars": "306",
       "contributors": [
         {
@@ -259,9 +259,9 @@
       "description": "Production-grade engineering skills for AI coding agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "121,899",
-      "forks": "12,682",
-      "addStars": "1,756",
+      "stars": "122,260",
+      "forks": "12,722",
+      "addStars": "1,745",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/110953?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,320",
-      "forks": "3,085",
-      "addStars": "461",
+      "stars": "35,384",
+      "forks": "3,090",
+      "addStars": "459",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/66901228?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "43,071",
-      "forks": "1,736",
-      "addStars": "116",
+      "stars": "43,087",
+      "forks": "1,737",
+      "addStars": "102",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7342023?s=40&v=4",
@@ -370,9 +370,9 @@
       "description": "Automated auditing, performance metrics, and best practices for the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "31,263",
-      "forks": "9,806",
-      "addStars": "64",
+      "stars": "31,281",
+      "forks": "9,807",
+      "addStars": "76",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4071474?s=40&v=4",
