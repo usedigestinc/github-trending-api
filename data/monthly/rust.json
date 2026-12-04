@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Thu, 03 Dec 2026 09:03:40 GMT",
+  "pubDate": "Fri, 04 Dec 2026 08:18:58 GMT",
   "items": [
     {
       "title": "pbakaus/impeccable",
@@ -10,9 +10,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "121,173",
-      "forks": "7,309",
-      "addStars": "21,211",
+      "stars": "121,738",
+      "forks": "7,351",
+      "addStars": "20,719",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Browser automation CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "55,234",
-      "forks": "3,852",
-      "addStars": "10,066",
+      "stars": "55,408",
+      "forks": "3,864",
+      "addStars": "10,103",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/366502?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "12,907",
-      "forks": "519",
-      "addStars": "3,060",
+      "stars": "12,928",
+      "forks": "520",
+      "addStars": "2,608",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5635139?s=40&v=4",
@@ -101,9 +101,9 @@
       "description": "Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "96,275",
-      "forks": "11,971",
-      "addStars": "4,225",
+      "stars": "96,355",
+      "forks": "11,995",
+      "addStars": "4,247",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/482957?s=40&v=4",
@@ -138,9 +138,9 @@
       "description": "A free, open source, and extensible speech-to-text application that works completely offline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,246",
-      "forks": "3,882",
-      "addStars": "4,265",
+      "stars": "41,355",
+      "forks": "3,896",
+      "addStars": "4,130",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1559480?s=40&v=4",
@@ -175,9 +175,9 @@
       "description": "Next Generation Agentic Proxy for AI Agents and MCP servers",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,618",
-      "forks": "1,157",
-      "addStars": "734",
+      "stars": "6,638",
+      "forks": "1,156",
+      "addStars": "733",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/623453?s=40&v=4",
@@ -207,9 +207,9 @@
       "description": "Computer use CLI for AI agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,848",
-      "forks": "2,077",
-      "addStars": "19,576",
+      "stars": "28,018",
+      "forks": "2,086",
+      "addStars": "16,052",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/70215676?s=40&v=4",
@@ -229,9 +229,9 @@
       "description": "An extremely fast Python linter and code formatter, written in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,741",
-      "forks": "2,845",
-      "addStars": "2,409",
+      "stars": "51,776",
+      "forks": "2,849",
+      "addStars": "2,446",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1309177?s=40&v=4",
@@ -261,9 +261,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "105,928",
-      "forks": "13,851",
-      "addStars": "4,113",
+      "stars": "106,027",
+      "forks": "13,859",
+      "addStars": "4,093",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
@@ -293,9 +293,9 @@
       "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,467",
-      "forks": "1,390",
-      "addStars": "7,684",
+      "stars": "23,639",
+      "forks": "1,396",
+      "addStars": "7,740",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/297525353?s=40&v=4",
@@ -330,9 +330,9 @@
       "description": "Macro is a unified workspace for teams: email, chat, docs, tasks, agents, calls, and CRM — @-linked together with shared AI memory.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,735",
-      "forks": "649",
-      "addStars": "670",
+      "stars": "6,766",
+      "forks": "653",
+      "addStars": "663",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25272206?s=40&v=4",
@@ -367,9 +367,9 @@
       "description": "Object-storage native graph database with branching and typed ontology",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,406",
+      "stars": "3,414",
       "forks": "353",
-      "addStars": "1,533",
+      "addStars": "1,540",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/176176572?s=40&v=4",
@@ -396,12 +396,12 @@
     {
       "title": "jub0t/Concat",
       "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut & Edits alternative.",
+      "description": "The open-source CapCut alternative.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,287",
-      "forks": "2,995",
-      "addStars": "10,521",
+      "stars": "24,490",
+      "forks": "3,030",
+      "addStars": "10,584",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&v=4",
@@ -436,9 +436,9 @@
       "description": "ZapFast: a fast, native WhatsApp client in Rust and egui",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,515",
-      "forks": "589",
-      "addStars": "3,102",
+      "stars": "5,561",
+      "forks": "592",
+      "addStars": "3,131",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/106617?s=40&v=4",
@@ -468,9 +468,9 @@
       "description": "Distributed AI/LLM for the people. Share compute privately or publicly to power your agents and chat.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,284",
-      "forks": "544",
-      "addStars": "493",
+      "stars": "4,290",
+      "forks": "543",
+      "addStars": "414",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50156?s=40&v=4",
@@ -505,9 +505,9 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "113,483",
-      "forks": "4,258",
-      "addStars": "1,882",
+      "stars": "113,520",
+      "forks": "4,267",
+      "addStars": "1,890",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20051258?s=40&v=4",
@@ -537,9 +537,9 @@
       "description": "A modern runtime for JavaScript and TypeScript.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "109,119",
-      "forks": "6,698",
-      "addStars": "1,271",
+      "stars": "109,135",
+      "forks": "6,723",
+      "addStars": "1,283",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13602871?s=40&v=4",
@@ -574,9 +574,9 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,189",
-      "forks": "5,234",
-      "addStars": "1,153",
+      "stars": "97,222",
+      "forks": "5,237",
+      "addStars": "1,166",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&v=4",
@@ -606,9 +606,9 @@
       "description": "Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "16,725",
-      "forks": "1,295",
-      "addStars": "1,868",
+      "stars": "16,751",
+      "forks": "1,300",
+      "addStars": "1,797",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2840?s=40&v=4",
@@ -643,9 +643,9 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,897",
-      "forks": "2,483",
-      "addStars": "1,670",
+      "stars": "25,940",
+      "forks": "2,487",
+      "addStars": "1,664",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&v=4",
@@ -680,9 +680,9 @@
       "description": "The Rust package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,855",
-      "forks": "3,303",
-      "addStars": "229",
+      "stars": "15,859",
+      "forks": "3,301",
+      "addStars": "234",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
