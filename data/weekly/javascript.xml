@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Fri, 04 Dec 2026 21:30:28 GMT</pubDate>
+    <pubDate>Sat, 05 Dec 2026 09:05:10 GMT</pubDate>
     <item>
       <title>WhiskeySockets/Baileys</title>
       <link>https://github.com/WhiskeySockets/Baileys</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/WhiskeySockets/Baileys</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,848</stars>
-      <forks>3,580</forks>
-      <addStars>96</addStars>
+      <stars>11,852</stars>
+      <forks>3,582</forks>
+      <addStars>98</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8328864?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/chartjs/Chart.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>67,857</stars>
+      <stars>67,858</stars>
       <forks>11,978</forks>
-      <addStars>46</addStars>
+      <addStars>45</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6757853?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/elviscjn-cjn/antigravity-context-viewer</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>2,527</stars>
-      <forks>179</forks>
-      <addStars>980</addStars>
+      <stars>2,555</stars>
+      <forks>180</forks>
+      <addStars>934</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/222974762?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/mrdoob/three.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>120,289</stars>
-      <forks>37,153</forks>
-      <addStars>793</addStars>
+      <stars>120,332</stars>
+      <forks>37,162</forks>
+      <addStars>791</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/97088?s=40&amp;v=4</avatar>
@@ -158,8 +158,8 @@
       <guid>https://github.com/greensock/GSAP</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>31,814</stars>
-      <forks>2,528</forks>
+      <stars>31,837</stars>
+      <forks>2,531</forks>
       <addStars>456</addStars>
       <contributors>
         <contributor>
@@ -181,9 +181,9 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>204,823</stars>
-      <forks>11,776</forks>
-      <addStars>5,118</addStars>
+      <stars>205,051</stars>
+      <forks>11,799</forks>
+      <addStars>5,076</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/137048761?s=40&amp;v=4</avatar>
@@ -219,9 +219,9 @@
       <guid>https://github.com/sandeco/reversa</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>2,220</stars>
-      <forks>527</forks>
-      <addStars>158</addStars>
+      <stars>2,222</stars>
+      <forks>528</forks>
+      <addStars>139</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -242,7 +242,7 @@
       <guid>https://github.com/webpack/webpack</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>66,033</stars>
+      <stars>66,032</stars>
       <forks>9,672</forks>
       <addStars>41</addStars>
       <contributors>
@@ -270,8 +270,8 @@
       <guid>https://github.com/prettier/prettier</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>52,493</stars>
-      <forks>5,069</forks>
+      <stars>52,494</stars>
+      <forks>5,071</forks>
       <addStars>52</addStars>
       <contributors>
         <contributor>

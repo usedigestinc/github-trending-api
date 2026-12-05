@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Fri, 04 Dec 2026 21:30:28 GMT",
+  "pubDate": "Sat, 05 Dec 2026 09:05:10 GMT",
   "items": [
     {
       "title": "jiwoochris/artex-global",
@@ -10,9 +10,9 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "5,950",
-      "forks": "4,365",
-      "addStars": "3,164",
+      "stars": "5,972",
+      "forks": "4,378",
+      "addStars": "3,287",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,497",
-      "forks": "9,515",
-      "addStars": "745",
+      "stars": "47,506",
+      "forks": "9,517",
+      "addStars": "780",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/887?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,161",
-      "forks": "1,778",
-      "addStars": "1,753",
+      "stars": "18,169",
+      "forks": "1,779",
+      "addStars": "1,762",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62273713?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,465",
-      "forks": "15,078",
-      "addStars": "1,052",
+      "stars": "78,460",
+      "forks": "15,081",
+      "addStars": "1,056",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10999?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "45,722",
-      "forks": "4,206",
-      "addStars": "16,764",
+      "stars": "45,843",
+      "forks": "4,223",
+      "addStars": "16,579",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "124,894",
-      "forks": "7,319",
-      "addStars": "8,009",
+      "stars": "124,976",
+      "forks": "7,325",
+      "addStars": "7,977",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/104168679?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,269",
-      "forks": "3,638",
-      "addStars": "1,718",
+      "stars": "40,300",
+      "forks": "3,641",
+      "addStars": "1,752",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,779",
-      "forks": "987",
-      "addStars": "2,749",
+      "stars": "8,791",
+      "forks": "989",
+      "addStars": "2,748",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/917931?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "An (experimental) CLI for the Gemini API",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,893",
-      "forks": "343",
-      "addStars": "4,495",
+      "stars": "4,906",
+      "forks": "344",
+      "addStars": "4,517",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "65,962",
-      "forks": "6,340",
-      "addStars": "591",
+      "stars": "65,972",
+      "forks": "6,344",
+      "addStars": "629",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&v=4",
@@ -370,9 +370,9 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,837",
+      "stars": "10,848",
       "forks": "565",
-      "addStars": "2,690",
+      "addStars": "2,707",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25576967?s=40&v=4",
@@ -403,8 +403,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "39,251",
-      "forks": "6,077",
-      "addStars": "1,748",
+      "forks": "6,078",
+      "addStars": "1,780",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/132757?s=40&v=4",
@@ -434,9 +434,9 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,986",
-      "forks": "569",
-      "addStars": "3,256",
+      "stars": "12,063",
+      "forks": "574",
+      "addStars": "3,285",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
@@ -471,9 +471,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "189,132",
-      "forks": "19,395",
-      "addStars": "4,155",
+      "stars": "189,176",
+      "forks": "19,407",
+      "addStars": "4,178",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
@@ -508,9 +508,9 @@
       "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "59,181",
-      "forks": "7,794",
-      "addStars": "4,459",
+      "stars": "59,208",
+      "forks": "7,795",
+      "addStars": "4,514",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
@@ -545,9 +545,9 @@
       "description": "The Prometheus monitoring system and time series database.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "68,179",
-      "forks": "11,101",
-      "addStars": "1,681",
+      "stars": "68,187",
+      "forks": "11,102",
+      "addStars": "1,712",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4948210?s=40&v=4",
@@ -577,9 +577,9 @@
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "31,550",
-      "forks": "2,444",
-      "addStars": "942",
+      "stars": "31,560",
+      "forks": "2,442",
+      "addStars": "940",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15034943?s=40&v=4",
@@ -614,9 +614,9 @@
       "description": "Agent Mesh",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,875",
-      "forks": "256",
-      "addStars": "696",
+      "stars": "1,879",
+      "forks": "257",
+      "addStars": "699",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6450081?s=40&v=4",
@@ -641,9 +641,9 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,777",
+      "stars": "81,781",
       "forks": "6,752",
-      "addStars": "620",
+      "addStars": "618",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&v=4",
@@ -678,9 +678,9 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,697",
+      "stars": "52,698",
       "forks": "10,652",
-      "addStars": "525",
+      "addStars": "529",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6799218?s=40&v=4",
@@ -715,9 +715,9 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,031",
-      "forks": "996",
-      "addStars": "1,121",
+      "stars": "40,036",
+      "forks": "997",
+      "addStars": "1,107",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2253692?s=40&v=4",

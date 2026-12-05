@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Fri, 04 Dec 2026 21:30:28 GMT",
+  "pubDate": "Sat, 05 Dec 2026 09:05:10 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,9 +10,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "339,441",
-      "forks": "28,667",
-      "addStars": "743",
+      "stars": "339,885",
+      "forks": "28,774",
+      "addStars": "694",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
@@ -37,9 +37,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "90,993",
-      "forks": "39,500",
-      "addStars": "47",
+      "stars": "91,139",
+      "forks": "39,573",
+      "addStars": "49",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,101",
-      "forks": "1,177",
-      "addStars": "222",
+      "stars": "17,537",
+      "forks": "1,238",
+      "addStars": "231",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,359",
-      "forks": "2,937",
-      "addStars": "291",
+      "stars": "20,574",
+      "forks": "2,997",
+      "addStars": "297",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
       "language": "",
       "languageColor": "",
-      "stars": "21,285",
-      "forks": "1,726",
-      "addStars": "58",
+      "stars": "21,374",
+      "forks": "1,771",
+      "addStars": "59",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30880723?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
       "language": "Kotlin",
       "languageColor": "#A97BFF",
-      "stars": "3,039",
-      "forks": "339",
-      "addStars": "134",
+      "stars": "3,224",
+      "forks": "404",
+      "addStars": "135",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/126038496?s=40&v=4",
@@ -217,14 +217,46 @@
       ]
     },
     {
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "7,363",
+      "forks": "1,487",
+      "addStars": "28",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+          "name": "PurpleCHOIms",
+          "url": "https://github.com/PurpleCHOIms"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
+          "name": "NetVar1337",
+          "url": "https://github.com/NetVar1337"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
+          "name": "ChazyTheBest",
+          "url": "https://github.com/ChazyTheBest"
+        }
+      ]
+    },
+    {
       "title": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,285",
-      "forks": "2,547",
-      "addStars": "102",
+      "stars": "31,537",
+      "forks": "2,619",
+      "addStars": "66",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
@@ -259,8 +291,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,632",
-      "forks": "2,615",
+      "stars": "21,750",
+      "forks": "2,674",
       "addStars": "279",
       "contributors": [
         {
@@ -296,9 +328,9 @@
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "60,571",
-      "forks": "4,891",
-      "addStars": "156",
+      "stars": "60,734",
+      "forks": "4,948",
+      "addStars": "158",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/399150?s=40&v=4",
@@ -328,9 +360,9 @@
       "description": "TradingAgents: Towards Agentic Finance Research",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "125,034",
-      "forks": "23,900",
-      "addStars": "212",
+      "stars": "125,358",
+      "forks": "23,973",
+      "addStars": "215",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/48253104?s=40&v=4",
