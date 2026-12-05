@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sat, 05 Dec 2026 09:05:10 GMT</pubDate>
+    <pubDate>Sat, 05 Dec 2026 21:18:46 GMT</pubDate>
     <item>
       <title>WhiskeySockets/Baileys</title>
       <link>https://github.com/WhiskeySockets/Baileys</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/WhiskeySockets/Baileys</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,852</stars>
-      <forks>3,582</forks>
+      <stars>11,859</stars>
+      <forks>3,583</forks>
       <addStars>98</addStars>
       <contributors>
         <contributor>
@@ -38,128 +38,14 @@
       </contributors>
     </item>
     <item>
-      <title>chartjs/Chart.js</title>
-      <link>https://github.com/chartjs/Chart.js</link>
-      <description>Simple HTML5 Charts using the &lt;canvas&gt; tag</description>
-      <guid>https://github.com/chartjs/Chart.js</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>67,858</stars>
-      <forks>11,978</forks>
-      <addStars>45</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6757853?s=40&amp;v=4</avatar>
-          <name>etimberg</name>
-          <url>https://github.com/etimberg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27971921?s=40&amp;v=4</avatar>
-          <name>kurkle</name>
-          <url>https://github.com/kurkle</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5580297?s=40&amp;v=4</avatar>
-          <name>tannerlinsley</name>
-          <url>https://github.com/tannerlinsley</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/322311?s=40&amp;v=4</avatar>
-          <name>benmccann</name>
-          <url>https://github.com/benmccann</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/39033624?s=40&amp;v=4</avatar>
-          <name>LeeLenaleee</name>
-          <url>https://github.com/LeeLenaleee</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>elviscjn-cjn/antigravity-context-viewer</title>
-      <link>https://github.com/elviscjn-cjn/antigravity-context-viewer</link>
-      <description>Antigravity 上下文查看器 · 上下文监控 · 模型额度 · 自动切号 · 速度对比 · 用量热力图 · 费用参考 · 下一句预测 · 原生设置 · 更新自愈 · 免改盘汉化 · 免 TUN · CLI | Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI</description>
-      <guid>https://github.com/elviscjn-cjn/antigravity-context-viewer</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>2,555</stars>
-      <forks>180</forks>
-      <addStars>934</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/222974762?s=40&amp;v=4</avatar>
-          <name>elviscjn-cjn</name>
-          <url>https://github.com/elviscjn-cjn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19864447?s=40&amp;v=4</avatar>
-          <name>web-flow</name>
-          <url>https://github.com/web-flow</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/83320725?s=40&amp;v=4</avatar>
-          <name>Tswatery</name>
-          <url>https://github.com/Tswatery</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/186909410?s=40&amp;v=4</avatar>
-          <name>x1051445024</name>
-          <url>https://github.com/x1051445024</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/176404210?s=40&amp;v=4</avatar>
-          <name>kyrie21z</name>
-          <url>https://github.com/kyrie21z</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>mrdoob/three.js</title>
-      <link>https://github.com/mrdoob/three.js</link>
-      <description>JavaScript 3D Library.</description>
-      <guid>https://github.com/mrdoob/three.js</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>120,332</stars>
-      <forks>37,162</forks>
-      <addStars>791</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/97088?s=40&amp;v=4</avatar>
-          <name>mrdoob</name>
-          <url>https://github.com/mrdoob</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12612165?s=40&amp;v=4</avatar>
-          <name>Mugen87</name>
-          <url>https://github.com/Mugen87</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/502810?s=40&amp;v=4</avatar>
-          <name>sunag</name>
-          <url>https://github.com/sunag</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/438022?s=40&amp;v=4</avatar>
-          <name>alteredq</name>
-          <url>https://github.com/alteredq</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1000017?s=40&amp;v=4</avatar>
-          <name>WestLangley</name>
-          <url>https://github.com/WestLangley</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>greensock/GSAP</title>
       <link>https://github.com/greensock/GSAP</link>
       <description>GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.</description>
       <guid>https://github.com/greensock/GSAP</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>31,837</stars>
-      <forks>2,531</forks>
+      <stars>31,862</stars>
+      <forks>2,534</forks>
       <addStars>456</addStars>
       <contributors>
         <contributor>
@@ -175,14 +61,47 @@
       </contributors>
     </item>
     <item>
+      <title>yuaotian/antigravity-proxy</title>
+      <link>https://github.com/yuaotian/antigravity-proxy</link>
+      <description>🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。</description>
+      <guid>https://github.com/yuaotian/antigravity-proxy</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>6,627</stars>
+      <forks>415</forks>
+      <addStars>522</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/50616060?s=40&amp;v=4</avatar>
+          <name>yuaotian</name>
+          <url>https://github.com/yuaotian</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/78412531?s=40&amp;v=4</avatar>
+          <name>Thankyou-Cheems</name>
+          <url>https://github.com/Thankyou-Cheems</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/68949948?s=40&amp;v=4</avatar>
+          <name>Sacilave</name>
+          <url>https://github.com/Sacilave</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8501725?s=40&amp;v=4</avatar>
+          <name>xinxin8816</name>
+          <url>https://github.com/xinxin8816</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>DietrichGebert/ponytail</title>
       <link>https://github.com/DietrichGebert/ponytail</link>
       <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</description>
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>205,051</stars>
-      <forks>11,799</forks>
+      <stars>205,367</stars>
+      <forks>11,824</forks>
       <addStars>5,076</addStars>
       <contributors>
         <contributor>
@@ -213,81 +132,78 @@
       </contributors>
     </item>
     <item>
-      <title>sandeco/reversa</title>
-      <link>https://github.com/sandeco/reversa</link>
-      <description>Transform legacy systems into executable specifications for AI coding agents</description>
-      <guid>https://github.com/sandeco/reversa</guid>
+      <title>mrdoob/three.js</title>
+      <link>https://github.com/mrdoob/three.js</link>
+      <description>JavaScript 3D Library.</description>
+      <guid>https://github.com/mrdoob/three.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>2,222</stars>
-      <forks>528</forks>
-      <addStars>139</addStars>
+      <stars>120,400</stars>
+      <forks>37,170</forks>
+      <addStars>791</addStars>
       <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/97088?s=40&amp;v=4</avatar>
+          <name>mrdoob</name>
+          <url>https://github.com/mrdoob</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/12612165?s=40&amp;v=4</avatar>
+          <name>Mugen87</name>
+          <url>https://github.com/Mugen87</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/502810?s=40&amp;v=4</avatar>
+          <name>sunag</name>
+          <url>https://github.com/sunag</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/438022?s=40&amp;v=4</avatar>
+          <name>alteredq</name>
+          <url>https://github.com/alteredq</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1000017?s=40&amp;v=4</avatar>
+          <name>WestLangley</name>
+          <url>https://github.com/WestLangley</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>coreyhaines31/marketingskills</title>
+      <link>https://github.com/coreyhaines31/marketingskills</link>
+      <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</description>
+      <guid>https://github.com/coreyhaines31/marketingskills</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>64,559</stars>
+      <forks>9,549</forks>
+      <addStars>1,423</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/34802794?s=40&amp;v=4</avatar>
+          <name>coreyhaines31</name>
+          <url>https://github.com/coreyhaines31</url>
+        </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3765602?s=40&amp;v=4</avatar>
-          <name>sandeco</name>
-          <url>https://github.com/sandeco</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>webpack/webpack</title>
-      <link>https://github.com/webpack/webpack</link>
-      <description>A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through "loaders", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.</description>
-      <guid>https://github.com/webpack/webpack</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>66,032</stars>
-      <forks>9,672</forks>
-      <addStars>41</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1365881?s=40&amp;v=4</avatar>
-          <name>sokra</name>
-          <url>https://github.com/sokra</url>
+          <avatar>https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4</avatar>
+          <name>rudycelekli</name>
+          <url>https://github.com/rudycelekli</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4567934?s=40&amp;v=4</avatar>
-          <name>alexander-akait</name>
-          <url>https://github.com/alexander-akait</url>
+          <avatar>https://avatars.githubusercontent.com/u/93219218?s=40&amp;v=4</avatar>
+          <name>aaronbeashel</name>
+          <url>https://github.com/aaronbeashel</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3408176?s=40&amp;v=4</avatar>
-          <name>TheLarkInn</name>
-          <url>https://github.com/TheLarkInn</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>prettier/prettier</title>
-      <link>https://github.com/prettier/prettier</link>
-      <description>Prettier is an opinionated code formatter.</description>
-      <guid>https://github.com/prettier/prettier</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>52,494</stars>
-      <forks>5,071</forks>
-      <addStars>52</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/172584?s=40&amp;v=4</avatar>
-          <name>fisker</name>
-          <url>https://github.com/fisker</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/197597?s=40&amp;v=4</avatar>
-          <name>vjeux</name>
-          <url>https://github.com/vjeux</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14838850?s=40&amp;v=4</avatar>
-          <name>sosukesuzuki</name>
-          <url>https://github.com/sosukesuzuki</url>
+          <avatar>https://avatars.githubusercontent.com/u/97516177?s=40&amp;v=4</avatar>
+          <name>FekyBaz</name>
+          <url>https://github.com/FekyBaz</url>
         </contributor>
       </contributors>
     </item>
