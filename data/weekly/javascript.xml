@@ -3,17 +3,17 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sat, 05 Dec 2026 21:18:46 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:53:29 GMT</pubDate>
     <item>
       <title>WhiskeySockets/Baileys</title>
       <link>https://github.com/WhiskeySockets/Baileys</link>
       <description>Socket-based TS/JavaScript API for WhatsApp Web</description>
       <guid>https://github.com/WhiskeySockets/Baileys</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>11,859</stars>
-      <forks>3,583</forks>
-      <addStars>98</addStars>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>11,864</stars>
+      <forks>3,584</forks>
+      <addStars>112</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8328864?s=40&amp;v=4</avatar>
@@ -26,14 +26,14 @@
           <url>https://github.com/purpshell</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1530997?s=40&amp;v=4</avatar>
-          <name>edgardmessias</name>
-          <url>https://github.com/edgardmessias</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/55464917?s=40&amp;v=4</avatar>
           <name>jlucaso1</name>
           <url>https://github.com/jlucaso1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1530997?s=40&amp;v=4</avatar>
+          <name>edgardmessias</name>
+          <url>https://github.com/edgardmessias</url>
         </contributor>
       </contributors>
     </item>
@@ -44,9 +44,9 @@
       <guid>https://github.com/greensock/GSAP</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>31,862</stars>
-      <forks>2,534</forks>
-      <addStars>456</addStars>
+      <stars>31,885</stars>
+      <forks>2,536</forks>
+      <addStars>455</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2389714?s=40&amp;v=4</avatar>
@@ -61,15 +61,53 @@
       </contributors>
     </item>
     <item>
+      <title>elviscjn-cjn/antigravity-context-viewer</title>
+      <link>https://github.com/elviscjn-cjn/antigravity-context-viewer</link>
+      <description>Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI</description>
+      <guid>https://github.com/elviscjn-cjn/antigravity-context-viewer</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>2,618</stars>
+      <forks>180</forks>
+      <addStars>781</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/222974762?s=40&amp;v=4</avatar>
+          <name>elviscjn-cjn</name>
+          <url>https://github.com/elviscjn-cjn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19864447?s=40&amp;v=4</avatar>
+          <name>web-flow</name>
+          <url>https://github.com/web-flow</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/137604312?s=40&amp;v=4</avatar>
+          <name>NUTTCHGROUP</name>
+          <url>https://github.com/NUTTCHGROUP</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/83320725?s=40&amp;v=4</avatar>
+          <name>Tswatery</name>
+          <url>https://github.com/Tswatery</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/186909410?s=40&amp;v=4</avatar>
+          <name>x1051445024</name>
+          <url>https://github.com/x1051445024</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>yuaotian/antigravity-proxy</title>
       <link>https://github.com/yuaotian/antigravity-proxy</link>
       <description>🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。</description>
       <guid>https://github.com/yuaotian/antigravity-proxy</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>6,627</stars>
-      <forks>415</forks>
-      <addStars>522</addStars>
+      <stars>6,651</stars>
+      <forks>416</forks>
+      <addStars>521</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/50616060?s=40&amp;v=4</avatar>
@@ -100,9 +138,9 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>205,367</stars>
-      <forks>11,824</forks>
-      <addStars>5,076</addStars>
+      <stars>205,590</stars>
+      <forks>11,851</forks>
+      <addStars>4,819</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/137048761?s=40&amp;v=4</avatar>
@@ -138,9 +176,9 @@
       <guid>https://github.com/mrdoob/three.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>120,400</stars>
-      <forks>37,170</forks>
-      <addStars>791</addStars>
+      <stars>120,429</stars>
+      <forks>37,173</forks>
+      <addStars>798</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/97088?s=40&amp;v=4</avatar>
@@ -176,9 +214,9 @@
       <guid>https://github.com/coreyhaines31/marketingskills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>64,559</stars>
-      <forks>9,549</forks>
-      <addStars>1,423</addStars>
+      <stars>64,624</stars>
+      <forks>9,567</forks>
+      <addStars>1,433</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/34802794?s=40&amp;v=4</avatar>

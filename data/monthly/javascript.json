@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Monthly Trending",
   "description": "Monthly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 21:18:46 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:53:29 GMT",
   "items": [
     {
       "title": "coreyhaines31/marketingskills",
@@ -10,9 +10,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "64,560",
-      "forks": "9,549",
-      "addStars": "6,008",
+      "stars": "64,624",
+      "forks": "9,567",
+      "addStars": "6,041",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "120,400",
-      "forks": "37,170",
-      "addStars": "2,851",
+      "stars": "120,429",
+      "forks": "37,173",
+      "addStars": "2,890",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97088?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "94,777",
-      "forks": "2,701",
-      "addStars": "36,788",
+      "stars": "95,008",
+      "forks": "2,707",
+      "addStars": "35,391",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/318131693?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Vercel's official collection of agent skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,488",
-      "forks": "3,100",
-      "addStars": "2,026",
+      "stars": "35,504",
+      "forks": "3,108",
+      "addStars": "2,005",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/66901228?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "8,576",
-      "forks": "1,156",
-      "addStars": "838",
+      "stars": "8,582",
+      "forks": "1,157",
+      "addStars": "835",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/239646192?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "95,241",
-      "forks": "8,926",
-      "addStars": "2,153",
+      "stars": "95,251",
+      "forks": "8,929",
+      "addStars": "2,155",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1336778?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,845",
-      "forks": "2,565",
-      "addStars": "1,992",
+      "stars": "33,872",
+      "forks": "2,569",
+      "addStars": "2,003",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/153693696?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matched from your references, your own music (beat-mapped), real product screenshots, every format from one piece.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,788",
-      "forks": "336",
-      "addStars": "1,263",
+      "stars": "2,798",
+      "forks": "337",
+      "addStars": "1,244",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -286,9 +286,9 @@
       "description": "江山时序 · 中国历史交互地图时间轴 (403 BCE – Present) | Interactive Historical Atlas of China across 18 dynasties, 200+ territory snapshots, ancient-to-modern place genealogy & classical poetry routes",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,014",
-      "forks": "1,231",
-      "addStars": "5,959",
+      "stars": "10,033",
+      "forks": "1,230",
+      "addStars": "5,732",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9414763?s=40&v=4",
@@ -306,14 +306,14 @@
           "url": "https://github.com/mathieuwang"
         },
         {
+          "avatar": "https://avatars.githubusercontent.com/u/137012659?s=40&v=4",
+          "name": "xr843",
+          "url": "https://github.com/xr843"
+        },
+        {
           "avatar": "https://avatars.githubusercontent.com/u/503123?s=40&v=4",
           "name": "xcv58",
           "url": "https://github.com/xcv58"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/100739943?s=40&v=4",
-          "name": "HEOJUNFO",
-          "url": "https://github.com/HEOJUNFO"
         }
       ]
     },
@@ -323,9 +323,9 @@
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "26,381",
-      "forks": "1,483",
-      "addStars": "4,768",
+      "stars": "26,425",
+      "forks": "1,488",
+      "addStars": "4,737",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22140958?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "125,931",
-      "forks": "8,543",
-      "addStars": "16,149",
+      "stars": "126,121",
+      "forks": "8,560",
+      "addStars": "15,929",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "Uncensored AI Image & Video Generator — Free AI image & video generation studio with 800+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "37,795",
-      "forks": "7,242",
-      "addStars": "5,563",
+      "stars": "37,882",
+      "forks": "7,262",
+      "addStars": "5,500",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4326215?s=40&v=4",
@@ -434,9 +434,9 @@
       "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,855",
-      "forks": "5,503",
-      "addStars": "1,176",
+      "stars": "41,867",
+      "forks": "5,506",
+      "addStars": "1,169",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/434140?s=40&v=4",

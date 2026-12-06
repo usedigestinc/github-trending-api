@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 21:18:46 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:53:29 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,9 +10,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,806",
-      "forks": "728",
-      "addStars": "677",
+      "stars": "9,892",
+      "forks": "736",
+      "addStars": "639",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,975",
+      "stars": "34,994",
       "forks": "3,659",
-      "addStars": "637",
+      "addStars": "580",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22748003?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,380",
-      "forks": "21,750",
-      "addStars": "1,483",
+      "stars": "133,452",
+      "forks": "21,771",
+      "addStars": "1,519",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "A smarter cd command. Supports all major shells.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,038",
+      "stars": "41,050",
       "forks": "1,046",
-      "addStars": "273",
+      "addStars": "268",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1777663?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,256",
+      "stars": "9,259",
       "forks": "534",
-      "addStars": "233",
+      "addStars": "112",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "An HTTP library for Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "16,559",
+      "stars": "16,573",
       "forks": "1,859",
-      "addStars": "66",
+      "addStars": "72",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/51479?s=40&v=4",

@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Rust Languages in GitHub</description>
-    <pubDate>Sat, 05 Dec 2026 21:18:46 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:53:29 GMT</pubDate>
     <item>
       <title>vercel-labs/agent-browser</title>
       <link>https://github.com/vercel-labs/agent-browser</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/vercel-labs/agent-browser</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>55,637</stars>
-      <forks>3,877</forks>
-      <addStars>10,163</addStars>
+      <stars>55,690</stars>
+      <forks>3,881</forks>
+      <addStars>10,182</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/366502?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/LadybirdBrowser/ladybird</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>70,623</stars>
-      <forks>3,413</forks>
-      <addStars>3,790</addStars>
+      <stars>70,664</stars>
+      <forks>3,417</forks>
+      <addStars>4,018</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5954907?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/anomalyco/hex</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,703</stars>
-      <forks>697</forks>
-      <addStars>4,737</addStars>
+      <stars>9,728</stars>
+      <forks>705</forks>
+      <addStars>4,517</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/7587245?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/vercel-labs/agent-desktop</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>28,218</stars>
-      <forks>2,107</forks>
-      <addStars>13,791</addStars>
+      <stars>28,249</stars>
+      <forks>2,112</forks>
+      <addStars>11,914</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/70215676?s=40&amp;v=4</avatar>
@@ -138,9 +138,9 @@
       <guid>https://github.com/rustdesk/rustdesk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>133,380</stars>
-      <forks>21,750</forks>
-      <addStars>5,363</addStars>
+      <stars>133,452</stars>
+      <forks>21,771</forks>
+      <addStars>5,398</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/71636191?s=40&amp;v=4</avatar>
@@ -176,9 +176,9 @@
       <guid>https://github.com/astral-sh/ruff</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>51,839</stars>
-      <forks>2,859</forks>
-      <addStars>2,462</addStars>
+      <stars>51,853</stars>
+      <forks>2,860</forks>
+      <addStars>2,456</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1309177?s=40&amp;v=4</avatar>
@@ -209,9 +209,9 @@
       <guid>https://github.com/ViceVerse-cz/Serein</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>2,106</stars>
-      <forks>246</forks>
-      <addStars>1,148</addStars>
+      <stars>2,123</stars>
+      <forks>247</forks>
+      <addStars>1,132</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/67194087?s=40&amp;v=4</avatar>
@@ -247,9 +247,9 @@
       <guid>https://github.com/pbakaus/impeccable</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>122,479</stars>
-      <forks>7,473</forks>
-      <addStars>20,371</addStars>
+      <stars>122,684</stars>
+      <forks>7,486</forks>
+      <addStars>19,302</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4</avatar>
@@ -280,9 +280,9 @@
       <guid>https://github.com/tauri-apps/tauri</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>113,581</stars>
-      <forks>4,269</forks>
-      <addStars>1,926</addStars>
+      <stars>113,596</stars>
+      <forks>4,268</forks>
+      <addStars>1,936</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/20051258?s=40&amp;v=4</avatar>
@@ -313,9 +313,9 @@
       <guid>https://github.com/confeden/Antigravity</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>2,085</stars>
+      <stars>2,091</stars>
       <forks>111</forks>
-      <addStars>895</addStars>
+      <addStars>912</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -336,9 +336,9 @@
       <guid>https://github.com/ModernRelay/omnigraph</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>3,423</stars>
+      <stars>3,430</stars>
       <forks>354</forks>
-      <addStars>1,538</addStars>
+      <addStars>1,543</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/176176572?s=40&amp;v=4</avatar>
@@ -369,9 +369,9 @@
       <guid>https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,546</stars>
+      <stars>10,555</stars>
       <forks>473</forks>
-      <addStars>810</addStars>
+      <addStars>822</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/50231698?s=40&amp;v=4</avatar>
@@ -407,9 +407,9 @@
       <guid>https://github.com/tokio-rs/topcoat</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>7,422</stars>
-      <forks>318</forks>
-      <addStars>1,130</addStars>
+      <stars>7,425</stars>
+      <forks>319</forks>
+      <addStars>1,128</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8947616?s=40&amp;v=4</avatar>
@@ -440,9 +440,9 @@
       <guid>https://github.com/GyulyVGC/sniffnet</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>43,549</stars>
-      <forks>2,034</forks>
-      <addStars>1,760</addStars>
+      <stars>43,582</stars>
+      <forks>2,037</forks>
+      <addStars>1,772</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/100347457?s=40&amp;v=4</avatar>

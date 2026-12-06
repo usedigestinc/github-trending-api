@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Sat, 05 Dec 2026 21:18:46 GMT</pubDate>
+    <pubDate>Sun, 06 Dec 2026 08:53:29 GMT</pubDate>
     <item>
       <title>p-e-w/heretic</title>
       <link>https://github.com/p-e-w/heretic</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/p-e-w/heretic</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>45,684</stars>
-      <forks>8,731</forks>
-      <addStars>2,050</addStars>
+      <stars>45,779</stars>
+      <forks>8,798</forks>
+      <addStars>2,158</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2702526?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>81,035</stars>
-      <forks>7,525</forks>
-      <addStars>4,550</addStars>
+      <stars>81,185</stars>
+      <forks>7,542</forks>
+      <addStars>4,425</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
@@ -71,15 +71,48 @@
       </contributors>
     </item>
     <item>
+      <title>elementalsouls/Claude-BugHunter</title>
+      <link>https://github.com/elementalsouls/Claude-BugHunter</link>
+      <description>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.</description>
+      <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>35,634</stars>
+      <forks>3,528</forks>
+      <addStars>8,163</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/49252733?s=40&amp;v=4</avatar>
+          <name>elementalsouls</name>
+          <url>https://github.com/elementalsouls</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/66463177?s=40&amp;v=4</avatar>
+          <name>injectifytest</name>
+          <url>https://github.com/injectifytest</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4</avatar>
+          <name>rudycelekli</name>
+          <url>https://github.com/rudycelekli</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>zhouxiaoka/autoclip</title>
       <link>https://github.com/zhouxiaoka/autoclip</link>
       <description>AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。</description>
       <guid>https://github.com/zhouxiaoka/autoclip</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>22,329</stars>
-      <forks>3,104</forks>
-      <addStars>4,676</addStars>
+      <stars>22,439</stars>
+      <forks>3,113</forks>
+      <addStars>4,478</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/78066887?s=40&amp;v=4</avatar>
@@ -115,9 +148,9 @@
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>71,251</stars>
-      <forks>6,720</forks>
-      <addStars>4,236</addStars>
+      <stars>71,343</stars>
+      <forks>6,731</forks>
+      <addStars>3,951</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43330997?s=40&amp;v=4</avatar>
@@ -153,9 +186,9 @@
       <guid>https://github.com/XiaoYouChR/Ghost-Downloader-3</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>24,837</stars>
-      <forks>1,793</forks>
-      <addStars>5,097</addStars>
+      <stars>24,879</stars>
+      <forks>1,801</forks>
+      <addStars>4,566</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/87308195?s=40&amp;v=4</avatar>
@@ -186,8 +219,8 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>5,096</stars>
-      <forks>557</forks>
+      <stars>5,106</stars>
+      <forks>560</forks>
       <addStars>294</addStars>
       <contributors>
         <contributor>
@@ -219,9 +252,9 @@
       <guid>https://github.com/ayghri/i-have-adhd</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>64,632</stars>
-      <forks>3,804</forks>
-      <addStars>1,570</addStars>
+      <stars>64,749</stars>
+      <forks>3,809</forks>
+      <addStars>1,788</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32200675?s=40&amp;v=4</avatar>
@@ -257,9 +290,9 @@
       <guid>https://github.com/CloakHQ/CloakBrowser</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>35,473</stars>
-      <forks>3,037</forks>
-      <addStars>2,367</addStars>
+      <stars>35,498</stars>
+      <forks>3,039</forks>
+      <addStars>2,409</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/263726196?s=40&amp;v=4</avatar>
@@ -290,9 +323,9 @@
       <guid>https://github.com/encode/httpx</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,989</stars>
-      <forks>2,019</forks>
-      <addStars>114</addStars>
+      <stars>16,001</stars>
+      <forks>2,021</forks>
+      <addStars>139</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/647359?s=40&amp;v=4</avatar>
@@ -318,9 +351,9 @@
       <guid>https://github.com/majidmanzarpour/threejs-game-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,432</stars>
-      <forks>349</forks>
-      <addStars>442</addStars>
+      <stars>3,443</stars>
+      <forks>352</forks>
+      <addStars>259</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/13189110?s=40&amp;v=4</avatar>
@@ -341,9 +374,9 @@
       <guid>https://github.com/ManimCommunity/manim</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,537</stars>
-      <forks>3,513</forks>
-      <addStars>468</addStars>
+      <stars>43,571</stars>
+      <forks>3,522</forks>
+      <addStars>498</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/11601040?s=40&amp;v=4</avatar>
@@ -374,9 +407,9 @@
       <guid>https://github.com/anthropics/claude-plugins-official</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>49,218</stars>
-      <forks>5,210</forks>
-      <addStars>746</addStars>
+      <stars>49,254</stars>
+      <forks>5,217</forks>
+      <addStars>704</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8000722?s=40&amp;v=4</avatar>
@@ -407,9 +440,9 @@
       <guid>https://github.com/henriquesebastiao/downtify</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,273</stars>
-      <forks>142</forks>
-      <addStars>299</addStars>
+      <stars>1,280</stars>
+      <forks>143</forks>
+      <addStars>318</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/85202803?s=40&amp;v=4</avatar>
@@ -440,9 +473,9 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>75,657</stars>
-      <forks>10,057</forks>
-      <addStars>3,552</addStars>
+      <stars>75,723</stars>
+      <forks>10,063</forks>
+      <addStars>3,262</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/62287848?s=40&amp;v=4</avatar>
@@ -478,9 +511,9 @@
       <guid>https://github.com/Tracer-Cloud/opensre</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,245</stars>
-      <forks>2,477</forks>
-      <addStars>2,049</addStars>
+      <stars>18,254</stars>
+      <forks>2,479</forks>
+      <addStars>1,976</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/33206282?s=40&amp;v=4</avatar>
@@ -516,9 +549,9 @@
       <guid>https://github.com/Alishahryar1/free-claude-code</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>77,166</stars>
-      <forks>12,075</forks>
-      <addStars>3,307</addStars>
+      <stars>77,553</stars>
+      <forks>12,117</forks>
+      <addStars>3,397</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/20476625?s=40&amp;v=4</avatar>

@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 21:18:46 GMT",
+  "pubDate": "Sun, 06 Dec 2026 08:53:29 GMT",
   "items": [
     {
       "title": "jundot/omlx",
@@ -10,9 +10,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,435",
-      "forks": "2,349",
-      "addStars": "75",
+      "stars": "24,573",
+      "forks": "2,364",
+      "addStars": "81",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,152",
-      "forks": "7,670",
-      "addStars": "175",
+      "stars": "81,367",
+      "forks": "7,684",
+      "addStars": "181",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,166",
-      "forks": "12,075",
-      "addStars": "388",
+      "stars": "77,553",
+      "forks": "12,117",
+      "addStars": "397",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,366",
-      "forks": "296",
-      "addStars": "36",
+      "stars": "2,460",
+      "forks": "309",
+      "addStars": "14",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,735",
-      "forks": "3,017",
-      "addStars": "456",
+      "stars": "21,012",
+      "forks": "3,048",
+      "addStars": "423",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "123,473",
-      "forks": "13,832",
-      "addStars": "738",
+      "stars": "123,697",
+      "forks": "13,871",
+      "addStars": "756",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,508",
-      "forks": "1,787",
-      "addStars": "180",
+      "stars": "8,631",
+      "forks": "1,817",
+      "addStars": "182",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "101,401",
-      "forks": "13,883",
-      "addStars": "246",
+      "stars": "101,465",
+      "forks": "13,888",
+      "addStars": "277",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -291,8 +291,8 @@
       "description": "TokenSpeed is a speed-of-light LLM inference engine.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,029",
-      "forks": "444",
+      "stars": "3,031",
+      "forks": "446",
       "addStars": "9",
       "contributors": [
         {
@@ -328,9 +328,9 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "64,632",
-      "forks": "3,804",
-      "addStars": "338",
+      "stars": "64,749",
+      "forks": "3,809",
+      "addStars": "349",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32200675?s=40&v=4",
@@ -365,9 +365,9 @@
       "description": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,973",
-      "forks": "1,655",
-      "addStars": "25",
+      "stars": "16,985",
+      "forks": "1,659",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/223140489?s=40&v=4",
@@ -402,9 +402,9 @@
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,777",
-      "forks": "11,099",
-      "addStars": "69",
+      "stars": "88,802",
+      "forks": "11,107",
+      "addStars": "74",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/88936287?s=40&v=4",
@@ -439,9 +439,9 @@
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,212",
-      "forks": "1,892",
-      "addStars": "185",
+      "stars": "12,284",
+      "forks": "1,908",
+      "addStars": "159",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -461,9 +461,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "159,362",
-      "forks": "16,779",
-      "addStars": "536",
+      "stars": "159,610",
+      "forks": "16,797",
+      "addStars": "558",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
