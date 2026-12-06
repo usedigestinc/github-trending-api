@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Monthly Trending",
   "description": "Monthly Trending of Go Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 08:53:29 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:18:27 GMT",
   "items": [
     {
       "title": "jiwoochris/artex-global",
@@ -10,8 +10,8 @@
       "description": "Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. English default, switchable to Korean/Chinese/Spanish/Japanese. For authorized, defensive and detection use only. (upstream: Autumn-27/ARTEX, AGPL-3.0)",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "6,015",
-      "forks": "4,410",
+      "stars": "6,034",
+      "forks": "4,426",
       "addStars": "3,274",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "GitHub’s official command line tool",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "47,539",
-      "forks": "9,520",
+      "stars": "47,557",
+      "forks": "9,522",
       "addStars": "788",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Secure, Fast, and Extensible Sandbox runtime for AI agents.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,187",
-      "forks": "1,784",
+      "stars": "18,194",
+      "forks": "1,785",
       "addStars": "1,764",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Prometheus, Loki, Elasticsearch, InfluxDB, Postgres and many more.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "78,470",
-      "forks": "15,085",
+      "stars": "78,482",
+      "forks": "15,087",
       "addStars": "1,037",
       "contributors": [
         {
@@ -148,50 +148,13 @@
       ]
     },
     {
-      "title": "yetone/magpie",
-      "url": "https://github.com/yetone/magpie",
-      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "46,075",
-      "forks": "4,260",
-      "addStars": "16,153",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&v=4",
-          "name": "yetone",
-          "url": "https://github.com/yetone"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/86464031?s=40&v=4",
-          "name": "qq01-hub",
-          "url": "https://github.com/qq01-hub"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67929842?s=40&v=4",
-          "name": "ggbdpq",
-          "url": "https://github.com/ggbdpq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/71250493?s=40&v=4",
-          "name": "yinwu01",
-          "url": "https://github.com/yinwu01"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "JuliusBrussee/caveman",
       "url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "125,126",
-      "forks": "7,339",
+      "stars": "125,240",
+      "forks": "7,352",
       "addStars": "7,934",
       "contributors": [
         {
@@ -222,8 +185,8 @@
       "description": "The easiest, most secure way to use WireGuard and 2FA.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,369",
-      "forks": "3,650",
+      "stars": "40,411",
+      "forks": "3,656",
       "addStars": "1,758",
       "contributors": [
         {
@@ -254,13 +217,50 @@
       ]
     },
     {
+      "title": "yetone/magpie",
+      "url": "https://github.com/yetone/magpie",
+      "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "46,204",
+      "forks": "4,273",
+      "addStars": "16,153",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1206493?s=40&v=4",
+          "name": "yetone",
+          "url": "https://github.com/yetone"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86464031?s=40&v=4",
+          "name": "qq01-hub",
+          "url": "https://github.com/qq01-hub"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67929842?s=40&v=4",
+          "name": "ggbdpq",
+          "url": "https://github.com/ggbdpq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/71250493?s=40&v=4",
+          "name": "yinwu01",
+          "url": "https://github.com/yinwu01"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "agent-substrate/substrate",
       "url": "https://github.com/agent-substrate/substrate",
       "description": "Agent Substrate: the core system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,811",
-      "forks": "990",
+      "stars": "8,829",
+      "forks": "994",
       "addStars": "2,751",
       "contributors": [
         {
@@ -291,39 +291,39 @@
       ]
     },
     {
-      "title": "google-gemini/gemini-api-cli",
-      "url": "https://github.com/google-gemini/gemini-api-cli",
-      "description": "An (experimental) CLI for the Gemini API",
+      "title": "multica-ai/multica",
+      "url": "https://github.com/multica-ai/multica",
+      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,935",
-      "forks": "346",
-      "addStars": "4,533",
+      "stars": "59,304",
+      "forks": "7,807",
+      "addStars": "4,449",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
-          "name": "philschmid",
-          "url": "https://github.com/philschmid"
+          "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
+          "name": "multica-agent",
+          "url": "https://github.com/multica-agent"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/67486458?s=40&v=4",
-          "name": "wanlin31",
-          "url": "https://github.com/wanlin31"
+          "avatar": "https://avatars.githubusercontent.com/u/52446949?s=40&v=4",
+          "name": "Bohan-J",
+          "url": "https://github.com/Bohan-J"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1414837?s=40&v=4",
-          "name": "MarkDaoust",
-          "url": "https://github.com/MarkDaoust"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/41802320?s=40&v=4",
-          "name": "2ynn",
-          "url": "https://github.com/2ynn"
+          "avatar": "https://avatars.githubusercontent.com/u/7857126?s=40&v=4",
+          "name": "forrestchang",
+          "url": "https://github.com/forrestchang"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1024117?s=40&v=4",
-          "name": "amirh",
-          "url": "https://github.com/amirh"
+          "avatar": "https://avatars.githubusercontent.com/u/145280634?s=40&v=4",
+          "name": "NevilleQingNY",
+          "url": "https://github.com/NevilleQingNY"
         }
       ]
     },
@@ -333,8 +333,8 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "65,998",
-      "forks": "6,345",
+      "stars": "66,009",
+      "forks": "6,348",
       "addStars": "639",
       "contributors": [
         {
@@ -365,13 +365,50 @@
       ]
     },
     {
+      "title": "google-gemini/gemini-api-cli",
+      "url": "https://github.com/google-gemini/gemini-api-cli",
+      "description": "An (experimental) CLI for the Gemini API",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "4,946",
+      "forks": "348",
+      "addStars": "4,533",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
+          "name": "philschmid",
+          "url": "https://github.com/philschmid"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/67486458?s=40&v=4",
+          "name": "wanlin31",
+          "url": "https://github.com/wanlin31"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1414837?s=40&v=4",
+          "name": "MarkDaoust",
+          "url": "https://github.com/MarkDaoust"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41802320?s=40&v=4",
+          "name": "2ynn",
+          "url": "https://github.com/2ynn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1024117?s=40&v=4",
+          "name": "amirh",
+          "url": "https://github.com/amirh"
+        }
+      ]
+    },
+    {
       "title": "docker/compose",
       "url": "https://github.com/docker/compose",
       "description": "Define and run multi-container applications with Docker",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "39,274",
-      "forks": "6,080",
+      "stars": "39,294",
+      "forks": "6,076",
       "addStars": "1,792",
       "contributors": [
         {
@@ -402,8 +439,8 @@
       "description": "Modern Docker Management, Designed for Everyone",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,871",
-      "forks": "568",
+      "stars": "10,885",
+      "forks": "566",
       "addStars": "2,718",
       "contributors": [
         {
@@ -434,8 +471,8 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,169",
-      "forks": "579",
+      "stars": "12,188",
+      "forks": "582",
       "addStars": "3,385",
       "contributors": [
         {
@@ -471,8 +508,8 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "189,305",
-      "forks": "19,430",
+      "stars": "189,377",
+      "forks": "19,438",
       "addStars": "4,187",
       "contributors": [
         {
@@ -503,50 +540,13 @@
       ]
     },
     {
-      "title": "multica-ai/multica",
-      "url": "https://github.com/multica-ai/multica",
-      "description": "Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "59,267",
-      "forks": "7,803",
-      "addStars": "4,449",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/280515704?s=40&v=4",
-          "name": "multica-agent",
-          "url": "https://github.com/multica-agent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52446949?s=40&v=4",
-          "name": "Bohan-J",
-          "url": "https://github.com/Bohan-J"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7857126?s=40&v=4",
-          "name": "forrestchang",
-          "url": "https://github.com/forrestchang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/145280634?s=40&v=4",
-          "name": "NevilleQingNY",
-          "url": "https://github.com/NevilleQingNY"
-        }
-      ]
-    },
-    {
       "title": "gitleaks/gitleaks",
       "url": "https://github.com/gitleaks/gitleaks",
       "description": "Find secrets with Gitleaks 🔑",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "31,584",
-      "forks": "2,452",
+      "stars": "31,602",
+      "forks": "2,457",
       "addStars": "928",
       "contributors": [
         {
@@ -577,12 +577,49 @@
       ]
     },
     {
+      "title": "gvisor/gvisor",
+      "url": "https://github.com/gvisor/gvisor",
+      "description": "Application Kernel for Containers",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "20,238",
+      "forks": "2,156",
+      "addStars": "364",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/51218664?s=40&v=4",
+          "name": "gvisor-bot",
+          "url": "https://github.com/gvisor-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21375263?s=40&v=4",
+          "name": "ayushr2",
+          "url": "https://github.com/ayushr2"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1535036?s=40&v=4",
+          "name": "tamird",
+          "url": "https://github.com/tamird"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1330673?s=40&v=4",
+          "name": "EtiennePerot",
+          "url": "https://github.com/EtiennePerot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1049830?s=40&v=4",
+          "name": "avagin",
+          "url": "https://github.com/avagin"
+        }
+      ]
+    },
+    {
       "title": "netdata/netdata",
       "url": "https://github.com/netdata/netdata",
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,796",
+      "stars": "81,800",
       "forks": "6,756",
       "addStars": "611",
       "contributors": [
@@ -614,13 +651,40 @@
       ]
     },
     {
+      "title": "juanfont/headscale",
+      "url": "https://github.com/juanfont/headscale",
+      "description": "An open source, self-hosted implementation of the Tailscale control server",
+      "language": "Go",
+      "languageColor": "#00ADD8",
+      "stars": "46,533",
+      "forks": "2,706",
+      "addStars": "1,163",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/98431?s=40&v=4",
+          "name": "kradalby",
+          "url": "https://github.com/kradalby"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/181059?s=40&v=4",
+          "name": "juanfont",
+          "url": "https://github.com/juanfont"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/131119?s=40&v=4",
+          "name": "nblock",
+          "url": "https://github.com/nblock"
+        }
+      ]
+    },
+    {
       "title": "aquasecurity/trivy",
       "url": "https://github.com/aquasecurity/trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,052",
-      "forks": "1,001",
+      "stars": "40,062",
+      "forks": "1,003",
       "addStars": "1,091",
       "contributors": [
         {
@@ -642,75 +706,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/1254783?s=40&v=4",
           "name": "simar7",
           "url": "https://github.com/simar7"
-        }
-      ]
-    },
-    {
-      "title": "dsx-ai-factory/nvke",
-      "url": "https://github.com/dsx-ai-factory/nvke",
-      "description": "NVIDIA Kubernetes Engine (NVKE). A management plane for GPU Kubernetes on bare metal.",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "1,262",
-      "forks": "188",
-      "addStars": "1,202",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23304?s=40&v=4",
-          "name": "dims",
-          "url": "https://github.com/dims"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/104113?s=40&v=4",
-          "name": "TerryHowe",
-          "url": "https://github.com/TerryHowe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11739241?s=40&v=4",
-          "name": "danbudris",
-          "url": "https://github.com/danbudris"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/200289150?s=40&v=4",
-          "name": "lia-campbell",
-          "url": "https://github.com/lia-campbell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10234760?s=40&v=4",
-          "name": "jedimt",
-          "url": "https://github.com/jedimt"
-        }
-      ]
-    },
-    {
-      "title": "trufflesecurity/trufflehog",
-      "url": "https://github.com/trufflesecurity/trufflehog",
-      "description": "Find, verify, and analyze leaked credentials",
-      "language": "Go",
-      "languageColor": "#00ADD8",
-      "stars": "29,880",
-      "forks": "2,841",
-      "addStars": "1,052",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28698778?s=40&v=4",
-          "name": "lonmarsDev",
-          "url": "https://github.com/lonmarsDev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51393035?s=40&v=4",
-          "name": "roxanne-tampus",
-          "url": "https://github.com/roxanne-tampus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21311841?s=40&v=4",
-          "name": "ahrav",
-          "url": "https://github.com/ahrav"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6031416?s=40&v=4",
-          "name": "dustin-decker",
-          "url": "https://github.com/dustin-decker"
         }
       ]
     }

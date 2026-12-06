@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 08:53:29 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:18:27 GMT",
   "items": [
     {
       "title": "stablyai/orca",
@@ -10,8 +10,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "158,962",
-      "forks": "10,259",
+      "stars": "160,009",
+      "forks": "10,316",
       "addStars": "14,537",
       "contributors": [
         {
@@ -42,39 +42,39 @@
       ]
     },
     {
-      "title": "google-labs-code/stitch-skills",
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "title": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,828",
-      "forks": "1,931",
-      "addStars": "2,930",
+      "stars": "19,155",
+      "forks": "1,416",
+      "addStars": "2,111",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
-          "name": "JLXIA",
-          "url": "https://github.com/JLXIA"
+          "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
+          "name": "i-subham23",
+          "url": "https://github.com/i-subham23"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
-          "name": "davideast",
-          "url": "https://github.com/davideast"
+          "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
+          "name": "AbhinRustagi",
+          "url": "https://github.com/AbhinRustagi"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/201552351?s=40&v=4",
-          "name": "Emp1500",
-          "url": "https://github.com/Emp1500"
+          "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
+          "name": "ankit-thesys",
+          "url": "https://github.com/ankit-thesys"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4770?s=40&v=4",
-          "name": "dalmaer",
-          "url": "https://github.com/dalmaer"
+          "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&v=4",
+          "name": "zahlekhan",
+          "url": "https://github.com/zahlekhan"
         }
       ]
     },
@@ -84,8 +84,8 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,381",
-      "forks": "2,029",
+      "stars": "16,414",
+      "forks": "2,035",
       "addStars": "530",
       "contributors": [
         {
@@ -121,8 +121,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,990",
-      "forks": "2,769",
+      "stars": "22,087",
+      "forks": "2,777",
       "addStars": "1,728",
       "contributors": [
         {
@@ -153,39 +153,39 @@
       ]
     },
     {
-      "title": "thesysdev/openui",
-      "url": "https://github.com/thesysdev/openui",
-      "description": "The Open Standard for Generative UI",
+      "title": "google-labs-code/stitch-skills",
+      "url": "https://github.com/google-labs-code/stitch-skills",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,570",
-      "forks": "1,353",
-      "addStars": "2,111",
+      "stars": "16,950",
+      "forks": "1,940",
+      "addStars": "2,930",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
-          "name": "i-subham23",
-          "url": "https://github.com/i-subham23"
+          "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
+          "name": "JLXIA",
+          "url": "https://github.com/JLXIA"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/55152006?s=40&v=4",
-          "name": "AbhinRustagi",
-          "url": "https://github.com/AbhinRustagi"
+          "avatar": "https://avatars.githubusercontent.com/u/4570265?s=40&v=4",
+          "name": "davideast",
+          "url": "https://github.com/davideast"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/173031316?s=40&v=4",
-          "name": "ankit-thesys",
-          "url": "https://github.com/ankit-thesys"
+          "avatar": "https://avatars.githubusercontent.com/u/201552351?s=40&v=4",
+          "name": "Emp1500",
+          "url": "https://github.com/Emp1500"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/27266434?s=40&v=4",
-          "name": "zahlekhan",
-          "url": "https://github.com/zahlekhan"
+          "avatar": "https://avatars.githubusercontent.com/u/4770?s=40&v=4",
+          "name": "dalmaer",
+          "url": "https://github.com/dalmaer"
         }
       ]
     },
@@ -195,8 +195,8 @@
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "82,492",
-      "forks": "6,236",
+      "stars": "82,518",
+      "forks": "6,234",
       "addStars": "2,797",
       "contributors": [
         {
@@ -222,124 +222,13 @@
       ]
     },
     {
-      "title": "n8n-io/nod",
-      "url": "https://github.com/n8n-io/nod",
-      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "6,937",
-      "forks": "1,004",
-      "addStars": "2,161",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11021461?s=40&v=4",
-          "name": "aalises",
-          "url": "https://github.com/aalises"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16818300?s=40&v=4",
-          "name": "frstavares",
-          "url": "https://github.com/frstavares"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5105988?s=40&v=4",
-          "name": "riqwan",
-          "url": "https://github.com/riqwan"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5963309?s=40&v=4",
-          "name": "johancutych",
-          "url": "https://github.com/johancutych"
-        }
-      ]
-    },
-    {
-      "title": "hieunc229/mailflare",
-      "url": "https://github.com/hieunc229/mailflare",
-      "description": "Email and Workspace, open-source for Professionals and Teams",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "8,746",
-      "forks": "1,595",
-      "addStars": "894",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8464869?s=40&v=4",
-          "name": "hieunc229",
-          "url": "https://github.com/hieunc229"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/266144304?s=40&v=4",
-          "name": "bobmcdonald0",
-          "url": "https://github.com/bobmcdonald0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3892608?s=40&v=4",
-          "name": "ssthormess",
-          "url": "https://github.com/ssthormess"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9063990?s=40&v=4",
-          "name": "cankirca",
-          "url": "https://github.com/cankirca"
-        }
-      ]
-    },
-    {
-      "title": "danielmiessler/LifeOS",
-      "url": "https://github.com/danielmiessler/LifeOS",
-      "description": "⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "20,789",
-      "forks": "2,600",
-      "addStars": "408",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/50654?s=40&v=4",
-          "name": "danielmiessler",
-          "url": "https://github.com/danielmiessler"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1050379?s=40&v=4",
-          "name": "christauff",
-          "url": "https://github.com/christauff"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/260860065?s=40&v=4",
-          "name": "kaimagnus",
-          "url": "https://github.com/kaimagnus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1226059?s=40&v=4",
-          "name": "ksylvan",
-          "url": "https://github.com/ksylvan"
-        }
-      ]
-    },
-    {
       "title": "WhiteTowerAI/ohmygame",
       "url": "https://github.com/WhiteTowerAI/ohmygame",
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas. Bring your own key.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "5,558",
-      "forks": "638",
+      "stars": "5,619",
+      "forks": "643",
       "addStars": "1,590",
       "contributors": [
         {
@@ -375,8 +264,8 @@
       "description": "A lightweight, cloud-native GIS platform for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,235",
-      "forks": "1,059",
+      "stars": "9,249",
+      "forks": "1,065",
       "addStars": "313",
       "contributors": [
         {
@@ -397,13 +286,45 @@
       ]
     },
     {
+      "title": "WhiskeySockets/Baileys",
+      "url": "https://github.com/WhiskeySockets/Baileys",
+      "description": "Socket-based TS/JavaScript API for WhatsApp Web",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "11,877",
+      "forks": "3,589",
+      "addStars": "112",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8328864?s=40&v=4",
+          "name": "adiwajshing",
+          "url": "https://github.com/adiwajshing"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/52720753?s=40&v=4",
+          "name": "purpshell",
+          "url": "https://github.com/purpshell"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/55464917?s=40&v=4",
+          "name": "jlucaso1",
+          "url": "https://github.com/jlucaso1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1530997?s=40&v=4",
+          "name": "edgardmessias",
+          "url": "https://github.com/edgardmessias"
+        }
+      ]
+    },
+    {
       "title": "fluxerapp/fluxer",
       "url": "https://github.com/fluxerapp/fluxer",
       "description": "A free and open source instant messaging and VoIP chat app built for friends, groups, and communities.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,331",
-      "forks": "909",
+      "stars": "11,372",
+      "forks": "912",
       "addStars": "265",
       "contributors": [
         {
@@ -424,13 +345,124 @@
       ]
     },
     {
+      "title": "danielmiessler/LifeOS",
+      "url": "https://github.com/danielmiessler/LifeOS",
+      "description": "⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "20,803",
+      "forks": "2,601",
+      "addStars": "408",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/50654?s=40&v=4",
+          "name": "danielmiessler",
+          "url": "https://github.com/danielmiessler"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1050379?s=40&v=4",
+          "name": "christauff",
+          "url": "https://github.com/christauff"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/260860065?s=40&v=4",
+          "name": "kaimagnus",
+          "url": "https://github.com/kaimagnus"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1226059?s=40&v=4",
+          "name": "ksylvan",
+          "url": "https://github.com/ksylvan"
+        }
+      ]
+    },
+    {
+      "title": "Infisical/infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "32,509",
+      "forks": "2,785",
+      "addStars": "738",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
+          "name": "varonix0",
+          "url": "https://github.com/varonix0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
+          "name": "maidul98",
+          "url": "https://github.com/maidul98"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31166322?s=40&v=4",
+          "name": "akhilmhdh",
+          "url": "https://github.com/akhilmhdh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/78768277?s=40&v=4",
+          "name": "scott-ray-wilson",
+          "url": "https://github.com/scott-ray-wilson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65645666?s=40&v=4",
+          "name": "sheensantoscapadngan",
+          "url": "https://github.com/sheensantoscapadngan"
+        }
+      ]
+    },
+    {
+      "title": "n8n-io/nod",
+      "url": "https://github.com/n8n-io/nod",
+      "description": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "6,985",
+      "forks": "1,016",
+      "addStars": "2,161",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11021461?s=40&v=4",
+          "name": "aalises",
+          "url": "https://github.com/aalises"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16818300?s=40&v=4",
+          "name": "frstavares",
+          "url": "https://github.com/frstavares"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5105988?s=40&v=4",
+          "name": "riqwan",
+          "url": "https://github.com/riqwan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5963309?s=40&v=4",
+          "name": "johancutych",
+          "url": "https://github.com/johancutych"
+        }
+      ]
+    },
+    {
       "title": "trpc/trpc",
       "url": "https://github.com/trpc/trpc",
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "41,040",
-      "forks": "1,770",
+      "stars": "41,046",
+      "forks": "1,771",
       "addStars": "176",
       "contributors": [
         {
@@ -446,34 +478,103 @@
       ]
     },
     {
-      "title": "prisma/orm",
-      "url": "https://github.com/prisma/orm",
-      "description": "The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.",
+      "title": "Marker-Inc-Korea/AutoRAG",
+      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
+      "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "47,823",
-      "forks": "2,661",
-      "addStars": "103",
+      "stars": "6,661",
+      "forks": "569",
+      "addStars": "476",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1094804?s=40&v=4",
-          "name": "timsuchanek",
-          "url": "https://github.com/timsuchanek"
+          "avatar": "https://avatars.githubusercontent.com/u/28955029?s=40&v=4",
+          "name": "vkehfdl1",
+          "url": "https://github.com/vkehfdl1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/52275815?s=40&v=4",
-          "name": "prisma-bot",
-          "url": "https://github.com/prisma-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/96727832?s=40&v=4",
+          "name": "bwook00",
+          "url": "https://github.com/bwook00"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1328733?s=40&v=4",
-          "name": "Jolg42",
-          "url": "https://github.com/Jolg42"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4058327?s=40&v=4",
-          "name": "nikolasburk",
-          "url": "https://github.com/nikolasburk"
+          "avatar": "https://avatars.githubusercontent.com/u/238992291?s=40&v=4",
+          "name": "sisyphus-dev-ai",
+          "url": "https://github.com/sisyphus-dev-ai"
+        }
+      ]
+    },
+    {
+      "title": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "3,547",
+      "forks": "7,451",
+      "addStars": "557",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
+          "name": "ArnasDon",
+          "url": "https://github.com/ArnasDon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53806989?s=40&v=4",
+          "name": "ivanmercedes",
+          "url": "https://github.com/ivanmercedes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68306729?s=40&v=4",
+          "name": "opastorello",
+          "url": "https://github.com/opastorello"
+        }
+      ]
+    },
+    {
+      "title": "hieunc229/mailflare",
+      "url": "https://github.com/hieunc229/mailflare",
+      "description": "Email and Workspace, open-source for Professionals and Teams",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "8,785",
+      "forks": "1,604",
+      "addStars": "894",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8464869?s=40&v=4",
+          "name": "hieunc229",
+          "url": "https://github.com/hieunc229"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/266144304?s=40&v=4",
+          "name": "bobmcdonald0",
+          "url": "https://github.com/bobmcdonald0"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3892608?s=40&v=4",
+          "name": "ssthormess",
+          "url": "https://github.com/ssthormess"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9063990?s=40&v=4",
+          "name": "cankirca",
+          "url": "https://github.com/cankirca"
         }
       ]
     },
@@ -483,8 +584,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "217,353",
-      "forks": "11,652",
+      "stars": "217,546",
+      "forks": "11,655",
       "addStars": "5,254",
       "contributors": [
         {
@@ -520,8 +621,8 @@
       "description": "Art and animation, written as code. Illustrations, loops, interactive web art, launch-videos and scored films in dozens of styles, identical on every render.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,791",
-      "forks": "250",
+      "stars": "2,842",
+      "forks": "256",
       "addStars": "638",
       "contributors": [
         {
@@ -543,75 +644,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/327019954?s=40&v=4",
           "name": "alexgr-agent",
           "url": "https://github.com/alexgr-agent"
-        }
-      ]
-    },
-    {
-      "title": "Marker-Inc-Korea/AutoRAG",
-      "url": "https://github.com/Marker-Inc-Korea/AutoRAG",
-      "description": "Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "6,606",
-      "forks": "567",
-      "addStars": "476",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28955029?s=40&v=4",
-          "name": "vkehfdl1",
-          "url": "https://github.com/vkehfdl1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/96727832?s=40&v=4",
-          "name": "bwook00",
-          "url": "https://github.com/bwook00"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/238992291?s=40&v=4",
-          "name": "sisyphus-dev-ai",
-          "url": "https://github.com/sisyphus-dev-ai"
-        }
-      ]
-    },
-    {
-      "title": "Infisical/infisical",
-      "url": "https://github.com/Infisical/infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "32,181",
-      "forks": "2,736",
-      "addStars": "738",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
-          "name": "varonix0",
-          "url": "https://github.com/varonix0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9300960?s=40&v=4",
-          "name": "maidul98",
-          "url": "https://github.com/maidul98"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31166322?s=40&v=4",
-          "name": "akhilmhdh",
-          "url": "https://github.com/akhilmhdh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/78768277?s=40&v=4",
-          "name": "scott-ray-wilson",
-          "url": "https://github.com/scott-ray-wilson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65645666?s=40&v=4",
-          "name": "sheensantoscapadngan",
-          "url": "https://github.com/sheensantoscapadngan"
         }
       ]
     }

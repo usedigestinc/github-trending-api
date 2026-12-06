@@ -2,96 +2,42 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 08:53:29 GMT",
+  "pubDate": "Sun, 06 Dec 2026 21:18:27 GMT",
   "items": [
     {
-      "title": "WhiskeySockets/Baileys",
-      "url": "https://github.com/WhiskeySockets/Baileys",
-      "description": "Socket-based TS/JavaScript API for WhatsApp Web",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "11,864",
-      "forks": "3,584",
-      "addStars": "112",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8328864?s=40&v=4",
-          "name": "adiwajshing",
-          "url": "https://github.com/adiwajshing"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/52720753?s=40&v=4",
-          "name": "purpshell",
-          "url": "https://github.com/purpshell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55464917?s=40&v=4",
-          "name": "jlucaso1",
-          "url": "https://github.com/jlucaso1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1530997?s=40&v=4",
-          "name": "edgardmessias",
-          "url": "https://github.com/edgardmessias"
-        }
-      ]
-    },
-    {
-      "title": "greensock/GSAP",
-      "url": "https://github.com/greensock/GSAP",
-      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
+      "title": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "31,885",
-      "forks": "2,536",
-      "addStars": "455",
+      "stars": "64,763",
+      "forks": "9,594",
+      "addStars": "1,433",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2389714?s=40&v=4",
-          "name": "jackdoyle",
-          "url": "https://github.com/jackdoyle"
+          "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
+          "name": "coreyhaines31",
+          "url": "https://github.com/coreyhaines31"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3691490?s=40&v=4",
-          "name": "PeterDaveHello",
-          "url": "https://github.com/PeterDaveHello"
-        }
-      ]
-    },
-    {
-      "title": "elviscjn-cjn/antigravity-context-viewer",
-      "url": "https://github.com/elviscjn-cjn/antigravity-context-viewer",
-      "description": "Antigravity Context Viewer · Context Meter · Model Quota · Auto Switch · Speed · Heatmap · Cost · Next-Prompt · Native Settings · Auto-Recover · Patch-Free i18n · CLI",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "2,618",
-      "forks": "180",
-      "addStars": "781",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/222974762?s=40&v=4",
-          "name": "elviscjn-cjn",
-          "url": "https://github.com/elviscjn-cjn"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/19864447?s=40&v=4",
-          "name": "web-flow",
-          "url": "https://github.com/web-flow"
+          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
+          "name": "rudycelekli",
+          "url": "https://github.com/rudycelekli"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/137604312?s=40&v=4",
-          "name": "NUTTCHGROUP",
-          "url": "https://github.com/NUTTCHGROUP"
+          "avatar": "https://avatars.githubusercontent.com/u/93219218?s=40&v=4",
+          "name": "aaronbeashel",
+          "url": "https://github.com/aaronbeashel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/83320725?s=40&v=4",
-          "name": "Tswatery",
-          "url": "https://github.com/Tswatery"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/186909410?s=40&v=4",
-          "name": "x1051445024",
-          "url": "https://github.com/x1051445024"
+          "avatar": "https://avatars.githubusercontent.com/u/97516177?s=40&v=4",
+          "name": "FekyBaz",
+          "url": "https://github.com/FekyBaz"
         }
       ]
     },
@@ -101,8 +47,8 @@
       "description": "🚀 Transparent proxy injector for Antigravity. Force SOCKS5/HTTP proxy without TUN mode on Windows. | 专为 Antigravity 打造的免 TUN 强制代理工具，支持 DLL 注入与进程流量劫持。",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "6,651",
-      "forks": "416",
+      "stars": "6,675",
+      "forks": "418",
       "addStars": "521",
       "contributors": [
         {
@@ -133,8 +79,8 @@
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "205,590",
-      "forks": "11,851",
+      "stars": "205,891",
+      "forks": "11,875",
       "addStars": "4,819",
       "contributors": [
         {
@@ -170,8 +116,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "120,429",
-      "forks": "37,173",
+      "stars": "120,485",
+      "forks": "37,180",
       "addStars": "798",
       "contributors": [
         {
@@ -202,39 +148,24 @@
       ]
     },
     {
-      "title": "coreyhaines31/marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "title": "greensock/GSAP",
+      "url": "https://github.com/greensock/GSAP",
+      "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "64,624",
-      "forks": "9,567",
-      "addStars": "1,433",
+      "stars": "31,920",
+      "forks": "2,540",
+      "addStars": "455",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
-          "name": "coreyhaines31",
-          "url": "https://github.com/coreyhaines31"
+          "avatar": "https://avatars.githubusercontent.com/u/2389714?s=40&v=4",
+          "name": "jackdoyle",
+          "url": "https://github.com/jackdoyle"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/93219218?s=40&v=4",
-          "name": "aaronbeashel",
-          "url": "https://github.com/aaronbeashel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97516177?s=40&v=4",
-          "name": "FekyBaz",
-          "url": "https://github.com/FekyBaz"
+          "avatar": "https://avatars.githubusercontent.com/u/3691490?s=40&v=4",
+          "name": "PeterDaveHello",
+          "url": "https://github.com/PeterDaveHello"
         }
       ]
     }
