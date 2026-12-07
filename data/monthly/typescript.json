@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 21:18:27 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:51:26 GMT",
   "items": [
     {
       "title": "backnotprop/plannotator",
@@ -10,9 +10,9 @@
       "description": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,716",
-      "forks": "1,437",
-      "addStars": "6,788",
+      "stars": "16,781",
+      "forks": "1,442",
+      "addStars": "6,904",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7244317?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,950",
-      "forks": "1,940",
-      "addStars": "8,026",
+      "stars": "17,075",
+      "forks": "1,924",
+      "addStars": "8,309",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43076783?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "91,062",
-      "forks": "15,681",
-      "addStars": "43,200",
+      "stars": "91,684",
+      "forks": "15,746",
+      "addStars": "42,374",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/51714798?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "Open-source Grok Bot alternative with a virtual machine that bots can use",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,004",
-      "forks": "4,412",
-      "addStars": "18,546",
+      "stars": "31,107",
+      "forks": "4,427",
+      "addStars": "16,838",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/46266943?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,784",
-      "forks": "1,423",
-      "addStars": "8,860",
+      "stars": "14,917",
+      "forks": "1,443",
+      "addStars": "8,868",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "217,546",
-      "forks": "11,655",
-      "addStars": "19,055",
+      "stars": "217,759",
+      "forks": "11,628",
+      "addStars": "19,178",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "86,472",
-      "forks": "16,406",
-      "addStars": "2,667",
+      "stars": "86,489",
+      "forks": "16,407",
+      "addStars": "2,467",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28616219?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "25,355",
-      "forks": "2,281",
-      "addStars": "7,955",
+      "stars": "25,491",
+      "forks": "2,289",
+      "addStars": "8,018",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18239147?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "42,562",
-      "forks": "3,795",
-      "addStars": "4,364",
+      "stars": "42,632",
+      "forks": "3,804",
+      "addStars": "4,344",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32676955?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,690",
-      "forks": "2,063",
-      "addStars": "5,701",
+      "stars": "22,715",
+      "forks": "2,064",
+      "addStars": "5,717",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11162004?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "101,963",
-      "forks": "7,095",
-      "addStars": "2,663",
+      "stars": "101,990",
+      "forks": "7,099",
+      "addStars": "2,690",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/883973?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "62,948",
-      "forks": "9,269",
-      "addStars": "15,047",
+      "stars": "63,099",
+      "forks": "9,300",
+      "addStars": "14,953",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9307356?s=40&v=4",
@@ -434,9 +434,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,087",
-      "forks": "2,777",
-      "addStars": "6,468",
+      "stars": "22,200",
+      "forks": "2,767",
+      "addStars": "6,624",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -471,9 +471,9 @@
       "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,795",
-      "forks": "1,880",
-      "addStars": "4,622",
+      "stars": "14,820",
+      "forks": "1,883",
+      "addStars": "4,585",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1574202?s=40&v=4",
@@ -494,11 +494,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/5299031?s=40&v=4",
           "name": "kevin9327",
           "url": "https://github.com/kevin9327"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/67006255?s=40&v=4",
-          "name": "Ayush7614",
-          "url": "https://github.com/Ayush7614"
         }
       ]
     },
@@ -508,9 +503,9 @@
       "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,423",
+      "stars": "19,451",
       "forks": "1,552",
-      "addStars": "2,432",
+      "addStars": "2,467",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8867023?s=40&v=4",
@@ -540,9 +535,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "160,009",
-      "forks": "10,316",
-      "addStars": "42,246",
+      "stars": "161,802",
+      "forks": "10,402",
+      "addStars": "43,153",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
@@ -577,9 +572,9 @@
       "description": "An open-source AI coding agent that lives in your terminal.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "31,164",
-      "forks": "3,615",
-      "addStars": "2,257",
+      "stars": "31,180",
+      "forks": "3,620",
+      "addStars": "2,252",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1166785?s=40&v=4",
@@ -602,9 +597,9 @@
           "url": "https://github.com/tanzhenxin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/269191875?s=40&v=4",
-          "name": "qwen-code-dev-bot",
-          "url": "https://github.com/qwen-code-dev-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/3007091?s=40&v=4",
+          "name": "doudouOUC",
+          "url": "https://github.com/doudouOUC"
         }
       ]
     },
@@ -614,9 +609,9 @@
       "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,988",
-      "forks": "5,090",
-      "addStars": "2,501",
+      "stars": "34,013",
+      "forks": "5,093",
+      "addStars": "2,507",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19957?s=40&v=4",
@@ -646,9 +641,9 @@
       "description": "Open-source Grok Bot alternative. Choose your own model and sandbox.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,194",
-      "forks": "1,979",
-      "addStars": "4,036",
+      "stars": "11,250",
+      "forks": "1,986",
+      "addStars": "3,975",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3090527?s=40&v=4",
@@ -683,9 +678,9 @@
       "description": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "84,468",
-      "forks": "9,689",
-      "addStars": "1,141",
+      "stars": "84,485",
+      "forks": "9,680",
+      "addStars": "1,048",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49056869?s=40&v=4",

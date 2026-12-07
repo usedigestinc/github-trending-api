@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 06 Dec 2026 21:18:27 GMT",
+  "pubDate": "Mon, 07 Dec 2026 09:51:26 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,9 +10,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,507",
-      "forks": "781",
-      "addStars": "639",
+      "stars": "10,924",
+      "forks": "819",
+      "addStars": "1,004",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,024",
-      "forks": "3,665",
-      "addStars": "580",
+      "stars": "35,074",
+      "forks": "3,668",
+      "addStars": "552",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22748003?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "NVForever Rebuilt New Vegas Game Engine in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "369",
-      "forks": "58",
-      "addStars": "136",
+      "stars": "377",
+      "forks": "62",
+      "addStars": "135",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/236273649?s=40&v=4",
@@ -111,14 +111,51 @@
       ]
     },
     {
+      "title": "grapedjuice/ytm-rs",
+      "url": "https://github.com/grapedjuice/ytm-rs",
+      "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,473",
+      "forks": "285",
+      "addStars": "1,535",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/82706397?s=40&v=4",
+          "name": "grapedjuice",
+          "url": "https://github.com/grapedjuice"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63070779?s=40&v=4",
+          "name": "Sukooo",
+          "url": "https://github.com/Sukooo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88944321?s=40&v=4",
+          "name": "Ninso112",
+          "url": "https://github.com/Ninso112"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45769595?s=40&v=4",
+          "name": "Pelotrio",
+          "url": "https://github.com/Pelotrio"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21232853?s=40&v=4",
+          "name": "Juanpalai",
+          "url": "https://github.com/Juanpalai"
+        }
+      ]
+    },
+    {
       "title": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,572",
-      "forks": "21,804",
-      "addStars": "1,519",
+      "stars": "133,713",
+      "forks": "21,831",
+      "addStars": "1,572",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
