@@ -2,22 +2,27 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 09:51:26 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:59:55 GMT",
   "items": [
     {
-      "title": "dmtrKovalenko/fframes",
-      "url": "https://github.com/dmtrKovalenko/fframes",
-      "description": "programmatic video rendering framework that is actually fast",
+      "title": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,183",
-      "forks": "191",
-      "addStars": "480",
+      "stars": "11,935",
+      "forks": "955",
+      "addStars": "1,026",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
-          "name": "dmtrKovalenko",
-          "url": "https://github.com/dmtrKovalenko"
+          "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
+          "name": "anerli",
+          "url": "https://github.com/anerli"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32600629?s=40&v=4",
+          "name": "thrgreenwald",
+          "url": "https://github.com/thrgreenwald"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -25,19 +30,147 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/21375952?s=40&v=4",
-          "name": "ryanleecode",
-          "url": "https://github.com/ryanleecode"
+          "avatar": "https://avatars.githubusercontent.com/u/224122452?s=40&v=4",
+          "name": "ambikeesshh",
+          "url": "https://github.com/ambikeesshh"
+        }
+      ]
+    },
+    {
+      "title": "flectar/mail",
+      "url": "https://github.com/flectar/mail",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,114",
+      "forks": "252",
+      "addStars": "270",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/15818451?s=40&v=4",
+          "name": "iamdarkle",
+          "url": "https://github.com/iamdarkle"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44445391?s=40&v=4",
-          "name": "ashtonchew",
-          "url": "https://github.com/ashtonchew"
+          "avatar": "https://avatars.githubusercontent.com/u/1499374?s=40&v=4",
+          "name": "springmin",
+          "url": "https://github.com/springmin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/23433198?s=40&v=4",
-          "name": "kremnyi",
-          "url": "https://github.com/kremnyi"
+          "avatar": "https://avatars.githubusercontent.com/u/95515188?s=40&v=4",
+          "name": "MoeShinX",
+          "url": "https://github.com/MoeShinX"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1968736?s=40&v=4",
+          "name": "nickalie",
+          "url": "https://github.com/nickalie"
+        }
+      ]
+    },
+    {
+      "title": "GeorgeXie2333/usque-app",
+      "url": "https://github.com/GeorgeXie2333/usque-app",
+      "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "645",
+      "forks": "96",
+      "addStars": "40",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&v=4",
+          "name": "GeorgeXie2333",
+          "url": "https://github.com/GeorgeXie2333"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29148882?s=40&v=4",
+          "name": "Diniboy1123",
+          "url": "https://github.com/Diniboy1123"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20227709?s=40&v=4",
+          "name": "HynoR",
+          "url": "https://github.com/HynoR"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48514997?s=40&v=4",
+          "name": "DevonTM",
+          "url": "https://github.com/DevonTM"
+        }
+      ]
+    },
+    {
+      "title": "trycua/cua",
+      "url": "https://github.com/trycua/cua",
+      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "34,959",
+      "forks": "2,627",
+      "addStars": "342",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&v=4",
+          "name": "f-trycua",
+          "url": "https://github.com/f-trycua"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3820588?s=40&v=4",
+          "name": "ddupont808",
+          "url": "https://github.com/ddupont808"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44902825?s=40&v=4",
+          "name": "injaneity",
+          "url": "https://github.com/injaneity"
+        }
+      ]
+    },
+    {
+      "title": "trymirai/uzu",
+      "url": "https://github.com/trymirai/uzu",
+      "description": "A high-performance inference engine for AI models",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "3,573",
+      "forks": "258",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/83587632?s=40&v=4",
+          "name": "uuuvn",
+          "url": "https://github.com/uuuvn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8983647?s=40&v=4",
+          "name": "eugenebokhan",
+          "url": "https://github.com/eugenebokhan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/46629671?s=40&v=4",
+          "name": "CC-Yeh",
+          "url": "https://github.com/CC-Yeh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5617556?s=40&v=4",
+          "name": "agolokoz",
+          "url": "https://github.com/agolokoz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13415959?s=40&v=4",
+          "name": "alexxale",
+          "url": "https://github.com/alexxale"
         }
       ]
     },
@@ -47,9 +180,9 @@
       "description": "The Most Private Anti-Detect Browser 🍩",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,847",
-      "forks": "527",
-      "addStars": "213",
+      "stars": "4,878",
+      "forks": "529",
+      "addStars": "95",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2717306?s=40&v=4",
@@ -69,39 +202,76 @@
       ]
     },
     {
-      "title": "LadybirdBrowser/ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
+      "title": "storytold/photocraft",
+      "url": "https://github.com/storytold/photocraft",
+      "description": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "70,848",
-      "forks": "3,427",
-      "addStars": "159",
+      "stars": "83,577",
+      "forks": "14,612",
+      "addStars": "221",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
-          "name": "awesomekling",
-          "url": "https://github.com/awesomekling"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5600524?s=40&v=4",
-          "name": "trflynn89",
-          "url": "https://github.com/trflynn89"
+          "avatar": "https://avatars.githubusercontent.com/u/1736570?s=40&v=4",
+          "name": "davidmann4",
+          "url": "https://github.com/davidmann4"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/45686940?s=40&v=4",
-          "name": "kalenikaliaksandr",
-          "url": "https://github.com/kalenikaliaksandr"
+          "avatar": "https://avatars.githubusercontent.com/u/67543387?s=40&v=4",
+          "name": "aiongg",
+          "url": "https://github.com/aiongg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/222642?s=40&v=4",
-          "name": "AtkinsSJ",
-          "url": "https://github.com/AtkinsSJ"
+          "avatar": "https://avatars.githubusercontent.com/u/164435053?s=40&v=4",
+          "name": "yoriswind",
+          "url": "https://github.com/yoriswind"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/35911232?s=40&v=4",
-          "name": "shannonbooth",
-          "url": "https://github.com/shannonbooth"
+          "avatar": "https://avatars.githubusercontent.com/u/39263?s=40&v=4",
+          "name": "echelon",
+          "url": "https://github.com/echelon"
+        }
+      ]
+    },
+    {
+      "title": "dmtrKovalenko/fframes",
+      "url": "https://github.com/dmtrKovalenko/fframes",
+      "description": "programmatic video rendering framework that is actually fast",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "6,336",
+      "forks": "198",
+      "addStars": "252",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
+          "name": "dmtrKovalenko",
+          "url": "https://github.com/dmtrKovalenko"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21375952?s=40&v=4",
+          "name": "ryanleecode",
+          "url": "https://github.com/ryanleecode"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23433198?s=40&v=4",
+          "name": "kremnyi",
+          "url": "https://github.com/kremnyi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44445391?s=40&v=4",
+          "name": "ashtonchew",
+          "url": "https://github.com/ashtonchew"
         }
       ]
     }

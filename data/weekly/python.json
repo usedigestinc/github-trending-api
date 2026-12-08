@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Mon, 07 Dec 2026 09:51:26 GMT",
+  "pubDate": "Tue, 08 Dec 2026 02:59:55 GMT",
   "items": [
     {
       "title": "p-e-w/heretic",
@@ -10,9 +10,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "46,167",
-      "forks": "9,040",
-      "addStars": "2,057",
+      "stars": "46,290",
+      "forks": "9,143",
+      "addStars": "2,245",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
@@ -37,46 +37,14 @@
       ]
     },
     {
-      "title": "mvanhorn/last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "81,652",
-      "forks": "7,570",
-      "addStars": "4,233",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
-          "name": "mvanhorn",
-          "url": "https://github.com/mvanhorn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
-          "name": "tmchow",
-          "url": "https://github.com/tmchow"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
-          "name": "iliaal",
-          "url": "https://github.com/iliaal"
-        }
-      ]
-    },
-    {
       "title": "zhouxiaoka/autoclip",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,851",
-      "forks": "3,103",
-      "addStars": "4,162",
+      "stars": "23,065",
+      "forks": "3,067",
+      "addStars": "3,834",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/78066887?s=40&v=4",
@@ -106,14 +74,46 @@
       ]
     },
     {
+      "title": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "81,986",
+      "forks": "7,532",
+      "addStars": "3,959",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
+          "name": "mvanhorn",
+          "url": "https://github.com/mvanhorn"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/517103?s=40&v=4",
+          "name": "tmchow",
+          "url": "https://github.com/tmchow"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/158724?s=40&v=4",
+          "name": "iliaal",
+          "url": "https://github.com/iliaal"
+        }
+      ]
+    },
+    {
       "title": "elementalsouls/Claude-BugHunter",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "36,088",
-      "forks": "3,542",
-      "addStars": "7,983",
+      "stars": "36,398",
+      "forks": "3,489",
+      "addStars": "6,959",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -138,120 +138,14 @@
       ]
     },
     {
-      "title": "ayghri/i-have-adhd",
-      "url": "https://github.com/ayghri/i-have-adhd",
-      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "65,081",
-      "forks": "3,834",
-      "addStars": "1,927",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32200675?s=40&v=4",
-          "name": "ayghri",
-          "url": "https://github.com/ayghri"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35212698?s=40&v=4",
-          "name": "thejesh23",
-          "url": "https://github.com/thejesh23"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116559191?s=40&v=4",
-          "name": "SillyDark",
-          "url": "https://github.com/SillyDark"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57289446?s=40&v=4",
-          "name": "commie70",
-          "url": "https://github.com/commie70"
-        }
-      ]
-    },
-    {
-      "title": "CloakHQ/CloakBrowser",
-      "url": "https://github.com/CloakHQ/CloakBrowser",
-      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "35,592",
-      "forks": "3,050",
-      "addStars": "2,025",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/263726196?s=40&v=4",
-          "name": "Cloak-HQ",
-          "url": "https://github.com/Cloak-HQ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/189992797?s=40&v=4",
-          "name": "evelaa123",
-          "url": "https://github.com/evelaa123"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7827228?s=40&v=4",
-          "name": "Durafen",
-          "url": "https://github.com/Durafen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19909783?s=40&v=4",
-          "name": "honor2030",
-          "url": "https://github.com/honor2030"
-        }
-      ]
-    },
-    {
-      "title": "figma/mcp-server-guide",
-      "url": "https://github.com/figma/mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "2,484",
-      "forks": "309",
-      "addStars": "244",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
-          "name": "ebentley-figma",
-          "url": "https://github.com/ebentley-figma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/234063059?s=40&v=4",
-          "name": "dwong-figma",
-          "url": "https://github.com/dwong-figma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/123996369?s=40&v=4",
-          "name": "amuttur-figma",
-          "url": "https://github.com/amuttur-figma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/126205200?s=40&v=4",
-          "name": "mwilliams-figma",
-          "url": "https://github.com/mwilliams-figma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "andrewyng/openworker",
       "url": "https://github.com/andrewyng/openworker",
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,715",
-      "forks": "3,206",
-      "addStars": "1,533",
+      "stars": "21,942",
+      "forks": "3,250",
+      "addStars": "2,146",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -281,34 +175,39 @@
       ]
     },
     {
-      "title": "henriquesebastiao/downtify",
-      "url": "https://github.com/henriquesebastiao/downtify",
-      "description": "Download and listen to your music, playlists, and podcasts, along with album art and metadata",
+      "title": "figma/mcp-server-guide",
+      "url": "https://github.com/figma/mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,298",
-      "forks": "144",
-      "addStars": "169",
+      "stars": "2,492",
+      "forks": "309",
+      "addStars": "253",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/85202803?s=40&v=4",
-          "name": "henriquesebastiao",
-          "url": "https://github.com/henriquesebastiao"
+          "avatar": "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
+          "name": "ebentley-figma",
+          "url": "https://github.com/ebentley-figma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/234063059?s=40&v=4",
+          "name": "dwong-figma",
+          "url": "https://github.com/dwong-figma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/123996369?s=40&v=4",
+          "name": "amuttur-figma",
+          "url": "https://github.com/amuttur-figma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/126205200?s=40&v=4",
+          "name": "mwilliams-figma",
+          "url": "https://github.com/mwilliams-figma"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/266700114?s=40&v=4",
-          "name": "BigBrownMF69",
-          "url": "https://github.com/BigBrownMF69"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10100215?s=40&v=4",
-          "name": "fvidals",
-          "url": "https://github.com/fvidals"
         }
       ]
     },
@@ -318,9 +217,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,874",
-      "forks": "2,475",
-      "addStars": "600",
+      "stars": "25,039",
+      "forks": "2,552",
+      "addStars": "867",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
@@ -345,14 +244,83 @@
       ]
     },
     {
+      "title": "CloakHQ/CloakBrowser",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "35,632",
+      "forks": "3,050",
+      "addStars": "967",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/263726196?s=40&v=4",
+          "name": "Cloak-HQ",
+          "url": "https://github.com/Cloak-HQ"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/189992797?s=40&v=4",
+          "name": "evelaa123",
+          "url": "https://github.com/evelaa123"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7827228?s=40&v=4",
+          "name": "Durafen",
+          "url": "https://github.com/Durafen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19909783?s=40&v=4",
+          "name": "honor2030",
+          "url": "https://github.com/honor2030"
+        }
+      ]
+    },
+    {
+      "title": "ayghri/i-have-adhd",
+      "url": "https://github.com/ayghri/i-have-adhd",
+      "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "65,308",
+      "forks": "3,846",
+      "addStars": "2,113",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32200675?s=40&v=4",
+          "name": "ayghri",
+          "url": "https://github.com/ayghri"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35212698?s=40&v=4",
+          "name": "thejesh23",
+          "url": "https://github.com/thejesh23"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/116559191?s=40&v=4",
+          "name": "SillyDark",
+          "url": "https://github.com/SillyDark"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57289446?s=40&v=4",
+          "name": "commie70",
+          "url": "https://github.com/commie70"
+        }
+      ]
+    },
+    {
       "title": "XiaoYouChR/Ghost-Downloader-3",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "description": "The only downloader you need. 下载器的集大成者。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,036",
-      "forks": "1,785",
-      "addStars": "4,098",
+      "stars": "25,112",
+      "forks": "1,729",
+      "addStars": "3,448",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87308195?s=40&v=4",
@@ -377,39 +345,24 @@
       ]
     },
     {
-      "title": "HKUDS/CLI-Anything",
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "title": "davila7/claude-code-templates",
+      "url": "https://github.com/davila7/claude-code-templates",
+      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "71,613",
-      "forks": "6,729",
-      "addStars": "3,567",
+      "stars": "34,895",
+      "forks": "4,305",
+      "addStars": "454",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
-          "name": "yuh-yang",
-          "url": "https://github.com/yuh-yang"
+          "avatar": "https://avatars.githubusercontent.com/u/6216945?s=40&v=4",
+          "name": "davila7",
+          "url": "https://github.com/davila7"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76622021?s=40&v=4",
-          "name": "AiMiDi",
-          "url": "https://github.com/AiMiDi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76780961?s=40&v=4",
-          "name": "omerarslan0",
-          "url": "https://github.com/omerarslan0"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26110883?s=40&v=4",
-          "name": "hito0512",
-          "url": "https://github.com/hito0512"
         }
       ]
     },
@@ -419,9 +372,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,789",
-      "forks": "711",
-      "addStars": "4,453",
+      "stars": "8,994",
+      "forks": "834",
+      "addStars": "5,720",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
@@ -441,46 +394,14 @@
       ]
     },
     {
-      "title": "Alishahryar1/free-claude-code",
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "77,884",
-      "forks": "12,156",
-      "addStars": "3,869",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
-          "name": "Alishahryar1",
-          "url": "https://github.com/Alishahryar1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49880456?s=40&v=4",
-          "name": "Tanishq-1",
-          "url": "https://github.com/Tanishq-1"
-        }
-      ]
-    },
-    {
       "title": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,143",
-      "forks": "1,636",
-      "addStars": "611",
+      "stars": "8,616",
+      "forks": "1,726",
+      "addStars": "1,309",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -505,34 +426,66 @@
       ]
     },
     {
-      "title": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "title": "Alishahryar1/free-claude-code",
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,130",
-      "forks": "567",
-      "addStars": "232",
+      "stars": "78,025",
+      "forks": "12,177",
+      "addStars": "3,528",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
-          "name": "philschmid",
-          "url": "https://github.com/philschmid"
+          "avatar": "https://avatars.githubusercontent.com/u/20476625?s=40&v=4",
+          "name": "Alishahryar1",
+          "url": "https://github.com/Alishahryar1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
-          "name": "markmcd",
-          "url": "https://github.com/markmcd"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13262395?s=40&v=4",
-          "name": "holtskinner",
-          "url": "https://github.com/holtskinner"
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&v=4",
-          "name": "thorwebdev",
-          "url": "https://github.com/thorwebdev"
+          "avatar": "https://avatars.githubusercontent.com/u/49880456?s=40&v=4",
+          "name": "Tanishq-1",
+          "url": "https://github.com/Tanishq-1"
+        }
+      ]
+    },
+    {
+      "title": "astral-sh/ty",
+      "url": "https://github.com/astral-sh/ty",
+      "description": "An extremely fast Python type checker and language server, written in Rust.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "20,586",
+      "forks": "364",
+      "addStars": "411",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2586601?s=40&v=4",
+          "name": "zanieb",
+          "url": "https://github.com/zanieb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66076021?s=40&v=4",
+          "name": "AlexWaygood",
+          "url": "https://github.com/AlexWaygood"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1309177?s=40&v=4",
+          "name": "charliermarsh",
+          "url": "https://github.com/charliermarsh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4209276?s=40&v=4",
+          "name": "sharkdp",
+          "url": "https://github.com/sharkdp"
         }
       ]
     },
@@ -542,9 +495,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,852",
-      "forks": "10,058",
-      "addStars": "3,013",
+      "stars": "75,983",
+      "forks": "10,014",
+      "addStars": "2,497",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
@@ -570,28 +523,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/16349082?s=40&v=4",
           "name": "readlnh",
           "url": "https://github.com/readlnh"
-        }
-      ]
-    },
-    {
-      "title": "davila7/claude-code-templates",
-      "url": "https://github.com/davila7/claude-code-templates",
-      "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "34,871",
-      "forks": "4,290",
-      "addStars": "604",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6216945?s=40&v=4",
-          "name": "davila7",
-          "url": "https://github.com/davila7"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
         }
       ]
     }
