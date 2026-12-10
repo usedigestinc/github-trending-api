@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:47:44 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:10:10 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,9 +10,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,521",
-      "forks": "1,861",
-      "addStars": "602",
+      "stars": "10,089",
+      "forks": "1,903",
+      "addStars": "601",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -42,8 +42,8 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,693",
-      "forks": "7,959",
+      "stars": "82,943",
+      "forks": "7,978",
       "addStars": "344",
       "contributors": [
         {
@@ -74,9 +74,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,960",
-      "forks": "7,887",
-      "addStars": "1,563",
+      "stars": "68,556",
+      "forks": "8,234",
+      "addStars": "1,573",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23314389?s=40&v=4",
@@ -108,12 +108,12 @@
     {
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,300",
-      "forks": "1,924",
-      "addStars": "282",
+      "stars": "20,773",
+      "forks": "1,954",
+      "addStars": "265",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,379",
-      "forks": "1,970",
-      "addStars": "241",
+      "stars": "9,921",
+      "forks": "2,018",
+      "addStars": "264",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,419",
-      "forks": "3,662",
-      "addStars": "50",
+      "stars": "43,448",
+      "forks": "3,663",
+      "addStars": "51",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/234610432?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,308",
-      "forks": "1,114",
-      "addStars": "66",
+      "stars": "15,339",
+      "forks": "1,120",
+      "addStars": "74",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26547576?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,390",
-      "forks": "986",
-      "addStars": "842",
+      "stars": "10,640",
+      "forks": "1,012",
+      "addStars": "716",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
@@ -286,9 +286,9 @@
       "description": "GitHub Copilot CLI brings the power of Copilot coding agent directly to your terminal.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,539",
-      "forks": "1,977",
-      "addStars": "14",
+      "stars": "11,549",
+      "forks": "1,976",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1682753?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "200,549",
-      "forks": "15,333",
-      "addStars": "203",
+      "stars": "200,642",
+      "forks": "15,345",
+      "addStars": "204",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4017093?s=40&v=4",
@@ -340,9 +340,9 @@
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "60,199",
-      "forks": "4,569",
-      "addStars": "152",
+      "stars": "60,268",
+      "forks": "4,576",
+      "addStars": "171",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/132531341?s=40&v=4",
@@ -377,9 +377,9 @@
       "description": "MCP Server for Computer Use in Windows",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,651",
-      "forks": "1,353",
-      "addStars": "44",
+      "stars": "12,705",
+      "forks": "1,360",
+      "addStars": "47",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127664852?s=40&v=4",
@@ -409,9 +409,9 @@
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "62,276",
-      "forks": "7,914",
-      "addStars": "95",
+      "stars": "62,431",
+      "forks": "7,938",
+      "addStars": "276",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32987599?s=40&v=4",
@@ -436,14 +436,46 @@
       ]
     },
     {
+      "title": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "description": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "51,252",
+      "forks": "7,447",
+      "addStars": "113",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
+          "name": "sickn33",
+          "url": "https://github.com/sickn33"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
+          "name": "sck000",
+          "url": "https://github.com/sck000"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
+          "name": "WHOISABHISHEKADHIKARI",
+          "url": "https://github.com/WHOISABHISHEKADHIKARI"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
       "title": "Usagi-org/ai-goofish-monitor",
       "url": "https://github.com/Usagi-org/ai-goofish-monitor",
       "description": "基于 Playwright 和AI实现的闲鱼多任务实时/定时监控与智能分析系统，配备了功能完善的后台管理UI。帮助用户从闲鱼海量商品中，找到心仪产品。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,917",
+      "stars": "21,951",
       "forks": "3,485",
-      "addStars": "113",
+      "addStars": "105",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34468774?s=40&v=4",
@@ -473,9 +505,9 @@
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "98,551",
-      "forks": "25,946",
-      "addStars": "100",
+      "stars": "98,574",
+      "forks": "25,974",
+      "addStars": "88",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -493,14 +525,14 @@
           "url": "https://github.com/DarkLight1337"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3195154?s=40&v=4",
-          "name": "mgoin",
-          "url": "https://github.com/mgoin"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/267193182?s=40&v=4",
           "name": "codex",
           "url": "https://github.com/codex"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3195154?s=40&v=4",
+          "name": "mgoin",
+          "url": "https://github.com/mgoin"
         }
       ]
     },
@@ -510,9 +542,9 @@
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "89,532",
-      "forks": "11,179",
-      "addStars": "166",
+      "stars": "89,585",
+      "forks": "11,187",
+      "addStars": "159",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/88936287?s=40&v=4",
@@ -547,9 +579,9 @@
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "154,704",
-      "forks": "13,892",
-      "addStars": "240",
+      "stars": "154,861",
+      "forks": "13,898",
+      "addStars": "232",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15701806?s=40&v=4",
@@ -574,9 +606,9 @@
       "description": "Open source software that helps you create and deploy high-frequency crypto trading bots",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,572",
-      "forks": "5,203",
-      "addStars": "27",
+      "stars": "21,647",
+      "forks": "5,207",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/36869960?s=40&v=4",
@@ -611,9 +643,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "48,635",
-      "forks": "8,051",
-      "addStars": "34",
+      "stars": "48,670",
+      "forks": "8,053",
+      "addStars": "38",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",

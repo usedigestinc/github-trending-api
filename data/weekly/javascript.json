@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:47:44 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:10:10 GMT",
   "items": [
     {
       "title": "tt-a1i/archify",
@@ -10,9 +10,9 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "106,597",
-      "forks": "7,387",
-      "addStars": "4,283",
+      "stars": "106,996",
+      "forks": "7,406",
+      "addStars": "4,378",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "65,338",
-      "forks": "9,711",
-      "addStars": "1,484",
+      "stars": "65,475",
+      "forks": "9,738",
+      "addStars": "1,448",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "32,991",
-      "forks": "3,308",
-      "addStars": "1,143",
+      "stars": "33,050",
+      "forks": "3,314",
+      "addStars": "1,488",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30525741?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "319,882",
-      "forks": "46,847",
-      "addStars": "5,277",
+      "stars": "320,349",
+      "forks": "46,931",
+      "addStars": "5,239",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
@@ -143,14 +143,51 @@
       ]
     },
     {
+      "title": "phaserjs/phaser",
+      "url": "https://github.com/phaserjs/phaser",
+      "description": "Phaser is a fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "41,003",
+      "forks": "7,219",
+      "addStars": "145",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/164476?s=40&v=4",
+          "name": "photonstorm",
+          "url": "https://github.com/photonstorm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7340300?s=40&v=4",
+          "name": "pavle-goloskokovic",
+          "url": "https://github.com/pavle-goloskokovic"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/843198?s=40&v=4",
+          "name": "bitnenfer",
+          "url": "https://github.com/bitnenfer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4408552?s=40&v=4",
+          "name": "BenjaminDRichards",
+          "url": "https://github.com/BenjaminDRichards"
+        }
+      ]
+    },
+    {
       "title": "mksglu/context-mode",
       "url": "https://github.com/mksglu/context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "35,225",
-      "forks": "2,430",
-      "addStars": "550",
+      "stars": "35,472",
+      "forks": "2,445",
+      "addStars": "652",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6067714?s=40&v=4",
@@ -180,9 +217,9 @@
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,804",
-      "forks": "5,122",
-      "addStars": "345",
+      "stars": "52,801",
+      "forks": "5,118",
+      "addStars": "344",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/172584?s=40&v=4",
@@ -207,9 +244,9 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "67,870",
-      "forks": "11,987",
-      "addStars": "40",
+      "stars": "67,867",
+      "forks": "11,980",
+      "addStars": "38",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6757853?s=40&v=4",
@@ -244,8 +281,8 @@
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "27,713",
-      "forks": "5,232",
+      "stars": "27,712",
+      "forks": "5,230",
       "addStars": "71",
       "contributors": [
         {
@@ -281,9 +318,9 @@
       "description": "Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,396",
+      "stars": "41,395",
       "forks": "3,988",
-      "addStars": "163",
+      "addStars": "155",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/52214?s=40&v=4",

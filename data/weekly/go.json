@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:47:44 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:10:11 GMT",
   "items": [
     {
       "title": "Asymptote-Labs/agent-beacon",
@@ -10,9 +10,9 @@
       "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,293",
-      "forks": "390",
-      "addStars": "604",
+      "stars": "4,367",
+      "forks": "396",
+      "addStars": "654",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "24,882",
+      "stars": "24,893",
       "forks": "710",
-      "addStars": "286",
+      "addStars": "283",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1225294?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,456",
-      "forks": "1,938",
-      "addStars": "934",
+      "stars": "29,514",
+      "forks": "1,942",
+      "addStars": "1,004",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13160176?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,782",
+      "stars": "8,777",
       "forks": "868",
-      "addStars": "227",
+      "addStars": "228",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3797675?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "A curated list of awesome Go frameworks, libraries and software",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "198,594",
-      "forks": "13,920",
-      "addStars": "1,536",
+      "stars": "198,713",
+      "forks": "13,917",
+      "addStars": "1,584",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31996?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "35,301",
-      "forks": "12,764",
-      "addStars": "6,593",
+      "stars": "35,808",
+      "forks": "12,942",
+      "addStars": "6,044",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/130491490?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,074",
+      "stars": "66,077",
       "forks": "6,349",
-      "addStars": "232",
+      "addStars": "230",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&v=4",
@@ -260,8 +260,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "38,572",
-      "forks": "8,480",
-      "addStars": "28",
+      "forks": "8,478",
+      "addStars": "33",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25311884?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "12,364",
-      "forks": "596",
-      "addStars": "1,174",
+      "stars": "12,390",
+      "forks": "597",
+      "addStars": "727",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2621?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/GraphQL APIs, checks findings with non-LLM verification oracles, and runs on Claude, Gemini, OpenAI-compatible or local Ollama models. Go, AGPL-3.0, alpha.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,474",
-      "forks": "667",
-      "addStars": "106",
+      "stars": "3,484",
+      "forks": "668",
+      "addStars": "114",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/26513717?s=40&v=4",
@@ -370,9 +370,9 @@
       "description": "TypeScript is a superset of JavaScript that compiles to clean JavaScript output.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "112,049",
-      "forks": "14,540",
-      "addStars": "117",
+      "stars": "112,048",
+      "forks": "14,527",
+      "addStars": "122",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4226954?s=40&v=4",
@@ -407,9 +407,9 @@
       "description": "Lightweight Kubernetes",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "34,734",
-      "forks": "2,808",
-      "addStars": "144",
+      "stars": "34,742",
+      "forks": "2,806",
+      "addStars": "141",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/370103?s=40&v=4",
@@ -444,9 +444,9 @@
       "description": "🐶 Kubernetes CLI To Manage Your Clusters In Style!",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "35,273",
-      "forks": "2,403",
-      "addStars": "139",
+      "stars": "35,281",
+      "forks": "2,406",
+      "addStars": "137",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4060?s=40&v=4",
@@ -476,9 +476,9 @@
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "32,672",
-      "forks": "4,188",
-      "addStars": "31",
+      "stars": "32,666",
+      "forks": "4,187",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&v=4",
@@ -513,9 +513,9 @@
       "description": "Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "81,846",
+      "stars": "81,847",
       "forks": "6,767",
-      "addStars": "137",
+      "addStars": "128",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2662304?s=40&v=4",
@@ -550,9 +550,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "189,705",
-      "forks": "19,491",
-      "addStars": "1,050",
+      "stars": "189,777",
+      "forks": "19,497",
+      "addStars": "1,040",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
@@ -587,9 +587,9 @@
       "description": "The Kubernetes Package Manager",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,820",
-      "forks": "7,997",
-      "addStars": "287",
+      "stars": "30,822",
+      "forks": "7,998",
+      "addStars": "289",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/89193?s=40&v=4",
@@ -619,9 +619,9 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,303",
-      "forks": "3,280",
-      "addStars": "202",
+      "stars": "26,394",
+      "forks": "3,279",
+      "addStars": "246",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&v=4",
@@ -656,9 +656,9 @@
       "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "30,148",
-      "forks": "5,511",
-      "addStars": "328",
+      "stars": "30,150",
+      "forks": "5,509",
+      "addStars": "331",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5835782?s=40&v=4",
@@ -693,8 +693,8 @@
       "description": "微信视频号下载器",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "11,120",
-      "forks": "1,841",
+      "stars": "11,130",
+      "forks": "1,840",
       "addStars": "153",
       "contributors": [
         {
@@ -730,9 +730,9 @@
       "description": "Go compiler for small places. Microcontrollers, WebAssembly (WASM/WASI), and command-line tools. Based on LLVM.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "18,206",
-      "forks": "1,151",
-      "addStars": "248",
+      "stars": "18,211",
+      "forks": "1,152",
+      "addStars": "88",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/729697?s=40&v=4",
@@ -767,9 +767,9 @@
       "description": "Like Prometheus, but for logs.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "29,621",
+      "stars": "29,632",
       "forks": "4,270",
-      "addStars": "321",
+      "addStars": "334",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4106682?s=40&v=4",
@@ -794,9 +794,9 @@
       "description": "Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,480",
-      "forks": "2,030",
-      "addStars": "589",
+      "stars": "3,509",
+      "forks": "2,041",
+      "addStars": "583",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/79234113?s=40&v=4",

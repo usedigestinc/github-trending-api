@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 09 Dec 2026 12:47:44 GMT",
+  "pubDate": "Thu, 10 Dec 2026 04:10:10 GMT",
   "items": [
     {
       "title": "thesysdev/openui",
@@ -10,9 +10,9 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,917",
-      "forks": "1,716",
-      "addStars": "5,688",
+      "stars": "22,139",
+      "forks": "1,731",
+      "addStars": "6,157",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173032156?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "",
       "languageColor": "",
-      "stars": "137,913",
-      "forks": "15,059",
-      "addStars": "7,273",
+      "stars": "138,249",
+      "forks": "15,086",
+      "addStars": "7,360",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18739364?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,053",
-      "forks": "1,182",
-      "addStars": "3,172",
+      "stars": "15,088",
+      "forks": "1,266",
+      "addStars": "4,609",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Local inference engine optimized for NVIDIA Blackwell",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "4,886",
-      "forks": "954",
-      "addStars": "1,879",
+      "stars": "5,190",
+      "forks": "993",
+      "addStars": "2,308",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/778141?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,418",
-      "forks": "3,306",
-      "addStars": "2,300",
+      "stars": "22,620",
+      "forks": "3,329",
+      "addStars": "2,660",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "58,427",
-      "forks": "6,762",
-      "addStars": "8,036",
+      "stars": "59,032",
+      "forks": "6,823",
+      "addStars": "8,593",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/86886444?s=40&v=4",
@@ -227,9 +227,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "168,434",
-      "forks": "10,816",
-      "addStars": "17,137",
+      "stars": "170,065",
+      "forks": "10,921",
+      "addStars": "17,969",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,230",
-      "forks": "2,605",
-      "addStars": "1,007",
+      "stars": "25,296",
+      "forks": "2,619",
+      "addStars": "1,097",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "92,251",
-      "forks": "39,866",
-      "addStars": "1,486",
+      "stars": "92,280",
+      "forks": "39,869",
+      "addStars": "1,541",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/126646?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,458",
-      "forks": "2,917",
-      "addStars": "2,408",
+      "stars": "33,542",
+      "forks": "2,923",
+      "addStars": "2,562",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62331820?s=40&v=4",
@@ -370,9 +370,9 @@
       "description": "",
       "language": "Lean",
       "languageColor": "#3d6ac9",
-      "stars": "2,354",
-      "forks": "291",
-      "addStars": "804",
+      "stars": "2,392",
+      "forks": "293",
+      "addStars": "750",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/254779305?s=40&v=4",
@@ -407,9 +407,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "22,672",
-      "forks": "2,656",
-      "addStars": "1,782",
+      "stars": "22,825",
+      "forks": "2,682",
+      "addStars": "1,758",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -444,9 +444,9 @@
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,979",
-      "forks": "7,692",
-      "addStars": "1,051",
+      "stars": "4,139",
+      "forks": "7,765",
+      "addStars": "1,118",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
@@ -476,9 +476,9 @@
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "106,597",
-      "forks": "7,387",
-      "addStars": "4,283",
+      "stars": "106,996",
+      "forks": "7,406",
+      "addStars": "4,378",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
@@ -508,9 +508,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "82,627",
-      "forks": "7,502",
-      "addStars": "3,692",
+      "stars": "82,897",
+      "forks": "7,527",
+      "addStars": "3,451",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
@@ -540,9 +540,9 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,509",
-      "forks": "296",
-      "addStars": "256",
+      "stars": "2,534",
+      "forks": "299",
+      "addStars": "268",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
@@ -577,9 +577,9 @@
       "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "4,293",
-      "forks": "390",
-      "addStars": "604",
+      "stars": "4,367",
+      "forks": "396",
+      "addStars": "654",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -614,9 +614,9 @@
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
       "languageColor": "#f34b7d",
-      "stars": "12,990",
-      "forks": "1,426",
-      "addStars": "2,514",
+      "stars": "13,144",
+      "forks": "1,441",
+      "addStars": "2,241",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/29698109?s=40&v=4",
