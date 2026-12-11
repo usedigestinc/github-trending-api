@@ -3,7 +3,45 @@
     <title>GitHub All Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of All Languages in GitHub</description>
-    <pubDate>Thu, 10 Dec 2026 04:10:10 GMT</pubDate>
+    <pubDate>Fri, 11 Dec 2026 00:11:56 GMT</pubDate>
+    <item>
+      <title>BaaRai/ARTEX</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <description>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.</description>
+      <guid>https://github.com/BaaRai/ARTEX</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>36,524</stars>
+      <forks>13,250</forks>
+      <addStars>34,521</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4</avatar>
+          <name>BaaRai</name>
+          <url>https://github.com/BaaRai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/53844290?s=40&amp;v=4</avatar>
+          <name>Autumn-27</name>
+          <url>https://github.com/Autumn-27</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/184964491?s=40&amp;v=4</avatar>
+          <name>Coff0xc</name>
+          <url>https://github.com/Coff0xc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/26845888?s=40&amp;v=4</avatar>
+          <name>neouks</name>
+          <url>https://github.com/neouks</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
@@ -11,9 +49,9 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>37,090</stars>
-      <forks>3,468</forks>
-      <addStars>31,784</addStars>
+      <stars>37,360</stars>
+      <forks>3,492</forks>
+      <addStars>32,111</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -44,9 +82,9 @@
       <guid>https://github.com/google-labs-code/stitch-skills</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>17,598</stars>
-      <forks>1,816</forks>
-      <addStars>8,912</addStars>
+      <stars>17,727</stars>
+      <forks>1,824</forks>
+      <addStars>9,074</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43076783?s=40&amp;v=4</avatar>
@@ -82,9 +120,9 @@
       <guid>https://github.com/backnotprop/plannotator</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>17,073</stars>
-      <forks>1,393</forks>
-      <addStars>7,184</addStars>
+      <stars>17,154</stars>
+      <forks>1,399</forks>
+      <addStars>7,241</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/7244317?s=40&amp;v=4</avatar>
@@ -120,9 +158,9 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>82,897</stars>
-      <forks>7,527</forks>
-      <addStars>15,941</addStars>
+      <stars>83,228</stars>
+      <forks>7,553</forks>
+      <addStars>16,266</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
@@ -147,15 +185,86 @@
       </contributors>
     </item>
     <item>
+      <title>p-e-w/heretic</title>
+      <link>https://github.com/p-e-w/heretic</link>
+      <description>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
+      <guid>https://github.com/p-e-w/heretic</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>46,685</stars>
+      <forks>9,461</forks>
+      <addStars>6,655</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2702526?s=40&amp;v=4</avatar>
+          <name>p-e-w</name>
+          <url>https://github.com/p-e-w</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/175500353?s=40&amp;v=4</avatar>
+          <name>Vinay-Umrethe</name>
+          <url>https://github.com/Vinay-Umrethe</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1325515?s=40&amp;v=4</avatar>
+          <name>anrp</name>
+          <url>https://github.com/anrp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/133602907?s=40&amp;v=4</avatar>
+          <name>spikymoth</name>
+          <url>https://github.com/spikymoth</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>lemomo-ai/lemo-opuscar</title>
+      <link>https://github.com/lemomo-ai/lemo-opuscar</link>
+      <description>A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的</description>
+      <guid>https://github.com/lemomo-ai/lemo-opuscar</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>27,927</stars>
+      <forks>3,723</forks>
+      <addStars>13,554</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/97503247?s=40&amp;v=4</avatar>
+          <name>lemomo-ai</name>
+          <url>https://github.com/lemomo-ai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22007599?s=40&amp;v=4</avatar>
+          <name>terngphrp</name>
+          <url>https://github.com/terngphrp</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/59450870?s=40&amp;v=4</avatar>
+          <name>rrm297</name>
+          <url>https://github.com/rrm297</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/224959695?s=40&amp;v=4</avatar>
+          <name>marouentayarisepur</name>
+          <url>https://github.com/marouentayarisepur</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>HKUDS/CLI-Anything</title>
       <link>https://github.com/HKUDS/CLI-Anything</link>
       <description>"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/</description>
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>72,262</stars>
-      <forks>6,670</forks>
-      <addStars>13,954</addStars>
+      <stars>72,507</stars>
+      <forks>6,691</forks>
+      <addStars>14,158</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43330997?s=40&amp;v=4</avatar>
@@ -185,48 +294,15 @@
       </contributors>
     </item>
     <item>
-      <title>p-e-w/heretic</title>
-      <link>https://github.com/p-e-w/heretic</link>
-      <description>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
-      <guid>https://github.com/p-e-w/heretic</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>46,581</stars>
-      <forks>9,366</forks>
-      <addStars>6,628</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2702526?s=40&amp;v=4</avatar>
-          <name>p-e-w</name>
-          <url>https://github.com/p-e-w</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/175500353?s=40&amp;v=4</avatar>
-          <name>Vinay-Umrethe</name>
-          <url>https://github.com/Vinay-Umrethe</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1325515?s=40&amp;v=4</avatar>
-          <name>anrp</name>
-          <url>https://github.com/anrp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/133602907?s=40&amp;v=4</avatar>
-          <name>spikymoth</name>
-          <url>https://github.com/spikymoth</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>kajisho5/ffmpeg-skill</title>
       <link>https://github.com/kajisho5/ffmpeg-skill</link>
       <description>Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.</description>
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,543</stars>
-      <forks>1,179</forks>
-      <addStars>10,563</addStars>
+      <stars>15,758</stars>
+      <forks>1,203</forks>
+      <addStars>10,809</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -246,53 +322,15 @@
       </contributors>
     </item>
     <item>
-      <title>anthropics/skills</title>
-      <link>https://github.com/anthropics/skills</link>
-      <description>Public repository for Agent Skills</description>
-      <guid>https://github.com/anthropics/skills</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>206,445</stars>
-      <forks>24,167</forks>
-      <addStars>16,651</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/122662504?s=40&amp;v=4</avatar>
-          <name>rlancemartin</name>
-          <url>https://github.com/rlancemartin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84525?s=40&amp;v=4</avatar>
-          <name>klazuka</name>
-          <url>https://github.com/klazuka</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/286490957?s=40&amp;v=4</avatar>
-          <name>cj-ant</name>
-          <url>https://github.com/cj-ant</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27286675?s=40&amp;v=4</avatar>
-          <name>ericharmeling</name>
-          <url>https://github.com/ericharmeling</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>pingdotgg/t3code</title>
       <link>https://github.com/pingdotgg/t3code</link>
       <description>The best way to control Claude Code, Codex and more from any computer or phone</description>
       <guid>https://github.com/pingdotgg/t3code</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>94,864</stars>
-      <forks>16,195</forks>
-      <addStars>41,588</addStars>
+      <stars>95,860</stars>
+      <forks>16,329</forks>
+      <addStars>41,066</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/51714798?s=40&amp;v=4</avatar>
@@ -322,15 +360,53 @@
       </contributors>
     </item>
     <item>
+      <title>anthropics/skills</title>
+      <link>https://github.com/anthropics/skills</link>
+      <description>Public repository for Agent Skills</description>
+      <guid>https://github.com/anthropics/skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>206,757</stars>
+      <forks>24,208</forks>
+      <addStars>15,417</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/122662504?s=40&amp;v=4</avatar>
+          <name>rlancemartin</name>
+          <url>https://github.com/rlancemartin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84525?s=40&amp;v=4</avatar>
+          <name>klazuka</name>
+          <url>https://github.com/klazuka</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/286490957?s=40&amp;v=4</avatar>
+          <name>cj-ant</name>
+          <url>https://github.com/cj-ant</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27286675?s=40&amp;v=4</avatar>
+          <name>ericharmeling</name>
+          <url>https://github.com/ericharmeling</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>tradermonty/claude-trading-skills</title>
       <link>https://github.com/tradermonty/claude-trading-skills</link>
       <description>Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.</description>
       <guid>https://github.com/tradermonty/claude-trading-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,432</stars>
-      <forks>1,548</forks>
-      <addStars>6,700</addStars>
+      <stars>10,538</stars>
+      <forks>1,557</forks>
+      <addStars>6,808</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/205491838?s=40&amp;v=4</avatar>
@@ -355,86 +431,15 @@
       </contributors>
     </item>
     <item>
-      <title>meta/astryx</title>
-      <link>https://github.com/meta/astryx</link>
-      <description>An open source design system that's fully customizable and agent ready</description>
-      <guid>https://github.com/meta/astryx</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>35,783</stars>
-      <forks>2,794</forks>
-      <addStars>17,557</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2781099?s=40&amp;v=4</avatar>
-          <name>cixzhang</name>
-          <url>https://github.com/cixzhang</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17398284?s=40&amp;v=4</avatar>
-          <name>josephfarina</name>
-          <url>https://github.com/josephfarina</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/254546175?s=40&amp;v=4</avatar>
-          <name>rubyycheung</name>
-          <url>https://github.com/rubyycheung</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/197597?s=40&amp;v=4</avatar>
-          <name>vjeux</name>
-          <url>https://github.com/vjeux</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>obra/superpowers</title>
-      <link>https://github.com/obra/superpowers</link>
-      <description>An agentic skills framework &amp; software development methodology that works.</description>
-      <guid>https://github.com/obra/superpowers</guid>
-      <language>Shell</language>
-      <languageColor>#89e051</languageColor>
-      <stars>335,577</stars>
-      <forks>29,956</forks>
-      <addStars>24,598</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4</avatar>
-          <name>obra</name>
-          <url>https://github.com/obra</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5742859?s=40&amp;v=4</avatar>
-          <name>arittr</name>
-          <url>https://github.com/arittr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/69736?s=40&amp;v=4</avatar>
-          <name>clkao</name>
-          <url>https://github.com/clkao</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19286898?s=40&amp;v=4</avatar>
-          <name>arimu1</name>
-          <url>https://github.com/arimu1</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>obsidianmd/obsidian-skills</title>
       <link>https://github.com/obsidianmd/obsidian-skills</link>
       <description>Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.</description>
       <guid>https://github.com/obsidianmd/obsidian-skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>57,708</stars>
-      <forks>4,036</forks>
-      <addStars>6,518</addStars>
+      <stars>57,924</stars>
+      <forks>4,047</forks>
+      <addStars>6,508</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10565871?s=40&amp;v=4</avatar>
@@ -464,15 +469,76 @@
       </contributors>
     </item>
     <item>
+      <title>obra/superpowers</title>
+      <link>https://github.com/obra/superpowers</link>
+      <description>An agentic skills framework &amp; software development methodology that works.</description>
+      <guid>https://github.com/obra/superpowers</guid>
+      <language>Shell</language>
+      <languageColor>#89e051</languageColor>
+      <stars>335,990</stars>
+      <forks>30,007</forks>
+      <addStars>24,535</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45416?s=40&amp;v=4</avatar>
+          <name>obra</name>
+          <url>https://github.com/obra</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5742859?s=40&amp;v=4</avatar>
+          <name>arittr</name>
+          <url>https://github.com/arittr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/69736?s=40&amp;v=4</avatar>
+          <name>clkao</name>
+          <url>https://github.com/clkao</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19286898?s=40&amp;v=4</avatar>
+          <name>arimu1</name>
+          <url>https://github.com/arimu1</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>arjun988/blender-skills</title>
+      <link>https://github.com/arjun988/blender-skills</link>
+      <description>94 specialist Blender skills for Cursor, Claude Code, Kiro &amp; Codex -&gt; MCP-powered production pipeline from blockout to engine export.</description>
+      <guid>https://github.com/arjun988/blender-skills</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>6,668</stars>
+      <forks>603</forks>
+      <addStars>4,221</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/95240136?s=40&amp;v=4</avatar>
+          <name>arjun988</name>
+          <url>https://github.com/arjun988</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/226583145?s=40&amp;v=4</avatar>
+          <name>ericli-meshy</name>
+          <url>https://github.com/ericli-meshy</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>jingyaogong/minimind</title>
       <link>https://github.com/jingyaogong/minimind</link>
       <description>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</description>
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>76,319</stars>
-      <forks>9,970</forks>
-      <addStars>11,466</addStars>
+      <stars>76,449</stars>
+      <forks>9,990</forks>
+      <addStars>11,593</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/62287848?s=40&amp;v=4</avatar>
@@ -508,9 +574,9 @@
       <guid>https://github.com/LadybirdBrowser/ladybird</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>71,225</stars>
-      <forks>3,446</forks>
-      <addStars>4,509</addStars>
+      <stars>71,307</stars>
+      <forks>3,452</forks>
+      <addStars>4,548</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5954907?s=40&amp;v=4</avatar>
@@ -546,9 +612,9 @@
       <guid>https://github.com/ggml-org/llama.cpp</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>138,462</stars>
-      <forks>26,931</forks>
-      <addStars>5,979</addStars>
+      <stars>138,634</stars>
+      <forks>26,979</forks>
+      <addStars>6,088</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1991296?s=40&amp;v=4</avatar>
@@ -574,39 +640,6 @@
           <avatar>https://avatars.githubusercontent.com/u/2141330?s=40&amp;v=4</avatar>
           <name>slaren</name>
           <url>https://github.com/slaren</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>nightly-labs/openbot</title>
-      <link>https://github.com/nightly-labs/openbot</link>
-      <description>A local-first desktop workspace for persistent AI teammates. Run Codex, Claude, and Grok with dedicated workspaces, task queues, file sharing, browser control, and agent-to-agent collaboration.</description>
-      <guid>https://github.com/nightly-labs/openbot</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>15,810</stars>
-      <forks>1,544</forks>
-      <addStars>9,066</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48182795?s=40&amp;v=4</avatar>
-          <name>Sniezka1927</name>
-          <url>https://github.com/Sniezka1927</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38857779?s=40&amp;v=4</avatar>
-          <name>NorbertBodziony</name>
-          <url>https://github.com/NorbertBodziony</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/90916274?s=40&amp;v=4</avatar>
-          <name>nrb-dev</name>
-          <url>https://github.com/nrb-dev</url>
         </contributor>
       </contributors>
     </item>
