@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Fri, 11 Dec 2026 16:25:44 GMT</pubDate>
+    <pubDate>Sat, 12 Dec 2026 10:08:35 GMT</pubDate>
     <item>
       <title>andrewyng/openworker</title>
       <link>https://github.com/andrewyng/openworker</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/andrewyng/openworker</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>23,152</stars>
-      <forks>3,422</forks>
-      <addStars>2,909</addStars>
+      <stars>23,253</stars>
+      <forks>3,442</forks>
+      <addStars>2,919</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1796239?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,933</stars>
-      <forks>2,008</forks>
-      <addStars>3,337</addStars>
+      <stars>11,133</stars>
+      <forks>2,035</forks>
+      <addStars>3,748</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/jundot/omlx</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,452</stars>
-      <forks>2,634</forks>
-      <addStars>1,179</addStars>
+      <stars>25,530</stars>
+      <forks>2,644</forks>
+      <addStars>1,236</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/64250138?s=40&amp;v=4</avatar>
@@ -111,13 +111,13 @@
     <item>
       <title>langbot-app/LangBot</title>
       <link>https://github.com/langbot-app/LangBot</link>
-      <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
+      <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>22,800</stars>
-      <forks>2,180</forks>
-      <addStars>1,916</addStars>
+      <stars>23,438</stars>
+      <forks>2,269</forks>
+      <addStars>3,346</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/45992437?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>83,304</stars>
-      <forks>8,022</forks>
-      <addStars>2,496</addStars>
+      <stars>83,531</stars>
+      <forks>8,037</forks>
+      <addStars>2,539</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/23090290?s=40&amp;v=4</avatar>
@@ -186,9 +186,9 @@
       <guid>https://github.com/ethanplusai/sellbird</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,518</stars>
-      <forks>2,101</forks>
-      <addStars>2,255</addStars>
+      <stars>10,709</stars>
+      <forks>2,131</forks>
+      <addStars>2,247</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/249879463?s=40&amp;v=4</avatar>
@@ -224,9 +224,9 @@
       <guid>https://github.com/figma/mcp-server-guide</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>2,595</stars>
-      <forks>301</forks>
-      <addStars>304</addStars>
+      <stars>2,621</stars>
+      <forks>299</forks>
+      <addStars>336</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/111350777?s=40&amp;v=4</avatar>
@@ -262,9 +262,9 @@
       <guid>https://github.com/microsoft/agent-framework</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>290</stars>
-      <forks>2,685</forks>
-      <addStars>145</addStars>
+      <stars>300</stars>
+      <forks>2,687</forks>
+      <addStars>131</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/13749212?s=40&amp;v=4</avatar>
@@ -281,6 +281,11 @@
           <name>westey-m</name>
           <url>https://github.com/westey-m</url>
         </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19890735?s=40&amp;v=4</avatar>
+          <name>rogerbarreto</name>
+          <url>https://github.com/rogerbarreto</url>
+        </contributor>
       </contributors>
     </item>
     <item>
@@ -290,9 +295,9 @@
       <guid>https://github.com/hindsightai/hindsight</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>70,554</stars>
-      <forks>8,649</forks>
-      <addStars>5,833</addStars>
+      <stars>71,120</stars>
+      <forks>8,791</forks>
+      <addStars>6,260</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/23314389?s=40&amp;v=4</avatar>
@@ -328,9 +333,9 @@
       <guid>https://github.com/ayghri/i-have-adhd</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>66,069</stars>
-      <forks>3,893</forks>
-      <addStars>2,097</addStars>
+      <stars>66,152</stars>
+      <forks>3,900</forks>
+      <addStars>1,902</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32200675?s=40&amp;v=4</avatar>
@@ -366,9 +371,9 @@
       <guid>https://github.com/forcedotcom/sf-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,460</stars>
-      <forks>513</forks>
-      <addStars>229</addStars>
+      <stars>1,572</stars>
+      <forks>589</forks>
+      <addStars>258</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/116660077?s=40&amp;v=4</avatar>
@@ -404,9 +409,9 @@
       <guid>https://github.com/turboderp-org/exllamav3</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,974</stars>
-      <forks>354</forks>
-      <addStars>67</addStars>
+      <stars>1,982</stars>
+      <forks>355</forks>
+      <addStars>65</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/11859846?s=40&amp;v=4</avatar>
@@ -442,9 +447,9 @@
       <guid>https://github.com/Osmantic/ODS</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,243</stars>
-      <forks>1,169</forks>
-      <addStars>221</addStars>
+      <stars>8,250</stars>
+      <forks>1,170</forks>
+      <addStars>218</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/259460275?s=40&amp;v=4</avatar>
@@ -480,9 +485,9 @@
       <guid>https://github.com/karpathy/autoresearch</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>101,950</stars>
-      <forks>13,931</forks>
-      <addStars>939</addStars>
+      <stars>102,060</stars>
+      <forks>13,951</forks>
+      <addStars>903</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/241138?s=40&amp;v=4</avatar>
@@ -518,9 +523,9 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>5,269</stars>
-      <forks>587</forks>
-      <addStars>216</addStars>
+      <stars>5,279</stars>
+      <forks>589</forks>
+      <addStars>218</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
@@ -551,9 +556,9 @@
       <guid>https://github.com/RinDig/icm-architect</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>11,200</stars>
-      <forks>1,094</forks>
-      <addStars>8,477</addStars>
+      <stars>11,440</stars>
+      <forks>1,119</forks>
+      <addStars>8,817</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/173111614?s=40&amp;v=4</avatar>

@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:25:44 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:08:35 GMT",
   "items": [
     {
       "title": "andrewyng/openworker",
@@ -10,9 +10,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,152",
-      "forks": "3,422",
-      "addStars": "2,909",
+      "stars": "23,253",
+      "forks": "3,442",
+      "addStars": "2,919",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,933",
-      "forks": "2,008",
-      "addStars": "3,337",
+      "stars": "11,133",
+      "forks": "2,035",
+      "addStars": "3,748",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,452",
-      "forks": "2,634",
-      "addStars": "1,179",
+      "stars": "25,530",
+      "forks": "2,644",
+      "addStars": "1,236",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
@@ -108,12 +108,12 @@
     {
       "title": "langbot-app/LangBot",
       "url": "https://github.com/langbot-app/LangBot",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "22,800",
-      "forks": "2,180",
-      "addStars": "1,916",
+      "stars": "23,438",
+      "forks": "2,269",
+      "addStars": "3,346",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "83,304",
-      "forks": "8,022",
-      "addStars": "2,496",
+      "stars": "83,531",
+      "forks": "8,037",
+      "addStars": "2,539",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,518",
-      "forks": "2,101",
-      "addStars": "2,255",
+      "stars": "10,709",
+      "forks": "2,131",
+      "addStars": "2,247",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "A guide on how to use the Figma MCP server",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,595",
-      "forks": "301",
-      "addStars": "304",
+      "stars": "2,621",
+      "forks": "299",
+      "addStars": "336",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/111350777?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "290",
-      "forks": "2,685",
-      "addStars": "145",
+      "stars": "300",
+      "forks": "2,687",
+      "addStars": "131",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/13749212?s=40&v=4",
@@ -272,6 +272,11 @@
           "avatar": "https://avatars.githubusercontent.com/u/164392973?s=40&v=4",
           "name": "westey-m",
           "url": "https://github.com/westey-m"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19890735?s=40&v=4",
+          "name": "rogerbarreto",
+          "url": "https://github.com/rogerbarreto"
         }
       ]
     },
@@ -281,9 +286,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "70,554",
-      "forks": "8,649",
-      "addStars": "5,833",
+      "stars": "71,120",
+      "forks": "8,791",
+      "addStars": "6,260",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23314389?s=40&v=4",
@@ -318,9 +323,9 @@
       "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,069",
-      "forks": "3,893",
-      "addStars": "2,097",
+      "stars": "66,152",
+      "forks": "3,900",
+      "addStars": "1,902",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32200675?s=40&v=4",
@@ -355,9 +360,9 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,460",
-      "forks": "513",
-      "addStars": "229",
+      "stars": "1,572",
+      "forks": "589",
+      "addStars": "258",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/116660077?s=40&v=4",
@@ -392,9 +397,9 @@
       "description": "An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,974",
-      "forks": "354",
-      "addStars": "67",
+      "stars": "1,982",
+      "forks": "355",
+      "addStars": "65",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11859846?s=40&v=4",
@@ -429,9 +434,9 @@
       "description": "Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,243",
-      "forks": "1,169",
-      "addStars": "221",
+      "stars": "8,250",
+      "forks": "1,170",
+      "addStars": "218",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/259460275?s=40&v=4",
@@ -466,9 +471,9 @@
       "description": "AI agents running research on single-GPU nanochat training automatically",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "101,950",
-      "forks": "13,931",
-      "addStars": "939",
+      "stars": "102,060",
+      "forks": "13,951",
+      "addStars": "903",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/241138?s=40&v=4",
@@ -503,9 +508,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "5,269",
-      "forks": "587",
-      "addStars": "216",
+      "stars": "5,279",
+      "forks": "589",
+      "addStars": "218",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
@@ -535,9 +540,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,200",
-      "forks": "1,094",
-      "addStars": "8,477",
+      "stars": "11,440",
+      "forks": "1,119",
+      "addStars": "8,817",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",

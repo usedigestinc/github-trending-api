@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Fri, 11 Dec 2026 16:25:44 GMT",
+  "pubDate": "Sat, 12 Dec 2026 10:08:35 GMT",
   "items": [
     {
       "title": "zed-industries/gpui",
@@ -10,9 +10,9 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,216",
-      "forks": "225",
-      "addStars": "1,078",
+      "stars": "5,628",
+      "forks": "301",
+      "addStars": "1,080",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,340",
-      "forks": "1,480",
-      "addStars": "1,473",
+      "stars": "17,886",
+      "forks": "1,541",
+      "addStars": "1,422",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "107,001",
-      "forks": "13,933",
-      "addStars": "251",
+      "stars": "107,093",
+      "forks": "13,946",
+      "addStars": "211",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,470",
-      "forks": "3,288",
-      "addStars": "419",
+      "stars": "26,594",
+      "forks": "3,303",
+      "addStars": "379",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&v=4",
@@ -148,8 +148,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "966",
-      "forks": "161",
+      "stars": "1,029",
+      "forks": "170",
       "addStars": "72",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "A Datacenter Scale Distributed Inference Serving Framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,663",
-      "forks": "1,988",
+      "stars": "8,673",
+      "forks": "1,993",
       "addStars": "9",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,303",
-      "forks": "1,421",
+      "stars": "22,335",
+      "forks": "1,424",
       "addStars": "74",
       "contributors": [
         {
@@ -254,9 +254,9 @@
       "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "46,544",
-      "forks": "7,144",
-      "addStars": "99",
+      "stars": "46,597",
+      "forks": "7,185",
+      "addStars": "106",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22217505?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "Fast and lightweight DB Client made in Rust and GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,440",
+      "stars": "2,464",
       "forks": "135",
-      "addStars": "45",
+      "addStars": "49",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/74356580?s=40&v=4",
