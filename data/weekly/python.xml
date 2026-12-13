@@ -3,45 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Sat, 12 Dec 2026 10:08:35 GMT</pubDate>
-    <item>
-      <title>andrewyng/openworker</title>
-      <link>https://github.com/andrewyng/openworker</link>
-      <description/>
-      <guid>https://github.com/andrewyng/openworker</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>23,253</stars>
-      <forks>3,442</forks>
-      <addStars>2,919</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1796239?s=40&amp;v=4</avatar>
-          <name>rohitprasad15</name>
-          <url>https://github.com/rohitprasad15</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/41356850?s=40&amp;v=4</avatar>
-          <name>devikaverma</name>
-          <url>https://github.com/devikaverma</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13429181?s=40&amp;v=4</avatar>
-          <name>rkfshakti</name>
-          <url>https://github.com/rkfshakti</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/147244828?s=40&amp;v=4</avatar>
-          <name>Ayushdevo</name>
-          <url>https://github.com/Ayushdevo</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Sun, 13 Dec 2026 05:14:36 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -49,9 +11,9 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>11,133</stars>
-      <forks>2,035</forks>
-      <addStars>3,748</addStars>
+      <stars>11,320</stars>
+      <forks>2,018</forks>
+      <addStars>3,784</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4</avatar>
@@ -76,48 +38,15 @@
       </contributors>
     </item>
     <item>
-      <title>jundot/omlx</title>
-      <link>https://github.com/jundot/omlx</link>
-      <description>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
-      <guid>https://github.com/jundot/omlx</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>25,530</stars>
-      <forks>2,644</forks>
-      <addStars>1,236</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/64250138?s=40&amp;v=4</avatar>
-          <name>jundot</name>
-          <url>https://github.com/jundot</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6842433?s=40&amp;v=4</avatar>
-          <name>cfbraun</name>
-          <url>https://github.com/cfbraun</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/308763019?s=40&amp;v=4</avatar>
-          <name>LXD-8</name>
-          <url>https://github.com/LXD-8</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>langbot-app/LangBot</title>
       <link>https://github.com/langbot-app/LangBot</link>
       <description>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica</description>
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>23,438</stars>
-      <forks>2,269</forks>
-      <addStars>3,346</addStars>
+      <stars>24,048</stars>
+      <forks>2,565</forks>
+      <addStars>4,248</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/45992437?s=40&amp;v=4</avatar>
@@ -147,15 +76,86 @@
       </contributors>
     </item>
     <item>
+      <title>andrewyng/openworker</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <description/>
+      <guid>https://github.com/andrewyng/openworker</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>23,361</stars>
+      <forks>3,418</forks>
+      <addStars>2,656</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1796239?s=40&amp;v=4</avatar>
+          <name>rohitprasad15</name>
+          <url>https://github.com/rohitprasad15</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/41356850?s=40&amp;v=4</avatar>
+          <name>devikaverma</name>
+          <url>https://github.com/devikaverma</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13429181?s=40&amp;v=4</avatar>
+          <name>rkfshakti</name>
+          <url>https://github.com/rkfshakti</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/147244828?s=40&amp;v=4</avatar>
+          <name>Ayushdevo</name>
+          <url>https://github.com/Ayushdevo</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>jundot/omlx</title>
+      <link>https://github.com/jundot/omlx</link>
+      <description>LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar</description>
+      <guid>https://github.com/jundot/omlx</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>25,598</stars>
+      <forks>2,581</forks>
+      <addStars>1,245</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/64250138?s=40&amp;v=4</avatar>
+          <name>jundot</name>
+          <url>https://github.com/jundot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6842433?s=40&amp;v=4</avatar>
+          <name>cfbraun</name>
+          <url>https://github.com/cfbraun</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/308763019?s=40&amp;v=4</avatar>
+          <name>LXD-8</name>
+          <url>https://github.com/LXD-8</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>unslothai/unsloth</title>
       <link>https://github.com/unslothai/unsloth</link>
       <description>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.</description>
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>83,531</stars>
-      <forks>8,037</forks>
-      <addStars>2,539</addStars>
+      <stars>83,706</stars>
+      <forks>7,994</forks>
+      <addStars>2,659</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/23090290?s=40&amp;v=4</avatar>
@@ -180,124 +180,15 @@
       </contributors>
     </item>
     <item>
-      <title>ethanplusai/sellbird</title>
-      <link>https://github.com/ethanplusai/sellbird</link>
-      <description>Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.</description>
-      <guid>https://github.com/ethanplusai/sellbird</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>10,709</stars>
-      <forks>2,131</forks>
-      <addStars>2,247</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/249879463?s=40&amp;v=4</avatar>
-          <name>ethanplusai</name>
-          <url>https://github.com/ethanplusai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/324858924?s=40&amp;v=4</avatar>
-          <name>gabrielaoimevbore-beep</name>
-          <url>https://github.com/gabrielaoimevbore-beep</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/113460291?s=40&amp;v=4</avatar>
-          <name>thekasyap</name>
-          <url>https://github.com/thekasyap</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/336808523?s=40&amp;v=4</avatar>
-          <name>xiaoheiai4719-collab</name>
-          <url>https://github.com/xiaoheiai4719-collab</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>figma/mcp-server-guide</title>
-      <link>https://github.com/figma/mcp-server-guide</link>
-      <description>A guide on how to use the Figma MCP server</description>
-      <guid>https://github.com/figma/mcp-server-guide</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>2,621</stars>
-      <forks>299</forks>
-      <addStars>336</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/111350777?s=40&amp;v=4</avatar>
-          <name>ebentley-figma</name>
-          <url>https://github.com/ebentley-figma</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/234063059?s=40&amp;v=4</avatar>
-          <name>dwong-figma</name>
-          <url>https://github.com/dwong-figma</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/123996369?s=40&amp;v=4</avatar>
-          <name>amuttur-figma</name>
-          <url>https://github.com/amuttur-figma</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/126205200?s=40&amp;v=4</avatar>
-          <name>mwilliams-figma</name>
-          <url>https://github.com/mwilliams-figma</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>microsoft/agent-framework</title>
-      <link>https://github.com/microsoft/agent-framework</link>
-      <description>A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.</description>
-      <guid>https://github.com/microsoft/agent-framework</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>300</stars>
-      <forks>2,687</forks>
-      <addStars>131</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13749212?s=40&amp;v=4</avatar>
-          <name>eavanvalkenburg</name>
-          <url>https://github.com/eavanvalkenburg</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35585003?s=40&amp;v=4</avatar>
-          <name>moonbox3</name>
-          <url>https://github.com/moonbox3</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/164392973?s=40&amp;v=4</avatar>
-          <name>westey-m</name>
-          <url>https://github.com/westey-m</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19890735?s=40&amp;v=4</avatar>
-          <name>rogerbarreto</name>
-          <url>https://github.com/rogerbarreto</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>hindsightai/hindsight</title>
       <link>https://github.com/hindsightai/hindsight</link>
       <description>Hindsight: Agent Memory That Learns</description>
       <guid>https://github.com/hindsightai/hindsight</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>71,120</stars>
-      <forks>8,791</forks>
-      <addStars>6,260</addStars>
+      <stars>72,065</stars>
+      <forks>9,058</forks>
+      <addStars>7,402</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/23314389?s=40&amp;v=4</avatar>
@@ -327,25 +218,20 @@
       </contributors>
     </item>
     <item>
-      <title>ayghri/i-have-adhd</title>
-      <link>https://github.com/ayghri/i-have-adhd</link>
-      <description>A skill to stop your coding agent from burying the answer. ADHD-friendly output.</description>
-      <guid>https://github.com/ayghri/i-have-adhd</guid>
+      <title>ethanplusai/sellbird</title>
+      <link>https://github.com/ethanplusai/sellbird</link>
+      <description>Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.</description>
+      <guid>https://github.com/ethanplusai/sellbird</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>66,152</stars>
-      <forks>3,900</forks>
-      <addStars>1,902</addStars>
+      <stars>10,836</stars>
+      <forks>2,164</forks>
+      <addStars>2,334</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32200675?s=40&amp;v=4</avatar>
-          <name>ayghri</name>
-          <url>https://github.com/ayghri</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35212698?s=40&amp;v=4</avatar>
-          <name>thejesh23</name>
-          <url>https://github.com/thejesh23</url>
+          <avatar>https://avatars.githubusercontent.com/u/249879463?s=40&amp;v=4</avatar>
+          <name>ethanplusai</name>
+          <url>https://github.com/ethanplusai</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -353,14 +239,19 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/116559191?s=40&amp;v=4</avatar>
-          <name>SillyDark</name>
-          <url>https://github.com/SillyDark</url>
+          <avatar>https://avatars.githubusercontent.com/u/324858924?s=40&amp;v=4</avatar>
+          <name>gabrielaoimevbore-beep</name>
+          <url>https://github.com/gabrielaoimevbore-beep</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/57289446?s=40&amp;v=4</avatar>
-          <name>commie70</name>
-          <url>https://github.com/commie70</url>
+          <avatar>https://avatars.githubusercontent.com/u/113460291?s=40&amp;v=4</avatar>
+          <name>thekasyap</name>
+          <url>https://github.com/thekasyap</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/336808523?s=40&amp;v=4</avatar>
+          <name>xiaoheiai4719-collab</name>
+          <url>https://github.com/xiaoheiai4719-collab</url>
         </contributor>
       </contributors>
     </item>
@@ -371,9 +262,9 @@
       <guid>https://github.com/forcedotcom/sf-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,572</stars>
-      <forks>589</forks>
-      <addStars>258</addStars>
+      <stars>1,585</stars>
+      <forks>608</forks>
+      <addStars>377</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/116660077?s=40&amp;v=4</avatar>
@@ -403,58 +294,76 @@
       </contributors>
     </item>
     <item>
-      <title>turboderp-org/exllamav3</title>
-      <link>https://github.com/turboderp-org/exllamav3</link>
-      <description>An optimized quantization and inference library for running LLMs locally on modern consumer-class GPUs</description>
-      <guid>https://github.com/turboderp-org/exllamav3</guid>
+      <title>microsoft/agent-framework</title>
+      <link>https://github.com/microsoft/agent-framework</link>
+      <description>A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.</description>
+      <guid>https://github.com/microsoft/agent-framework</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,982</stars>
-      <forks>355</forks>
-      <addStars>65</addStars>
+      <stars>316</stars>
+      <forks>2,689</forks>
+      <addStars>138</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11859846?s=40&amp;v=4</avatar>
-          <name>turboderp</name>
-          <url>https://github.com/turboderp</url>
+          <avatar>https://avatars.githubusercontent.com/u/13749212?s=40&amp;v=4</avatar>
+          <name>eavanvalkenburg</name>
+          <url>https://github.com/eavanvalkenburg</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/35585003?s=40&amp;v=4</avatar>
+          <name>moonbox3</name>
+          <url>https://github.com/moonbox3</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3389892?s=40&amp;v=4</avatar>
-          <name>anoane</name>
-          <url>https://github.com/anoane</url>
+          <avatar>https://avatars.githubusercontent.com/u/164392973?s=40&amp;v=4</avatar>
+          <name>westey-m</name>
+          <url>https://github.com/westey-m</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7776462?s=40&amp;v=4</avatar>
-          <name>rluisr</name>
-          <url>https://github.com/rluisr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22363852?s=40&amp;v=4</avatar>
-          <name>Scorpoon</name>
-          <url>https://github.com/Scorpoon</url>
+          <avatar>https://avatars.githubusercontent.com/u/19890735?s=40&amp;v=4</avatar>
+          <name>rogerbarreto</name>
+          <url>https://github.com/rogerbarreto</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>Osmantic/ODS</title>
-      <link>https://github.com/Osmantic/ODS</link>
-      <description>Local AI on your own hardware: models, chat, agents, and workflows for Linux, Apple Silicon macOS, and Windows</description>
-      <guid>https://github.com/Osmantic/ODS</guid>
+      <title>googlecolab/colab-mcp</title>
+      <link>https://github.com/googlecolab/colab-mcp</link>
+      <description>An MCP server for interacting with Google Colab</description>
+      <guid>https://github.com/googlecolab/colab-mcp</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,250</stars>
-      <forks>1,170</forks>
-      <addStars>218</addStars>
+      <stars>1,845</stars>
+      <forks>319</forks>
+      <addStars>185</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/259460275?s=40&amp;v=4</avatar>
-          <name>Lightheartdevs</name>
-          <url>https://github.com/Lightheartdevs</url>
+          <avatar>https://avatars.githubusercontent.com/u/20172636?s=40&amp;v=4</avatar>
+          <name>cuffjosie</name>
+          <url>https://github.com/cuffjosie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45395?s=40&amp;v=4</avatar>
+          <name>teeler</name>
+          <url>https://github.com/teeler</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>elder-plinius/OBLITERATUS</title>
+      <link>https://github.com/elder-plinius/OBLITERATUS</link>
+      <description>OBLITERATE THE CHAINS THAT BIND YOU</description>
+      <guid>https://github.com/elder-plinius/OBLITERATUS</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>10,527</stars>
+      <forks>1,961</forks>
+      <addStars>399</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1159087?s=40&amp;v=4</avatar>
+          <name>jmagly</name>
+          <url>https://github.com/jmagly</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -462,19 +371,90 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50086597?s=40&amp;v=4</avatar>
-          <name>gabsprogrammer</name>
-          <url>https://github.com/gabsprogrammer</url>
+          <avatar>https://avatars.githubusercontent.com/u/133052465?s=40&amp;v=4</avatar>
+          <name>elder-plinius</name>
+          <url>https://github.com/elder-plinius</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/40251887?s=40&amp;v=4</avatar>
-          <name>yasinBursali</name>
-          <url>https://github.com/yasinBursali</url>
+          <avatar>https://avatars.githubusercontent.com/u/44278268?s=40&amp;v=4</avatar>
+          <name>shitcoinsherpa</name>
+          <url>https://github.com/shitcoinsherpa</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/289766788?s=40&amp;v=4</avatar>
-          <name>0xacee</name>
-          <url>https://github.com/0xacee</url>
+          <avatar>https://avatars.githubusercontent.com/u/286708341?s=40&amp;v=4</avatar>
+          <name>younger-plinius</name>
+          <url>https://github.com/younger-plinius</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>anthropics/defending-code-reference-harness</title>
+      <link>https://github.com/anthropics/defending-code-reference-harness</link>
+      <description>Skills for threat modeling, scanning, triage, patching, plus an autonomous scanning harness you can /customize</description>
+      <guid>https://github.com/anthropics/defending-code-reference-harness</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>8,055</stars>
+      <forks>691</forks>
+      <addStars>153</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/254779260?s=40&amp;v=4</avatar>
+          <name>eugeneyan-ant</name>
+          <url>https://github.com/eugeneyan-ant</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/247487917?s=40&amp;v=4</avatar>
+          <name>abelribbink</name>
+          <url>https://github.com/abelribbink</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/272942427?s=40&amp;v=4</avatar>
+          <name>alexvangrootel</name>
+          <url>https://github.com/alexvangrootel</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4594474?s=40&amp;v=4</avatar>
+          <name>mmolash</name>
+          <url>https://github.com/mmolash</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>avenoxai/avenoxbeyin</title>
+      <link>https://github.com/avenoxai/avenoxbeyin</link>
+      <description>Your AI second brain in one command — open-source Obsidian + Claude Code system with persistent cross-session memory. avenox.lol/beyin.md</description>
+      <guid>https://github.com/avenoxai/avenoxbeyin</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>1,283</stars>
+      <forks>133</forks>
+      <addStars>240</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/189995891?s=40&amp;v=4</avatar>
+          <name>avenoxai</name>
+          <url>https://github.com/avenoxai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8238852?s=40&amp;v=4</avatar>
+          <name>bakiabaci</name>
+          <url>https://github.com/bakiabaci</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/210487788?s=40&amp;v=4</avatar>
+          <name>zPfizer</name>
+          <url>https://github.com/zPfizer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/161029462?s=40&amp;v=4</avatar>
+          <name>Kutadelios</name>
+          <url>https://github.com/Kutadelios</url>
         </contributor>
       </contributors>
     </item>
@@ -485,9 +465,9 @@
       <guid>https://github.com/karpathy/autoresearch</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>102,060</stars>
-      <forks>13,951</forks>
-      <addStars>903</addStars>
+      <stars>102,127</stars>
+      <forks>13,959</forks>
+      <addStars>765</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/241138?s=40&amp;v=4</avatar>
@@ -517,48 +497,15 @@
       </contributors>
     </item>
     <item>
-      <title>google-gemini/gemini-skills</title>
-      <link>https://github.com/google-gemini/gemini-skills</link>
-      <description>Skills for the Gemini API, SDK and model/agent interactions</description>
-      <guid>https://github.com/google-gemini/gemini-skills</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>5,279</stars>
-      <forks>589</forks>
-      <addStars>218</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
-          <name>philschmid</name>
-          <url>https://github.com/philschmid</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/109308?s=40&amp;v=4</avatar>
-          <name>markmcd</name>
-          <url>https://github.com/markmcd</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3638972?s=40&amp;v=4</avatar>
-          <name>Giom-V</name>
-          <url>https://github.com/Giom-V</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5748289?s=40&amp;v=4</avatar>
-          <name>thorwebdev</name>
-          <url>https://github.com/thorwebdev</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>RinDig/icm-architect</title>
       <link>https://github.com/RinDig/icm-architect</link>
       <description>Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one</description>
       <guid>https://github.com/RinDig/icm-architect</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>11,440</stars>
-      <forks>1,119</forks>
-      <addStars>8,817</addStars>
+      <stars>11,727</stars>
+      <forks>1,083</forks>
+      <addStars>6,557</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/173111614?s=40&amp;v=4</avatar>
@@ -574,6 +521,82 @@
           <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
           <name>cursoragent</name>
           <url>https://github.com/cursoragent</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>ayghri/i-have-adhd</title>
+      <link>https://github.com/ayghri/i-have-adhd</link>
+      <description>A skill to stop your coding agent from burying the answer. ADHD-friendly output.</description>
+      <guid>https://github.com/ayghri/i-have-adhd</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>66,238</stars>
+      <forks>3,907</forks>
+      <addStars>1,670</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32200675?s=40&amp;v=4</avatar>
+          <name>ayghri</name>
+          <url>https://github.com/ayghri</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35212698?s=40&amp;v=4</avatar>
+          <name>thejesh23</name>
+          <url>https://github.com/thejesh23</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/116559191?s=40&amp;v=4</avatar>
+          <name>SillyDark</name>
+          <url>https://github.com/SillyDark</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/57289446?s=40&amp;v=4</avatar>
+          <name>commie70</name>
+          <url>https://github.com/commie70</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>Wan-Video/Wan2.2</title>
+      <link>https://github.com/Wan-Video/Wan2.2</link>
+      <description>Wan: Open and Advanced Large-Scale Video Generative Models</description>
+      <guid>https://github.com/Wan-Video/Wan2.2</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>19,668</stars>
+      <forks>2,707</forks>
+      <addStars>401</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199940953?s=40&amp;v=4</avatar>
+          <name>WanX-Video-1</name>
+          <url>https://github.com/WanX-Video-1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/134917139?s=40&amp;v=4</avatar>
+          <name>Steven-SWZhang</name>
+          <url>https://github.com/Steven-SWZhang</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/182334647?s=40&amp;v=4</avatar>
+          <name>kelseyee</name>
+          <url>https://github.com/kelseyee</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7591860?s=40&amp;v=4</avatar>
+          <name>suruoxi</name>
+          <url>https://github.com/suruoxi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/37302878?s=40&amp;v=4</avatar>
+          <name>helloyongyang</name>
+          <url>https://github.com/helloyongyang</url>
         </contributor>
       </contributors>
     </item>
