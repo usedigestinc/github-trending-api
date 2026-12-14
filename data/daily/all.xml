@@ -3,7 +3,45 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Sun, 13 Dec 2026 22:52:14 GMT</pubDate>
+    <pubDate>Mon, 14 Dec 2026 15:40:11 GMT</pubDate>
+    <item>
+      <title>heygen-com/hyperframes</title>
+      <link>https://github.com/heygen-com/hyperframes</link>
+      <description>Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.</description>
+      <guid>https://github.com/heygen-com/hyperframes</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>103,238</stars>
+      <forks>9,790</forks>
+      <addStars>2,731</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/229591595?s=40&amp;v=4</avatar>
+          <name>miguel-heygen</name>
+          <url>https://github.com/miguel-heygen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/337856?s=40&amp;v=4</avatar>
+          <name>vanceingalls</name>
+          <url>https://github.com/vanceingalls</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7664106?s=40&amp;v=4</avatar>
+          <name>jrusso1020</name>
+          <url>https://github.com/jrusso1020</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/165517112?s=40&amp;v=4</avatar>
+          <name>ukimsanov</name>
+          <url>https://github.com/ukimsanov</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>mksglu/context-mode</title>
       <link>https://github.com/mksglu/context-mode</link>
@@ -11,9 +49,9 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>38,974</stars>
-      <forks>2,776</forks>
-      <addStars>1,067</addStars>
+      <stars>40,038</stars>
+      <forks>2,832</forks>
+      <addStars>1,524</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4</avatar>
@@ -38,20 +76,53 @@
       </contributors>
     </item>
     <item>
-      <title>DietrichGebert/ponytail</title>
-      <link>https://github.com/DietrichGebert/ponytail</link>
-      <description>Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.</description>
-      <guid>https://github.com/DietrichGebert/ponytail</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>211,862</stars>
-      <forks>12,756</forks>
-      <addStars>1,323</addStars>
+      <title>abhinavxd/libredesk</title>
+      <link>https://github.com/abhinavxd/libredesk</link>
+      <description>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
+      <guid>https://github.com/abhinavxd/libredesk</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>4,736</stars>
+      <forks>626</forks>
+      <addStars>773</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/137048761?s=40&amp;v=4</avatar>
-          <name>DietrichGebert</name>
-          <url>https://github.com/DietrichGebert</url>
+          <avatar>https://avatars.githubusercontent.com/u/48166553?s=40&amp;v=4</avatar>
+          <name>abhinavxd</name>
+          <url>https://github.com/abhinavxd</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/95222913?s=40&amp;v=4</avatar>
+          <name>csr4422</name>
+          <url>https://github.com/csr4422</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/671734?s=40&amp;v=4</avatar>
+          <name>jleroy</name>
+          <url>https://github.com/jleroy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/34947108?s=40&amp;v=4</avatar>
+          <name>Gumbraise</name>
+          <url>https://github.com/Gumbraise</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>horizon-rust/horizon</title>
+      <link>https://github.com/horizon-rust/horizon</link>
+      <description>Minecraft 26.3 rewritten in Rust.</description>
+      <guid>https://github.com/horizon-rust/horizon</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>12,492</stars>
+      <forks>2,440</forks>
+      <addStars>131</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4</avatar>
+          <name>ludovic111</name>
+          <url>https://github.com/ludovic111</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -59,103 +130,75 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2910651?s=40&amp;v=4</avatar>
-          <name>ousamabenyounes</name>
-          <url>https://github.com/ousamabenyounes</url>
+          <avatar>https://avatars.githubusercontent.com/u/87152661?s=40&amp;v=4</avatar>
+          <name>rdbtCVS</name>
+          <url>https://github.com/rdbtCVS</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/169168095?s=40&amp;v=4</avatar>
-          <name>Lakshya77089</name>
-          <url>https://github.com/Lakshya77089</url>
+          <avatar>https://avatars.githubusercontent.com/u/54669067?s=40&amp;v=4</avatar>
+          <name>kacpherek</name>
+          <url>https://github.com/kacpherek</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91044156?s=40&amp;v=4</avatar>
-          <name>dhedhialy</name>
-          <url>https://github.com/dhedhialy</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>cloudflare/security-audit-skill</title>
-      <link>https://github.com/cloudflare/security-audit-skill</link>
-      <description>A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings</description>
-      <guid>https://github.com/cloudflare/security-audit-skill</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>86,981</stars>
-      <forks>6,356</forks>
-      <addStars>835</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/9935415?s=40&amp;v=4</avatar>
-          <name>literally-dan</name>
-          <url>https://github.com/literally-dan</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59650384?s=40&amp;v=4</avatar>
-          <name>CooperSheroy</name>
-          <url>https://github.com/CooperSheroy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/228360615?s=40&amp;v=4</avatar>
-          <name>kennysarnoski-jarvis</name>
-          <url>https://github.com/kennysarnoski-jarvis</url>
+          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
+          <name>codex</name>
+          <url>https://github.com/codex</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>twobirdsfly/Hentai-Park</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <description>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
-      <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>11,535</stars>
-      <forks>1,474</forks>
-      <addStars>1,651</addStars>
+      <title>openai/skills</title>
+      <link>https://github.com/openai/skills</link>
+      <description>Skills Catalog for Codex</description>
+      <guid>https://github.com/openai/skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>29,715</stars>
+      <forks>2,155</forks>
+      <addStars>99</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/96719161?s=40&amp;v=4</avatar>
-          <name>twobirdsfly</name>
-          <url>https://github.com/twobirdsfly</url>
+          <avatar>https://avatars.githubusercontent.com/u/200841172?s=40&amp;v=4</avatar>
+          <name>dkundel-openai</name>
+          <url>https://github.com/dkundel-openai</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/235382312?s=40&amp;v=4</avatar>
+          <name>gverma-openai</name>
+          <url>https://github.com/gverma-openai</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3462704?s=40&amp;v=4</avatar>
-          <name>wym572</name>
-          <url>https://github.com/wym572</url>
+          <avatar>https://avatars.githubusercontent.com/u/250380837?s=40&amp;v=4</avatar>
+          <name>vb-openai</name>
+          <url>https://github.com/vb-openai</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/241889220?s=40&amp;v=4</avatar>
-          <name>1395490241lhj-code</name>
-          <url>https://github.com/1395490241lhj-code</url>
+          <avatar>https://avatars.githubusercontent.com/u/173195103?s=40&amp;v=4</avatar>
+          <name>ae-openai</name>
+          <url>https://github.com/ae-openai</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/980101?s=40&amp;v=4</avatar>
-          <name>rangerTao</name>
-          <url>https://github.com/rangerTao</url>
+          <avatar>https://avatars.githubusercontent.com/u/32676955?s=40&amp;v=4</avatar>
+          <name>quuu</name>
+          <url>https://github.com/quuu</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>koala73/worldmonitor</title>
-      <link>https://github.com/koala73/worldmonitor</link>
-      <description>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</description>
-      <guid>https://github.com/koala73/worldmonitor</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>94,112</stars>
-      <forks>14,927</forks>
-      <addStars>606</addStars>
+      <title>Alishahryar1/free-claude-code</title>
+      <link>https://github.com/Alishahryar1/free-claude-code</link>
+      <description>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)</description>
+      <guid>https://github.com/Alishahryar1/free-claude-code</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>79,758</stars>
+      <forks>12,386</forks>
+      <addStars>500</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/996596?s=40&amp;v=4</avatar>
-          <name>koala73</name>
-          <url>https://github.com/koala73</url>
+          <avatar>https://avatars.githubusercontent.com/u/20476625?s=40&amp;v=4</avatar>
+          <name>Alishahryar1</name>
+          <url>https://github.com/Alishahryar1</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -168,9 +211,75 @@
           <url>https://github.com/cursoragent</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5787993?s=40&amp;v=4</avatar>
-          <name>SebastienMelki</name>
-          <url>https://github.com/SebastienMelki</url>
+          <avatar>https://avatars.githubusercontent.com/u/49880456?s=40&amp;v=4</avatar>
+          <name>Tanishq-1</name>
+          <url>https://github.com/Tanishq-1</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>twobirdsfly/Hentai-Park</title>
+      <link>https://github.com/twobirdsfly/Hentai-Park</link>
+      <description>跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</description>
+      <guid>https://github.com/twobirdsfly/Hentai-Park</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>14,533</stars>
+      <forks>1,858</forks>
+      <addStars>3,388</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96719161?s=40&amp;v=4</avatar>
+          <name>twobirdsfly</name>
+          <url>https://github.com/twobirdsfly</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/241889220?s=40&amp;v=4</avatar>
+          <name>1395490241lhj-code</name>
+          <url>https://github.com/1395490241lhj-code</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3462704?s=40&amp;v=4</avatar>
+          <name>wym572</name>
+          <url>https://github.com/wym572</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/980101?s=40&amp;v=4</avatar>
+          <name>rangerTao</name>
+          <url>https://github.com/rangerTao</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
+      <guid>https://github.com/AlexsJones/llmfit</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>40,610</stars>
+      <forks>2,857</forks>
+      <addStars>553</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
+          <name>AlexsJones</name>
+          <url>https://github.com/AlexsJones</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/261414774?s=40&amp;v=4</avatar>
+          <name>three-foxes-in-a-trenchcoat</name>
+          <url>https://github.com/three-foxes-in-a-trenchcoat</url>
         </contributor>
       </contributors>
     </item>
@@ -181,9 +290,9 @@
       <guid>https://github.com/KeygraphHQ/shannon</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>53,358</stars>
-      <forks>6,407</forks>
-      <addStars>78</addStars>
+      <stars>53,869</stars>
+      <forks>6,558</forks>
+      <addStars>672</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/178829317?s=40&amp;v=4</avatar>
@@ -213,43 +322,15 @@
       </contributors>
     </item>
     <item>
-      <title>AlexsJones/llmfit</title>
-      <link>https://github.com/AlexsJones/llmfit</link>
-      <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
-      <guid>https://github.com/AlexsJones/llmfit</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>40,159</stars>
-      <forks>2,737</forks>
-      <addStars>193</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
-          <name>AlexsJones</name>
-          <url>https://github.com/AlexsJones</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/261414774?s=40&amp;v=4</avatar>
-          <name>three-foxes-in-a-trenchcoat</name>
-          <url>https://github.com/three-foxes-in-a-trenchcoat</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>NousResearch/hermes-agent</title>
       <link>https://github.com/NousResearch/hermes-agent</link>
       <description>The agent that grows with you</description>
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>271,629</stars>
-      <forks>62,401</forks>
-      <addStars>579</addStars>
+      <stars>272,085</stars>
+      <forks>62,558</forks>
+      <addStars>676</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4</avatar>
@@ -279,134 +360,116 @@
       </contributors>
     </item>
     <item>
-      <title>shiyu-coder/Kronos</title>
-      <link>https://github.com/shiyu-coder/Kronos</link>
-      <description>Kronos: A Foundation Model for the Language of Financial Markets</description>
-      <guid>https://github.com/shiyu-coder/Kronos</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>49,045</stars>
-      <forks>8,171</forks>
-      <addStars>65</addStars>
+      <title>qbittorrent/qBittorrent</title>
+      <link>https://github.com/qbittorrent/qBittorrent</link>
+      <description>qBittorrent BitTorrent client</description>
+      <guid>https://github.com/qbittorrent/qBittorrent</guid>
+      <language>C++</language>
+      <languageColor>#f34b7d</languageColor>
+      <stars>42,516</stars>
+      <forks>5,105</forks>
+      <addStars>40</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65760973?s=40&amp;v=4</avatar>
-          <name>shiyu-coder</name>
-          <url>https://github.com/shiyu-coder</url>
+          <avatar>https://avatars.githubusercontent.com/u/9395168?s=40&amp;v=4</avatar>
+          <name>Chocobo1</name>
+          <url>https://github.com/Chocobo1</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54936491?s=40&amp;v=4</avatar>
-          <name>Luciferbobo</name>
-          <url>https://github.com/Luciferbobo</url>
+          <avatar>https://avatars.githubusercontent.com/u/273315?s=40&amp;v=4</avatar>
+          <name>sledgehammer999</name>
+          <url>https://github.com/sledgehammer999</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/18326516?s=40&amp;v=4</avatar>
-          <name>CharlesJ-ABu</name>
-          <url>https://github.com/CharlesJ-ABu</url>
+          <avatar>https://avatars.githubusercontent.com/u/5063477?s=40&amp;v=4</avatar>
+          <name>glassez</name>
+          <url>https://github.com/glassez</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1777564?s=40&amp;v=4</avatar>
-          <name>AnMakc</name>
-          <url>https://github.com/AnMakc</url>
+          <avatar>https://avatars.githubusercontent.com/u/8296030?s=40&amp;v=4</avatar>
+          <name>Piccirello</name>
+          <url>https://github.com/Piccirello</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/129808685?s=40&amp;v=4</avatar>
-          <name>randyy179</name>
-          <url>https://github.com/randyy179</url>
+          <avatar>https://avatars.githubusercontent.com/u/394621?s=40&amp;v=4</avatar>
+          <name>zeule</name>
+          <url>https://github.com/zeule</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>MervinPraison/PraisonAI</title>
-      <link>https://github.com/MervinPraison/PraisonAI</link>
-      <description>Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.</description>
-      <guid>https://github.com/MervinPraison/PraisonAI</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>10,271</stars>
-      <forks>1,876</forks>
-      <addStars>27</addStars>
+      <title>openai/openai-cookbook</title>
+      <link>https://github.com/openai/openai-cookbook</link>
+      <description>Examples and guides for using the OpenAI API</description>
+      <guid>https://github.com/openai/openai-cookbook</guid>
+      <language>Jupyter Notebook</language>
+      <languageColor>#DA5B0B</languageColor>
+      <stars>77,987</stars>
+      <forks>13,177</forks>
+      <addStars>70</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/454862?s=40&amp;v=4</avatar>
-          <name>MervinPraison</name>
-          <url>https://github.com/MervinPraison</url>
+          <avatar>https://avatars.githubusercontent.com/u/95656834?s=40&amp;v=4</avatar>
+          <name>ted-at-openai</name>
+          <url>https://github.com/ted-at-openai</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/8716950?s=40&amp;v=4</avatar>
+          <name>simonpfish</name>
+          <url>https://github.com/simonpfish</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/119888926?s=40&amp;v=4</avatar>
+          <name>colin-openai</name>
+          <url>https://github.com/colin-openai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35577566?s=40&amp;v=4</avatar>
+          <name>logankilpatrick</name>
+          <url>https://github.com/logankilpatrick</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/269039836?s=40&amp;v=4</avatar>
+          <name>kkahadze-oai</name>
+          <url>https://github.com/kkahadze-oai</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>antoniaci/blackbird</title>
-      <link>https://github.com/antoniaci/blackbird</link>
-      <description>An OSINT tool to search for accounts by username and email in social networks.</description>
-      <guid>https://github.com/antoniaci/blackbird</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>10,815</stars>
-      <forks>1,649</forks>
-      <addStars>61</addStars>
+      <title>Genymobile/scrcpy</title>
+      <link>https://github.com/Genymobile/scrcpy</link>
+      <description>Display and control your Android device</description>
+      <guid>https://github.com/Genymobile/scrcpy</guid>
+      <language>C</language>
+      <languageColor>#555555</languageColor>
+      <stars>157,592</stars>
+      <forks>14,443</forks>
+      <addStars>165</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/57546870?s=40&amp;v=4</avatar>
-          <name>antoniaci</name>
-          <url>https://github.com/antoniaci</url>
+          <avatar>https://avatars.githubusercontent.com/u/543275?s=40&amp;v=4</avatar>
+          <name>rom1v</name>
+          <url>https://github.com/rom1v</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38829000?s=40&amp;v=4</avatar>
-          <name>Pandede</name>
-          <url>https://github.com/Pandede</url>
+          <avatar>https://avatars.githubusercontent.com/u/1330321?s=40&amp;v=4</avatar>
+          <name>yume-chan</name>
+          <url>https://github.com/yume-chan</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/70030251?s=40&amp;v=4</avatar>
-          <name>yutodadil</name>
-          <url>https://github.com/yutodadil</url>
+          <avatar>https://avatars.githubusercontent.com/u/5494432?s=40&amp;v=4</avatar>
+          <name>npes87184</name>
+          <url>https://github.com/npes87184</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/187134241?s=40&amp;v=4</avatar>
-          <name>Sushant-69x</name>
-          <url>https://github.com/Sushant-69x</url>
+          <avatar>https://avatars.githubusercontent.com/u/639467?s=40&amp;v=4</avatar>
+          <name>brunoais</name>
+          <url>https://github.com/brunoais</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24978532?s=40&amp;v=4</avatar>
-          <name>tr33n</name>
-          <url>https://github.com/tr33n</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>abhinavxd/libredesk</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <description>Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.</description>
-      <guid>https://github.com/abhinavxd/libredesk</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>4,144</stars>
-      <forks>517</forks>
-      <addStars>247</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48166553?s=40&amp;v=4</avatar>
-          <name>abhinavxd</name>
-          <url>https://github.com/abhinavxd</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/95222913?s=40&amp;v=4</avatar>
-          <name>csr4422</name>
-          <url>https://github.com/csr4422</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/671734?s=40&amp;v=4</avatar>
-          <name>jleroy</name>
-          <url>https://github.com/jleroy</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34947108?s=40&amp;v=4</avatar>
-          <name>Gumbraise</name>
-          <url>https://github.com/Gumbraise</url>
+          <avatar>https://avatars.githubusercontent.com/u/209740551?s=40&amp;v=4</avatar>
+          <name>DavidEide</name>
+          <url>https://github.com/DavidEide</url>
         </contributor>
       </contributors>
     </item>
