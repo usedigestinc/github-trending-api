@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Rust Languages in GitHub</description>
-    <pubDate>Tue, 15 Dec 2026 14:41:19 GMT</pubDate>
+    <pubDate>Wed, 16 Dec 2026 08:57:16 GMT</pubDate>
     <item>
       <title>horizon-rust/horizon</title>
       <link>https://github.com/horizon-rust/horizon</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>13,595</stars>
-      <forks>2,535</forks>
-      <addStars>1,215</addStars>
+      <stars>14,340</stars>
+      <forks>2,578</forks>
+      <addStars>1,216</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/136255825?s=40&amp;v=4</avatar>
@@ -36,9 +36,9 @@
           <url>https://github.com/kacpherek</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/267193182?s=40&amp;v=4</avatar>
-          <name>codex</name>
-          <url>https://github.com/codex</url>
+          <avatar>https://avatars.githubusercontent.com/u/86072227?s=40&amp;v=4</avatar>
+          <name>levzzz5154</name>
+          <url>https://github.com/levzzz5154</url>
         </contributor>
       </contributors>
     </item>
@@ -49,9 +49,9 @@
       <guid>https://github.com/danieldaeschle/rusty-teams</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>1,545</stars>
-      <forks>187</forks>
-      <addStars>616</addStars>
+      <stars>2,126</stars>
+      <forks>245</forks>
+      <addStars>621</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4</avatar>
@@ -87,9 +87,9 @@
       <guid>https://github.com/AlexsJones/llmfit</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>41,066</stars>
-      <forks>2,953</forks>
-      <addStars>529</addStars>
+      <stars>41,204</stars>
+      <forks>2,963</forks>
+      <addStars>486</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/malisper/pgrust</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,675</stars>
-      <forks>277</forks>
-      <addStars>49</addStars>
+      <stars>6,705</stars>
+      <forks>276</forks>
+      <addStars>35</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6210567?s=40&amp;v=4</avatar>
@@ -138,9 +138,9 @@
       <guid>https://github.com/longbridge/gpui-kit</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>22,918</stars>
+      <stars>23,027</stars>
       <forks>1,444</forks>
-      <addStars>490</addStars>
+      <addStars>467</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4</avatar>
@@ -176,9 +176,9 @@
       <guid>https://github.com/cjpais/Handy</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>42,676</stars>
-      <forks>4,076</forks>
-      <addStars>162</addStars>
+      <stars>42,790</stars>
+      <forks>4,090</forks>
+      <addStars>159</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1559480?s=40&amp;v=4</avatar>
@@ -214,9 +214,9 @@
       <guid>https://github.com/openai/codex</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>138,605</stars>
-      <forks>21,942</forks>
-      <addStars>263</addStars>
+      <stars>138,738</stars>
+      <forks>21,961</forks>
+      <addStars>193</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/230027070?s=40&amp;v=4</avatar>
@@ -252,9 +252,9 @@
       <guid>https://github.com/rust-lang/rust</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>121,494</stars>
-      <forks>16,532</forks>
-      <addStars>67</addStars>
+      <stars>121,558</stars>
+      <forks>16,549</forks>
+      <addStars>68</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/3372342?s=40&amp;v=4</avatar>
@@ -290,9 +290,9 @@
       <guid>https://github.com/NextAgentX/qoder-trae-workbuddy-switch</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>623</stars>
-      <forks>128</forks>
-      <addStars>25</addStars>
+      <stars>636</stars>
+      <forks>134</forks>
+      <addStars>31</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/167732972?s=40&amp;v=4</avatar>

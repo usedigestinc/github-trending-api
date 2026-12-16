@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Tue, 15 Dec 2026 14:41:19 GMT",
+  "pubDate": "Wed, 16 Dec 2026 08:57:16 GMT",
   "items": [
     {
       "title": "heygen-com/hyperframes",
@@ -10,9 +10,9 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "106,026",
-      "forks": "10,036",
-      "addStars": "3,188",
+      "stars": "107,535",
+      "forks": "10,145",
+      "addStars": "3,193",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/229591595?s=40&v=4",
@@ -25,14 +25,14 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/337856?s=40&v=4",
-          "name": "vanceingalls",
-          "url": "https://github.com/vanceingalls"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/7664106?s=40&v=4",
           "name": "jrusso1020",
           "url": "https://github.com/jrusso1020"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/337856?s=40&v=4",
+          "name": "vanceingalls",
+          "url": "https://github.com/vanceingalls"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/165517112?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,881",
-      "forks": "1,976",
-      "addStars": "2,655",
+      "stars": "18,044",
+      "forks": "2,114",
+      "addStars": "2,654",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "122,082",
-      "forks": "20,408",
-      "addStars": "391",
+      "stars": "122,269",
+      "forks": "20,430",
+      "addStars": "265",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34892728?s=40&v=4",
@@ -121,9 +121,9 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,382",
-      "forks": "6,659",
-      "addStars": "608",
+      "stars": "54,515",
+      "forks": "6,668",
+      "addStars": "489",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
@@ -158,9 +158,9 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "25,185",
-      "forks": "2,919",
-      "addStars": "780",
+      "stars": "25,451",
+      "forks": "2,951",
+      "addStars": "594",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
@@ -178,14 +178,14 @@
           "url": "https://github.com/djiang-jq"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2145689?s=40&v=4",
-          "name": "minupalaniappan",
-          "url": "https://github.com/minupalaniappan"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/356023918?s=40&v=4",
           "name": "sahasravellanki1",
           "url": "https://github.com/sahasravellanki1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2145689?s=40&v=4",
+          "name": "minupalaniappan",
+          "url": "https://github.com/minupalaniappan"
         }
       ]
     },
@@ -195,9 +195,9 @@
       "description": "🇨🇭 A React renderer for Three.js",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,404",
-      "forks": "2,198",
-      "addStars": "44",
+      "stars": "34,432",
+      "forks": "2,200",
+      "addStars": "38",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2223602?s=40&v=4",
@@ -232,9 +232,9 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "36,624",
-      "forks": "1,732",
-      "addStars": "157",
+      "stars": "36,713",
+      "forks": "1,744",
+      "addStars": "128",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7850794?s=40&v=4",
@@ -264,9 +264,9 @@
       "description": "Konva.js is an HTML5 Canvas JavaScript framework for interactive graphics, design editors, whiteboards, and diagrams. Scene graph with events, drag and drop, transforms, animations, and export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,225",
-      "forks": "1,115",
-      "addStars": "64",
+      "stars": "15,272",
+      "forks": "1,120",
+      "addStars": "43",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1443320?s=40&v=4",
@@ -301,9 +301,9 @@
       "description": "Visualize Your Ideas With Code",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "21,088",
-      "forks": "1,058",
-      "addStars": "88",
+      "stars": "21,170",
+      "forks": "1,067",
+      "addStars": "77",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64662184?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "Scrypted is a high performance video integration and automation platform",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,272",
-      "forks": "466",
-      "addStars": "127",
+      "stars": "6,294",
+      "forks": "469",
+      "addStars": "50",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/73924?s=40&v=4",
@@ -370,9 +370,9 @@
       "description": "Brotli compression format",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,239",
-      "forks": "1,434",
-      "addStars": "11",
+      "stars": "15,246",
+      "forks": "1,435",
+      "addStars": "5",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/203457?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "OCS 网课助手，刷课脚本，网课脚本，帮助大学生解决网课难题，支持【超星学习通】【知道智慧树】【职教云】【智慧职教】【中国大学MOOC】等网课 ， 可以在 脚本猫 以及 油猴 等开源脚本管理器下运行。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,066",
-      "forks": "409",
-      "addStars": "136",
+      "stars": "6,095",
+      "forks": "412",
+      "addStars": "89",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/50533276?s=40&v=4",
@@ -429,9 +429,9 @@
       "description": "Agnes Harness: A pluggable agent harness for Forward Deployed Engineering (FDE). Built for trust. Made for the real world.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "4,557",
-      "forks": "559",
-      "addStars": "182",
+      "stars": "4,621",
+      "forks": "575",
+      "addStars": "172",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/47054061?s=40&v=4",
@@ -466,9 +466,9 @@
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "396,225",
-      "forks": "83,198",
-      "addStars": "128",
+      "stars": "396,288",
+      "forks": "83,219",
+      "addStars": "143",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/58493?s=40&v=4",
