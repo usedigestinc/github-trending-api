@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 16 Dec 2026 21:45:11 GMT",
+  "pubDate": "Thu, 17 Dec 2026 07:19:18 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,9 +10,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "71,974",
-      "forks": "3,481",
-      "addStars": "4,997",
+      "stars": "72,008",
+      "forks": "3,483",
+      "addStars": "5,135",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "135,810",
-      "forks": "22,390",
-      "addStars": "6,349",
+      "stars": "135,896",
+      "forks": "22,411",
+      "addStars": "6,443",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Local voice dictation for mac, windows and linux",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,869",
-      "forks": "835",
-      "addStars": "3,985",
+      "stars": "10,900",
+      "forks": "838",
+      "addStars": "3,851",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
@@ -116,8 +116,8 @@
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,255",
-      "forks": "380",
+      "stars": "1,258",
+      "forks": "382",
       "addStars": "512",
       "contributors": [
         {
@@ -153,9 +153,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,124",
-      "forks": "1,752",
-      "addStars": "12,537",
+      "stars": "21,388",
+      "forks": "1,748",
+      "addStars": "13,212",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "22,882",
-      "forks": "778",
-      "addStars": "19,406",
+      "stars": "23,477",
+      "forks": "793",
+      "addStars": "20,969",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,145",
-      "forks": "298",
-      "addStars": "3,861",
+      "stars": "5,205",
+      "forks": "301",
+      "addStars": "4,127",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,666",
-      "forks": "3,706",
-      "addStars": "2,672",
+      "stars": "35,681",
+      "forks": "3,707",
+      "addStars": "2,673",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22748003?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Tiny, Performant & 100% Native client for Discord made in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,387",
+      "stars": "2,405",
       "forks": "279",
-      "addStars": "1,068",
+      "addStars": "1,070",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/67194087?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,796",
-      "forks": "408",
-      "addStars": "1,832",
+      "stars": "4,854",
+      "forks": "414",
+      "addStars": "1,895",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -370,9 +370,9 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,674",
-      "forks": "2,624",
-      "addStars": "1,609",
+      "stars": "26,703",
+      "forks": "2,628",
+      "addStars": "1,606",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&v=4",
@@ -407,9 +407,9 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,222",
-      "forks": "270",
-      "addStars": "4,298",
+      "stars": "7,257",
+      "forks": "276",
+      "addStars": "4,348",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
@@ -444,9 +444,9 @@
       "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,721",
-      "forks": "281",
-      "addStars": "893",
+      "stars": "6,735",
+      "forks": "282",
+      "addStars": "926",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6210567?s=40&v=4",
