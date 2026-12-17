@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 07:19:17 GMT",
+  "pubDate": "Thu, 17 Dec 2026 18:27:22 GMT",
   "items": [
     {
       "title": "mksglu/context-mode",
@@ -10,8 +10,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "41,886",
-      "forks": "2,761",
+      "stars": "42,075",
+      "forks": "2,774",
       "addStars": "6,499",
       "contributors": [
         {
@@ -37,50 +37,13 @@
       ]
     },
     {
-      "title": "DietrichGebert/ponytail",
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "214,920",
-      "forks": "12,587",
-      "addStars": "7,014",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
-          "name": "DietrichGebert",
-          "url": "https://github.com/DietrichGebert"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
-          "name": "ousamabenyounes",
-          "url": "https://github.com/ousamabenyounes"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/169168095?s=40&v=4",
-          "name": "Lakshya77089",
-          "url": "https://github.com/Lakshya77089"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91044156?s=40&v=4",
-          "name": "dhedhialy",
-          "url": "https://github.com/dhedhialy"
-        }
-      ]
-    },
-    {
       "title": "openai/plugins",
       "url": "https://github.com/openai/plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "10,461",
-      "forks": "1,284",
+      "stars": "11,034",
+      "forks": "1,324",
       "addStars": "907",
       "contributors": [
         {
@@ -111,13 +74,50 @@
       ]
     },
     {
+      "title": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "215,272",
+      "forks": "12,617",
+      "addStars": "7,014",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/137048761?s=40&v=4",
+          "name": "DietrichGebert",
+          "url": "https://github.com/DietrichGebert"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2910651?s=40&v=4",
+          "name": "ousamabenyounes",
+          "url": "https://github.com/ousamabenyounes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/169168095?s=40&v=4",
+          "name": "Lakshya77089",
+          "url": "https://github.com/Lakshya77089"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/91044156?s=40&v=4",
+          "name": "dhedhialy",
+          "url": "https://github.com/dhedhialy"
+        }
+      ]
+    },
+    {
       "title": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "111,598",
-      "forks": "7,629",
+      "stars": "111,815",
+      "forks": "7,649",
       "addStars": "4,780",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "88,370",
-      "forks": "6,067",
+      "stars": "88,514",
+      "forks": "6,082",
       "addStars": "4,808",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,380",
-      "forks": "3,797",
+      "stars": "52,390",
+      "forks": "3,808",
       "addStars": "664",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Grab your own sweet-looking '.is-a.dev' subdomain.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,163",
-      "forks": "38,750",
+      "stars": "12,164",
+      "forks": "38,830",
       "addStars": "149",
       "contributors": [
         {
@@ -254,76 +254,39 @@
       ]
     },
     {
-      "title": "jackwener/OpenCLI",
-      "url": "https://github.com/jackwener/OpenCLI",
-      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "title": "juliangarnier/anime",
+      "url": "https://github.com/juliangarnier/anime",
+      "description": "JavaScript animation engine",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,561",
-      "forks": "3,259",
-      "addStars": "567",
+      "stars": "76,031",
+      "forks": "5,192",
+      "addStars": "403",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30525741?s=40&v=4",
-          "name": "jackwener",
-          "url": "https://github.com/jackwener"
+          "avatar": "https://avatars.githubusercontent.com/u/1268691?s=40&v=4",
+          "name": "juliangarnier",
+          "url": "https://github.com/juliangarnier"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/59017897?s=40&v=4",
+          "name": "kn0wn",
+          "url": "https://github.com/kn0wn"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32269413?s=40&v=4",
-          "name": "Benjamin-eecs",
-          "url": "https://github.com/Benjamin-eecs"
+          "avatar": "https://avatars.githubusercontent.com/u/2260302?s=40&v=4",
+          "name": "Maximilianos",
+          "url": "https://github.com/Maximilianos"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/255364436?s=40&v=4",
-          "name": "Astro-Han",
-          "url": "https://github.com/Astro-Han"
+          "avatar": "https://avatars.githubusercontent.com/u/5855893?s=40&v=4",
+          "name": "lukeed",
+          "url": "https://github.com/lukeed"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3206545?s=40&v=4",
-          "name": "huanghe",
-          "url": "https://github.com/huanghe"
-        }
-      ]
-    },
-    {
-      "title": "projectdiscovery/nuclei-templates",
-      "url": "https://github.com/projectdiscovery/nuclei-templates",
-      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "13,574",
-      "forks": "3,852",
-      "addStars": "78",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24750220?s=40&v=4",
-          "name": "DhiyaneshGeek",
-          "url": "https://github.com/DhiyaneshGeek"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16654365?s=40&v=4",
-          "name": "princechaddha",
-          "url": "https://github.com/princechaddha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/44563978?s=40&v=4",
-          "name": "ritikchaddha",
-          "url": "https://github.com/ritikchaddha"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8293321?s=40&v=4",
-          "name": "ehsandeep",
-          "url": "https://github.com/ehsandeep"
+          "avatar": "https://avatars.githubusercontent.com/u/404216?s=40&v=4",
+          "name": "fljot",
+          "url": "https://github.com/fljot"
         }
       ]
     },
@@ -333,8 +296,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "6,640",
-      "forks": "584",
+      "stars": "6,671",
+      "forks": "586",
       "addStars": "556",
       "contributors": [
         {
@@ -365,13 +328,50 @@
       ]
     },
     {
+      "title": "mozilla-firefox/firefox",
+      "url": "https://github.com/mozilla-firefox/firefox",
+      "description": "The official repository of Mozilla's Firefox web browser.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "14,167",
+      "forks": "1,938",
+      "addStars": "94",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32546304?s=40&v=4",
+          "name": "moz-wptsync-bot",
+          "url": "https://github.com/moz-wptsync-bot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1323194?s=40&v=4",
+          "name": "emilio",
+          "url": "https://github.com/emilio"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/88160594?s=40&v=4",
+          "name": "mfromanmoz",
+          "url": "https://github.com/mfromanmoz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1457979?s=40&v=4",
+          "name": "bzbarsky",
+          "url": "https://github.com/bzbarsky"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1038527?s=40&v=4",
+          "name": "glandium",
+          "url": "https://github.com/glandium"
+        }
+      ]
+    },
+    {
       "title": "citrolabs/ego-lite",
       "url": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "28,304",
-      "forks": "1,592",
+      "stars": "28,372",
+      "forks": "1,597",
       "addStars": "1,256",
       "contributors": [
         {
@@ -398,6 +398,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/77671587?s=40&v=4",
           "name": "WUXM5",
           "url": "https://github.com/WUXM5"
+        }
+      ]
+    },
+    {
+      "title": "projectdiscovery/nuclei-templates",
+      "url": "https://github.com/projectdiscovery/nuclei-templates",
+      "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "13,574",
+      "forks": "3,854",
+      "addStars": "78",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24750220?s=40&v=4",
+          "name": "DhiyaneshGeek",
+          "url": "https://github.com/DhiyaneshGeek"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16654365?s=40&v=4",
+          "name": "princechaddha",
+          "url": "https://github.com/princechaddha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/44563978?s=40&v=4",
+          "name": "ritikchaddha",
+          "url": "https://github.com/ritikchaddha"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8293321?s=40&v=4",
+          "name": "ehsandeep",
+          "url": "https://github.com/ehsandeep"
         }
       ]
     }
