@@ -3,7 +3,7 @@
     <title>GitHub All Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of All Languages in GitHub</description>
-    <pubDate>Thu, 17 Dec 2026 18:27:22 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 22:49:48 GMT</pubDate>
     <item>
       <title>BaaRai/ARTEX</title>
       <link>https://github.com/BaaRai/ARTEX</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>44,874</stars>
-      <forks>16,135</forks>
+      <stars>45,053</stars>
+      <forks>16,190</forks>
       <addStars>39,545</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>39,175</stars>
-      <forks>3,623</forks>
+      <stars>39,207</stars>
+      <forks>3,625</forks>
       <addStars>32,234</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>85,329</stars>
-      <forks>7,716</forks>
+      <stars>85,363</stars>
+      <forks>7,720</forks>
       <addStars>17,534</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>74,348</stars>
-      <forks>6,824</forks>
+      <stars>74,382</stars>
+      <forks>6,827</forks>
       <addStars>15,566</addStars>
       <contributors>
         <contributor>
@@ -153,7 +153,7 @@
       <guid>https://github.com/google-labs-code/stitch-skills</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>18,335</stars>
+      <stars>18,343</stars>
       <forks>1,803</forks>
       <addStars>8,828</addStars>
       <contributors>
@@ -191,8 +191,8 @@
       <guid>https://github.com/pingdotgg/t3code</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>103,774</stars>
-      <forks>17,405</forks>
+      <stars>103,937</stars>
+      <forks>17,433</forks>
       <addStars>41,063</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/cursor/plugins</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>25,921</stars>
-      <forks>2,949</forks>
+      <stars>25,954</stars>
+      <forks>2,954</forks>
       <addStars>9,125</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/p-e-w/heretic</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>47,493</stars>
-      <forks>10,049</forks>
+      <stars>47,523</stars>
+      <forks>10,067</forks>
       <addStars>6,845</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/stablyai/orca</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>191,543</stars>
-      <forks>12,363</forks>
+      <stars>191,756</stars>
+      <forks>12,376</forks>
       <addStars>62,548</addStars>
       <contributors>
         <contributor>
@@ -338,8 +338,8 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,034</stars>
-      <forks>1,324</forks>
+      <stars>11,180</stars>
+      <forks>1,334</forks>
       <addStars>1,737</addStars>
       <contributors>
         <contributor>
@@ -376,8 +376,8 @@
       <guid>https://github.com/anthropics/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>209,011</stars>
-      <forks>24,471</forks>
+      <stars>209,065</stars>
+      <forks>24,473</forks>
       <addStars>13,539</addStars>
       <contributors>
         <contributor>
@@ -414,8 +414,8 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>77,328</stars>
-      <forks>10,058</forks>
+      <stars>77,334</stars>
+      <forks>10,059</forks>
       <addStars>12,011</addStars>
       <contributors>
         <contributor>
@@ -452,8 +452,8 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>339,647</stars>
-      <forks>30,245</forks>
+      <stars>339,755</stars>
+      <forks>30,254</forks>
       <addStars>24,808</addStars>
       <contributors>
         <contributor>
@@ -490,8 +490,8 @@
       <guid>https://github.com/VoltAgent/awesome-design-md</guid>
       <language/>
       <languageColor/>
-      <stars>141,922</stars>
-      <forks>15,338</forks>
+      <stars>141,991</stars>
+      <forks>15,343</forks>
       <addStars>14,076</addStars>
       <contributors>
         <contributor>
@@ -528,8 +528,8 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>42,075</stars>
-      <forks>2,774</forks>
+      <stars>42,116</stars>
+      <forks>2,775</forks>
       <addStars>7,719</addStars>
       <contributors>
         <contributor>
@@ -561,7 +561,7 @@
       <guid>https://github.com/LadybirdBrowser/ladybird</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>72,073</stars>
+      <stars>72,081</stars>
       <forks>3,486</forks>
       <addStars>5,135</addStars>
       <contributors>
@@ -599,8 +599,8 @@
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>17,424</stars>
-      <forks>1,326</forks>
+      <stars>17,460</stars>
+      <forks>1,329</forks>
       <addStars>11,066</addStars>
       <contributors>
         <contributor>

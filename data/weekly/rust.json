@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 18:27:22 GMT",
+  "pubDate": "Thu, 17 Dec 2026 22:49:48 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,8 +10,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,654",
-      "forks": "1,776",
+      "stars": "21,738",
+      "forks": "1,788",
       "addStars": "6,972",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,016",
-      "forks": "317",
+      "stars": "5,023",
+      "forks": "319",
       "addStars": "1,275",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,457",
-      "forks": "2,728",
+      "stars": "41,470",
+      "forks": "2,729",
       "addStars": "1,623",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,932",
-      "forks": "21,978",
+      "stars": "138,942",
+      "forks": "21,980",
       "addStars": "1,215",
       "contributors": [
         {
@@ -143,7 +143,7 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,280",
+      "stars": "23,305",
       "forks": "1,457",
       "addStars": "933",
       "contributors": [
@@ -180,8 +180,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,146",
-      "forks": "816",
+      "stars": "24,288",
+      "forks": "820",
       "addStars": "12,194",
       "contributors": [
         {
@@ -217,8 +217,8 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,494",
-      "forks": "326",
+      "stars": "7,523",
+      "forks": "328",
       "addStars": "4,181",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,834",
-      "forks": "297",
+      "stars": "1,835",
+      "forks": "300",
       "addStars": "1,025",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,113",
-      "forks": "2,528",
+      "stars": "15,135",
+      "forks": "2,530",
       "addStars": "3,204",
       "contributors": [
         {
@@ -323,7 +323,7 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,908",
+      "stars": "4,919",
       "forks": "425",
       "addStars": "509",
       "contributors": [
@@ -360,8 +360,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "107,645",
-      "forks": "14,021",
+      "stars": "107,656",
+      "forks": "14,024",
       "addStars": "999",
       "contributors": [
         {

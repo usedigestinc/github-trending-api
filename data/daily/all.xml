@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Thu, 17 Dec 2026 18:27:22 GMT</pubDate>
+    <pubDate>Thu, 17 Dec 2026 22:49:48 GMT</pubDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,034</stars>
-      <forks>1,324</forks>
+      <stars>11,180</stars>
+      <forks>1,334</forks>
       <addStars>1,238</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>350,630</stars>
-      <forks>29,727</forks>
+      <stars>350,786</stars>
+      <forks>29,737</forks>
       <addStars>1,341</addStars>
       <contributors>
         <contributor>
@@ -77,8 +77,8 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>72,257</stars>
-      <forks>7,088</forks>
+      <stars>72,437</stars>
+      <forks>7,097</forks>
       <addStars>1,270</addStars>
       <contributors>
         <contributor>
@@ -110,8 +110,8 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>5,835</stars>
-      <forks>635</forks>
+      <stars>5,912</stars>
+      <forks>640</forks>
       <addStars>242</addStars>
       <contributors>
         <contributor>
@@ -143,8 +143,8 @@
       <guid>https://github.com/danieldaeschle/rusty-teams</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>2,987</stars>
-      <forks>321</forks>
+      <stars>3,036</stars>
+      <forks>324</forks>
       <addStars>669</addStars>
       <contributors>
         <contributor>
@@ -181,8 +181,8 @@
       <guid>https://github.com/gofiber/fiber</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,911</stars>
-      <forks>2,249</forks>
+      <stars>40,954</stars>
+      <forks>2,250</forks>
       <addStars>388</addStars>
       <contributors>
         <contributor>
@@ -214,8 +214,8 @@
       <guid>https://github.com/commaai/openpilot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>65,164</stars>
-      <forks>11,565</forks>
+      <stars>65,274</stars>
+      <forks>11,574</forks>
       <addStars>264</addStars>
       <contributors>
         <contributor>
@@ -252,8 +252,8 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,749</stars>
-      <forks>1,078</forks>
+      <stars>40,794</stars>
+      <forks>1,080</forks>
       <addStars>366</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/Zaneris/passenger</guid>
       <language>C#</language>
       <languageColor>#7355dd</languageColor>
-      <stars>2,109</stars>
-      <forks>148</forks>
+      <stars>2,147</stars>
+      <forks>151</forks>
       <addStars>388</addStars>
       <contributors>
         <contributor>
@@ -323,8 +323,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,917</stars>
-      <forks>3,220</forks>
+      <stars>19,101</stars>
+      <forks>3,239</forks>
       <addStars>1,432</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/obra/superpowers</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>339,647</stars>
-      <forks>30,245</forks>
+      <stars>339,755</stars>
+      <forks>30,254</forks>
       <addStars>576</addStars>
       <contributors>
         <contributor>
