@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 22:49:48 GMT",
+  "pubDate": "Fri, 18 Dec 2026 06:36:48 GMT",
   "items": [
     {
       "title": "elementalsouls/Claude-BugHunter",
@@ -10,9 +10,9 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "39,207",
-      "forks": "3,625",
-      "addStars": "32,234",
+      "stars": "39,291",
+      "forks": "3,629",
+      "addStars": "31,430",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/49252733?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "85,363",
-      "forks": "7,720",
-      "addStars": "17,534",
+      "stars": "85,459",
+      "forks": "7,734",
+      "addStars": "17,109",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/455140?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "74,382",
-      "forks": "6,827",
-      "addStars": "15,566",
+      "stars": "74,472",
+      "forks": "6,832",
+      "addStars": "15,649",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,523",
-      "forks": "10,067",
-      "addStars": "6,845",
+      "stars": "47,633",
+      "forks": "10,118",
+      "addStars": "6,440",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2702526?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "209,065",
-      "forks": "24,473",
-      "addStars": "13,539",
+      "stars": "209,171",
+      "forks": "24,485",
+      "addStars": "13,113",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/122662504?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "77,334",
-      "forks": "10,059",
-      "addStars": "12,011",
+      "stars": "77,368",
+      "forks": "10,066",
+      "addStars": "11,949",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62287848?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "17,460",
-      "forks": "1,329",
-      "addStars": "11,066",
+      "stars": "17,544",
+      "forks": "1,335",
+      "addStars": "9,967",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -244,9 +244,9 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "84,486",
-      "forks": "7,909",
-      "addStars": "4,979",
+      "stars": "84,527",
+      "forks": "7,915",
+      "addStars": "5,009",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
@@ -276,9 +276,9 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,911",
-      "forks": "2,476",
-      "addStars": "2,276",
+      "stars": "25,925",
+      "forks": "2,478",
+      "addStars": "2,306",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/64250138?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,727",
-      "forks": "2,308",
-      "addStars": "5,924",
+      "stars": "11,755",
+      "forks": "2,312",
+      "addStars": "5,587",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/249879463?s=40&v=4",
@@ -345,9 +345,9 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,428",
-      "forks": "2,178",
-      "addStars": "1,695",
+      "stars": "30,446",
+      "forks": "2,179",
+      "addStars": "1,744",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
@@ -382,9 +382,9 @@
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "81,836",
-      "forks": "6,504",
-      "addStars": "11,927",
+      "stars": "81,927",
+      "forks": "6,516",
+      "addStars": "11,858",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1672?s=40&v=4",
@@ -419,9 +419,9 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,837",
-      "forks": "2,625",
-      "addStars": "2,851",
+      "stars": "23,854",
+      "forks": "2,626",
+      "addStars": "2,799",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/186665980?s=40&v=4",
@@ -441,9 +441,9 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "164,969",
-      "forks": "17,298",
-      "addStars": "14,748",
+      "stars": "165,085",
+      "forks": "17,306",
+      "addStars": "14,702",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -478,9 +478,9 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,755",
-      "forks": "474",
-      "addStars": "548",
+      "stars": "1,768",
+      "forks": "476",
+      "addStars": "588",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/116660077?s=40&v=4",
@@ -515,9 +515,9 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "39,688",
-      "forks": "3,707",
-      "addStars": "4,941",
+      "stars": "39,759",
+      "forks": "3,720",
+      "addStars": "4,995",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11807284?s=40&v=4",
@@ -552,9 +552,9 @@
       "description": "Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,046",
-      "forks": "1,615",
-      "addStars": "5,004",
+      "stars": "11,056",
+      "forks": "1,617",
+      "addStars": "4,314",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/205491838?s=40&v=4",
@@ -584,9 +584,9 @@
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,622",
-      "forks": "2,166",
-      "addStars": "6,831",
+      "stars": "13,651",
+      "forks": "2,172",
+      "addStars": "6,734",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -606,9 +606,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "273,922",
-      "forks": "62,540",
-      "addStars": "10,972",
+      "stars": "274,013",
+      "forks": "62,568",
+      "addStars": "10,985",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
@@ -643,9 +643,9 @@
       "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "216,291",
-      "forks": "19,205",
-      "addStars": "8,285",
+      "stars": "216,359",
+      "forks": "19,214",
+      "addStars": "8,219",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1908898?s=40&v=4",

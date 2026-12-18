@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Thu, 17 Dec 2026 22:49:48 GMT",
+  "pubDate": "Fri, 18 Dec 2026 06:36:48 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,9 +10,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,738",
-      "forks": "1,788",
-      "addStars": "6,972",
+      "stars": "21,901",
+      "forks": "1,801",
+      "addStars": "5,835",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,023",
+      "stars": "5,037",
       "forks": "319",
-      "addStars": "1,275",
+      "addStars": "1,178",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/15818451?s=40&v=4",
@@ -57,14 +57,14 @@
           "url": "https://github.com/springmin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
-          "name": "weblate",
-          "url": "https://github.com/weblate"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/1968736?s=40&v=4",
           "name": "nickalie",
           "url": "https://github.com/nickalie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1607653?s=40&v=4",
+          "name": "weblate",
+          "url": "https://github.com/weblate"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/95515188?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,470",
-      "forks": "2,729",
-      "addStars": "1,623",
+      "stars": "41,492",
+      "forks": "2,730",
+      "addStars": "1,757",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
@@ -106,9 +106,9 @@
       "description": "Coding agent that runs in your terminal",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,942",
-      "forks": "21,980",
-      "addStars": "1,215",
+      "stars": "138,986",
+      "forks": "21,986",
+      "addStars": "1,223",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/230027070?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "Rust GUI components for building fantastic cross-platform desktop application by using GPUI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,305",
-      "forks": "1,457",
-      "addStars": "933",
+      "stars": "23,363",
+      "forks": "1,459",
+      "addStars": "1,068",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,288",
-      "forks": "820",
-      "addStars": "12,194",
+      "stars": "24,906",
+      "forks": "845",
+      "addStars": "11,560",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,523",
-      "forks": "328",
-      "addStars": "4,181",
+      "stars": "7,598",
+      "forks": "331",
+      "addStars": "3,244",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
@@ -242,9 +242,9 @@
           "url": "https://github.com/SomeoneToIgnore"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/94272?s=40&v=4",
-          "name": "ConradIrwin",
-          "url": "https://github.com/ConradIrwin"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         }
       ]
     },
@@ -254,9 +254,9 @@
       "description": "Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,835",
-      "forks": "300",
-      "addStars": "1,025",
+      "stars": "1,839",
+      "forks": "301",
+      "addStars": "949",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65408965?s=40&v=4",
@@ -286,9 +286,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,135",
-      "forks": "2,530",
-      "addStars": "3,204",
+      "stars": "15,163",
+      "forks": "2,533",
+      "addStars": "3,221",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/136255825?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "4,919",
-      "forks": "425",
-      "addStars": "509",
+      "stars": "4,954",
+      "forks": "426",
+      "addStars": "563",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "107,656",
-      "forks": "14,024",
-      "addStars": "999",
+      "stars": "107,680",
+      "forks": "14,023",
+      "addStars": "884",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
