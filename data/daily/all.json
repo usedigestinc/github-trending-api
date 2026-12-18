@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Fri, 18 Dec 2026 13:53:33 GMT",
+  "pubDate": "Fri, 18 Dec 2026 22:48:32 GMT",
   "items": [
     {
       "title": "mattpocock/skills",
@@ -10,8 +10,8 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "351,582",
-      "forks": "29,811",
+      "stars": "351,987",
+      "forks": "29,846",
       "addStars": "1,242",
       "contributors": [
         {
@@ -37,9 +37,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,420",
-      "forks": "240",
-      "addStars": "812",
+      "stars": "3,942",
+      "forks": "268",
+      "addStars": "768",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -69,8 +69,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,817",
-      "forks": "1,392",
+      "stars": "11,967",
+      "forks": "1,400",
       "addStars": "1,117",
       "contributors": [
         {
@@ -106,9 +106,9 @@
       "description": "The PHP Interpreter",
       "language": "C",
       "languageColor": "#555555",
-      "stars": "41,944",
+      "stars": "41,976",
       "forks": "8,563",
-      "addStars": "17",
+      "addStars": "41",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2510034?s=40&v=4",
@@ -143,8 +143,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,370",
-      "forks": "662",
+      "stars": "6,548",
+      "forks": "676",
       "addStars": "711",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "65,657",
-      "forks": "11,606",
+      "stars": "65,814",
+      "forks": "11,614",
       "addStars": "715",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
       "languageColor": "#e34c26",
-      "stars": "73,142",
-      "forks": "7,125",
+      "stars": "73,492",
+      "forks": "7,139",
       "addStars": "1,179",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "340,174",
-      "forks": "30,283",
+      "stars": "340,409",
+      "forks": "30,301",
       "addStars": "715",
       "contributors": [
         {
@@ -281,9 +281,9 @@
       "description": "Open, Multi-modal Catalog for Data & AI",
       "language": "Java",
       "languageColor": "#b07219",
-      "stars": "3,824",
-      "forks": "745",
-      "addStars": "137",
+      "stars": "3,979",
+      "forks": "752",
+      "addStars": "112",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/132314663?s=40&v=4",
@@ -318,8 +318,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,299",
-      "forks": "877",
+      "stars": "10,526",
+      "forks": "883",
       "addStars": "16",
       "contributors": [
         {
@@ -350,8 +350,8 @@
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,994",
-      "forks": "1,085",
+      "stars": "41,078",
+      "forks": "1,090",
       "addStars": "320",
       "contributors": [
         {
@@ -382,9 +382,9 @@
       "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,472",
-      "forks": "3,079",
-      "addStars": "136",
+      "stars": "3,503",
+      "forks": "3,081",
+      "addStars": "30",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10891919?s=40&v=4",
@@ -419,8 +419,8 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,680",
-      "forks": "886",
+      "stars": "3,798",
+      "forks": "892",
       "addStars": "37",
       "contributors": [
         {

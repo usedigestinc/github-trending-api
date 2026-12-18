@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Python Languages in GitHub</description>
-    <pubDate>Fri, 18 Dec 2026 13:53:33 GMT</pubDate>
+    <pubDate>Fri, 18 Dec 2026 22:48:32 GMT</pubDate>
     <item>
       <title>google-gemini/gemini-skills</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,370</stars>
-      <forks>662</forks>
+      <stars>6,549</stars>
+      <forks>676</forks>
       <addStars>711</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/commaai/openpilot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>65,657</stars>
-      <forks>11,606</forks>
+      <stars>65,814</stars>
+      <forks>11,614</forks>
       <addStars>715</addStars>
       <contributors>
         <contributor>
@@ -82,9 +82,9 @@
       <guid>https://github.com/vllm-project/vllm-ascend</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,472</stars>
-      <forks>3,079</forks>
-      <addStars>136</addStars>
+      <stars>3,503</stars>
+      <forks>3,081</forks>
+      <addStars>30</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10891919?s=40&amp;v=4</avatar>
@@ -120,8 +120,8 @@
       <guid>https://github.com/NVIDIA/physicsnemo</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,682</stars>
-      <forks>886</forks>
+      <stars>3,798</stars>
+      <forks>892</forks>
       <addStars>37</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/anthropics/claude-plugins-official</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>50,148</stars>
-      <forks>5,350</forks>
+      <stars>50,174</stars>
+      <forks>5,355</forks>
       <addStars>73</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/BerriAI/litellm</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>65,272</stars>
-      <forks>14,197</forks>
+      <stars>65,291</stars>
+      <forks>14,202</forks>
       <addStars>86</addStars>
       <contributors>
         <contributor>
@@ -224,8 +224,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>40,235</stars>
-      <forks>6,528</forks>
+      <stars>40,251</stars>
+      <forks>6,536</forks>
       <addStars>64</addStars>
       <contributors>
         <contributor>
@@ -257,8 +257,8 @@
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,153</stars>
-      <forks>3,180</forks>
+      <stars>15,289</stars>
+      <forks>3,218</forks>
       <addStars>521</addStars>
       <contributors>
         <contributor>
@@ -280,8 +280,8 @@
       <guid>https://github.com/timschneeb/awesome-shizuku</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>11,303</stars>
-      <forks>368</forks>
+      <stars>11,315</stars>
+      <forks>369</forks>
       <addStars>19</addStars>
       <contributors>
         <contributor>
@@ -318,8 +318,8 @@
       <guid>https://github.com/mbillow/localthings</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,880</stars>
-      <forks>204</forks>
+      <stars>1,890</stars>
+      <forks>206</forks>
       <addStars>51</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/digitalsamba/agent-video-toolkit</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,068</stars>
-      <forks>526</forks>
+      <stars>3,075</stars>
+      <forks>530</forks>
       <addStars>11</addStars>
       <contributors>
         <contributor>
@@ -389,8 +389,8 @@
       <guid>https://github.com/langgenius/dify</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>163,278</stars>
-      <forks>25,887</forks>
+      <stars>163,293</stars>
+      <forks>25,892</forks>
       <addStars>61</addStars>
       <contributors>
         <contributor>
