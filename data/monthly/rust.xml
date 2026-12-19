@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Rust Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 13:15:42 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 17:41:16 GMT</pubDate>
     <item>
       <title>LadybirdBrowser/ladybird</title>
       <link>https://github.com/LadybirdBrowser/ladybird</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/LadybirdBrowser/ladybird</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>72,280</stars>
-      <forks>3,495</forks>
+      <stars>72,312</stars>
+      <forks>3,494</forks>
       <addStars>5,331</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/rustdesk/rustdesk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>136,351</stars>
-      <forks>22,516</forks>
+      <stars>136,386</stars>
+      <forks>22,519</forks>
       <addStars>6,558</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/longbridge/nsh</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,162</stars>
-      <forks>444</forks>
+      <stars>5,188</stars>
+      <forks>445</forks>
       <addStars>2,032</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/anomalyco/hex</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>11,157</stars>
-      <forks>862</forks>
+      <stars>11,175</stars>
+      <forks>865</forks>
       <addStars>3,711</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>22,649</stars>
-      <forks>1,877</forks>
+      <stars>22,795</stars>
+      <forks>1,888</forks>
       <addStars>14,331</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>26,970</stars>
-      <forks>910</forks>
+      <stars>27,359</stars>
+      <forks>921</forks>
       <addStars>23,631</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/FortoGraphy/prism-download-manager</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,800</stars>
-      <forks>324</forks>
+      <stars>5,841</stars>
+      <forks>327</forks>
       <addStars>4,691</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/andrewyng/openworker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,970</stars>
-      <forks>3,394</forks>
+      <stars>23,977</stars>
+      <forks>3,393</forks>
       <addStars>4,559</addStars>
       <contributors>
         <contributor>
@@ -305,8 +305,8 @@
       <guid>https://github.com/herdrdev/herdr-core</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>1,299</stars>
-      <forks>393</forks>
+      <stars>1,306</stars>
+      <forks>395</forks>
       <addStars>492</addStars>
       <contributors>
         <contributor>
@@ -343,8 +343,8 @@
       <guid>https://github.com/lbjlaq/Antigravity-Manager</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>35,752</stars>
-      <forks>3,712</forks>
+      <stars>35,762</stars>
+      <forks>3,713</forks>
       <addStars>2,619</addStars>
       <contributors>
         <contributor>
@@ -381,8 +381,8 @@
       <guid>https://github.com/CapSoftware/Cap</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>26,802</stars>
-      <forks>2,667</forks>
+      <stars>26,810</stars>
+      <forks>2,672</forks>
       <addStars>1,603</addStars>
       <contributors>
         <contributor>
@@ -419,8 +419,8 @@
       <guid>https://github.com/dmtrKovalenko/fframes</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>7,319</stars>
-      <forks>281</forks>
+      <stars>7,329</stars>
+      <forks>283</forks>
       <addStars>4,421</addStars>
       <contributors>
         <contributor>
@@ -457,8 +457,8 @@
       <guid>https://github.com/bevyengine/bevy</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>50,597</stars>
-      <forks>5,211</forks>
+      <stars>50,609</stars>
+      <forks>5,212</forks>
       <addStars>856</addStars>
       <contributors>
         <contributor>
@@ -495,8 +495,8 @@
       <guid>https://github.com/jub0t/Concat</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>28,512</stars>
-      <forks>3,481</forks>
+      <stars>28,543</stars>
+      <forks>3,487</forks>
       <addStars>9,931</addStars>
       <contributors>
         <contributor>
@@ -566,7 +566,7 @@
       <guid>https://github.com/biomejs/biome</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>26,408</stars>
+      <stars>26,412</stars>
       <forks>1,480</forks>
       <addStars>457</addStars>
       <contributors>
