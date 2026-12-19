@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Rust Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 17:41:16 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 22:09:52 GMT</pubDate>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,959</stars>
-      <forks>895</forks>
+      <stars>11,045</stars>
+      <forks>903</forks>
       <addStars>598</addStars>
       <contributors>
         <contributor>
@@ -44,8 +44,8 @@
       <guid>https://github.com/anomalyco/opencode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>234,459</stars>
-      <forks>32,240</forks>
+      <stars>234,515</stars>
+      <forks>32,251</forks>
       <addStars>337</addStars>
       <contributors>
         <contributor>
@@ -77,8 +77,8 @@
       <guid>https://github.com/cube-js/cube</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>21,600</stars>
-      <forks>2,255</forks>
+      <stars>21,618</stars>
+      <forks>2,257</forks>
       <addStars>113</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/ardia-browser/ardia</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>4,883</stars>
-      <forks>638</forks>
+      <stars>4,906</stars>
+      <forks>641</forks>
       <addStars>122</addStars>
       <contributors>
         <contributor>
@@ -153,7 +153,7 @@
       <guid>https://github.com/longbridge/nsh</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,188</stars>
+      <stars>5,204</stars>
       <forks>445</forks>
       <addStars>124</addStars>
       <contributors>
@@ -191,8 +191,8 @@
       <guid>https://github.com/degenview/degenview</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>556</stars>
-      <forks>137</forks>
+      <stars>561</stars>
+      <forks>139</forks>
       <addStars>50</addStars>
       <contributors>
         <contributor>
@@ -224,7 +224,7 @@
       <guid>https://github.com/FortoGraphy/prism-download-manager</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,841</stars>
+      <stars>5,873</stars>
       <forks>327</forks>
       <addStars>236</addStars>
       <contributors>
@@ -262,8 +262,8 @@
       <guid>https://github.com/huggingface/tokenizers</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>11,437</stars>
-      <forks>1,327</forks>
+      <stars>11,438</stars>
+      <forks>1,328</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/GyulyVGC/sniffnet</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>44,039</stars>
-      <forks>2,016</forks>
+      <stars>44,048</stars>
+      <forks>2,017</forks>
       <addStars>42</addStars>
       <contributors>
         <contributor>

@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 17:41:16 GMT</pubDate>
+    <pubDate>Sat, 19 Dec 2026 22:09:52 GMT</pubDate>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,210</stars>
-      <forks>1,098</forks>
+      <stars>41,214</stars>
+      <forks>1,100</forks>
       <addStars>841</addStars>
       <contributors>
         <contributor>
@@ -44,7 +44,7 @@
       <guid>https://github.com/HelixDB/helix-foundry</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,726</stars>
+      <stars>2,727</stars>
       <forks>370</forks>
       <addStars>238</addStars>
       <contributors>
@@ -82,7 +82,7 @@
       <guid>https://github.com/gofiber/fiber</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,104</stars>
+      <stars>41,110</stars>
       <forks>2,260</forks>
       <addStars>733</addStars>
       <contributors>
@@ -115,8 +115,8 @@
       <guid>https://github.com/abhinavxd/libredesk</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,469</stars>
-      <forks>507</forks>
+      <stars>5,477</stars>
+      <forks>508</forks>
       <addStars>1,930</addStars>
       <contributors>
         <contributor>
@@ -148,7 +148,7 @@
       <guid>https://github.com/weave-os/router</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,519</stars>
+      <stars>6,522</stars>
       <forks>337</forks>
       <addStars>622</addStars>
       <contributors>
@@ -181,8 +181,8 @@
       <guid>https://github.com/sundowndev/phoneinfoga</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>19,019</stars>
-      <forks>6,610</forks>
+      <stars>19,022</stars>
+      <forks>6,613</forks>
       <addStars>183</addStars>
       <contributors>
         <contributor>
@@ -214,8 +214,8 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>46,652</stars>
-      <forks>16,813</forks>
+      <stars>46,793</stars>
+      <forks>16,857</forks>
       <addStars>8,242</addStars>
       <contributors>
         <contributor>
@@ -252,7 +252,7 @@
       <guid>https://github.com/vshulcz/deja-vu</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,951</stars>
+      <stars>1,954</stars>
       <forks>285</forks>
       <addStars>163</addStars>
       <contributors>
@@ -290,7 +290,7 @@
       <guid>https://github.com/d2lang/d2</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>26,252</stars>
+      <stars>26,256</stars>
       <forks>818</forks>
       <addStars>159</addStars>
       <contributors>
@@ -328,8 +328,8 @@
       <guid>https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,276</stars>
-      <forks>1,297</forks>
+      <stars>5,277</stars>
+      <forks>1,295</forks>
       <addStars>49</addStars>
       <contributors>
         <contributor>
@@ -366,8 +366,8 @@
       <guid>https://github.com/betterleaks/betterleaks</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,573</stars>
-      <forks>268</forks>
+      <stars>3,583</stars>
+      <forks>272</forks>
       <addStars>258</addStars>
       <contributors>
         <contributor>
@@ -465,8 +465,8 @@
       <guid>https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,739</stars>
-      <forks>738</forks>
+      <stars>3,745</stars>
+      <forks>740</forks>
       <addStars>198</addStars>
       <contributors>
         <contributor>
@@ -503,7 +503,7 @@
       <guid>https://github.com/charmbracelet/crush</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>29,775</stars>
+      <stars>29,777</stars>
       <forks>2,435</forks>
       <addStars>412</addStars>
       <contributors>
@@ -541,7 +541,7 @@
       <guid>https://github.com/netbirdio/netbird</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>31,927</stars>
+      <stars>31,932</stars>
       <forks>1,958</forks>
       <addStars>208</addStars>
       <contributors>
@@ -579,7 +579,7 @@
       <guid>https://github.com/vllm-project/semantic-router</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,782</stars>
+      <stars>6,784</stars>
       <forks>1,249</forks>
       <addStars>88</addStars>
       <contributors>
@@ -612,7 +612,7 @@
       <guid>https://github.com/GoogleCloudPlatform/scion</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,232</stars>
+      <stars>2,233</stars>
       <forks>326</forks>
       <addStars>50</addStars>
       <contributors>
@@ -635,7 +635,7 @@
       <guid>https://github.com/mostlygeek/llama-swap</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,542</stars>
+      <stars>6,546</stars>
       <forks>605</forks>
       <addStars>87</addStars>
       <contributors>
@@ -673,7 +673,7 @@
       <guid>https://github.com/jaegertracing/jaeger</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>23,537</stars>
+      <stars>23,538</stars>
       <forks>3,374</forks>
       <addStars>41</addStars>
       <contributors>
