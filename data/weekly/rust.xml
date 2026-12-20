@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Rust Languages in GitHub</description>
-    <pubDate>Sun, 20 Dec 2026 13:20:42 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 22:25:00 GMT</pubDate>
     <item>
       <title>Ray-lea/Argus</title>
       <link>https://github.com/Ray-lea/Argus</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>28,508</stars>
-      <forks>946</forks>
+      <stars>29,046</stars>
+      <forks>967</forks>
       <addStars>11,610</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,153</stars>
-      <forks>1,941</forks>
+      <stars>23,355</stars>
+      <forks>1,963</forks>
       <addStars>4,755</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,403</stars>
-      <forks>2,593</forks>
+      <stars>15,434</stars>
+      <forks>2,597</forks>
       <addStars>3,315</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/zed-industries/gpui</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>8,105</stars>
-      <forks>399</forks>
+      <stars>8,156</stars>
+      <forks>408</forks>
       <addStars>2,226</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>11,374</stars>
-      <forks>916</forks>
+      <stars>11,703</stars>
+      <forks>933</forks>
       <addStars>809</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/flectar/mail</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,147</stars>
-      <forks>326</forks>
+      <stars>5,172</stars>
+      <forks>327</forks>
       <addStars>1,072</addStars>
       <contributors>
         <contributor>
@@ -229,8 +229,8 @@
       <guid>https://github.com/clash-verge-rev/clash-verge-rev</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>166,124</stars>
-      <forks>11,884</forks>
+      <stars>166,199</stars>
+      <forks>11,887</forks>
       <addStars>2,148</addStars>
       <contributors>
         <contributor>
@@ -262,8 +262,8 @@
       <guid>https://github.com/longbridge/nsh</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,261</stars>
-      <forks>449</forks>
+      <stars>5,287</stars>
+      <forks>453</forks>
       <addStars>752</addStars>
       <contributors>
         <contributor>
@@ -300,8 +300,8 @@
       <guid>https://github.com/AlexsJones/llmfit</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>41,701</stars>
-      <forks>2,743</forks>
+      <stars>41,733</stars>
+      <forks>2,748</forks>
       <addStars>1,896</addStars>
       <contributors>
         <contributor>
@@ -328,8 +328,8 @@
       <guid>https://github.com/NORMAL-EX/LetRecovery</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>4,026</stars>
-      <forks>421</forks>
+      <stars>4,045</stars>
+      <forks>423</forks>
       <addStars>936</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/CapSoftware/Cap</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>26,857</stars>
-      <forks>2,682</forks>
+      <stars>26,877</stars>
+      <forks>2,685</forks>
       <addStars>540</addStars>
       <contributors>
         <contributor>
@@ -394,8 +394,8 @@
       <guid>https://github.com/openai/codex</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>139,289</stars>
-      <forks>22,038</forks>
+      <stars>139,341</stars>
+      <forks>22,047</forks>
       <addStars>1,258</addStars>
       <contributors>
         <contributor>
@@ -432,8 +432,8 @@
       <guid>https://github.com/GeorgeXie2333/usque-app</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>1,927</stars>
-      <forks>312</forks>
+      <stars>1,939</stars>
+      <forks>314</forks>
       <addStars>815</addStars>
       <contributors>
         <contributor>

@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 13:20:42 GMT",
+  "pubDate": "Sun, 20 Dec 2026 22:25:00 GMT",
   "items": [
     {
       "title": "stablyai/orca",
@@ -10,8 +10,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "198,026",
-      "forks": "12,815",
+      "stars": "198,733",
+      "forks": "12,863",
       "addStars": "67,271",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "106,209",
-      "forks": "17,759",
+      "stars": "106,602",
+      "forks": "17,799",
       "addStars": "40,427",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "26,563",
-      "forks": "3,039",
+      "stars": "26,652",
+      "forks": "3,049",
       "addStars": "9,069",
       "contributors": [
         {
@@ -121,7 +121,7 @@
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,536",
+      "stars": "18,568",
       "forks": "1,812",
       "addStars": "8,057",
       "contributors": [
@@ -158,8 +158,8 @@
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "110,815",
-      "forks": "10,355",
+      "stars": "110,995",
+      "forks": "10,375",
       "addStars": "24,103",
       "contributors": [
         {
@@ -195,8 +195,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "24,610",
-      "forks": "1,637",
+      "stars": "24,645",
+      "forks": "1,640",
       "addStars": "9,295",
       "contributors": [
         {
@@ -232,8 +232,8 @@
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,754",
-      "forks": "736",
+      "stars": "8,801",
+      "forks": "737",
       "addStars": "4,322",
       "contributors": [
         {
@@ -254,8 +254,8 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "222,172",
-      "forks": "11,690",
+      "stars": "222,328",
+      "forks": "11,698",
       "addStars": "18,992",
       "contributors": [
         {
@@ -286,8 +286,8 @@
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "48,103",
-      "forks": "7,383",
+      "stars": "48,166",
+      "forks": "7,389",
       "addStars": "4,215",
       "contributors": [
         {
@@ -323,8 +323,8 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "102,962",
-      "forks": "7,250",
+      "stars": "102,987",
+      "forks": "7,253",
       "addStars": "2,524",
       "contributors": [
         {
@@ -360,8 +360,8 @@
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "95,831",
-      "forks": "14,667",
+      "stars": "95,867",
+      "forks": "14,668",
       "addStars": "5,037",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "Orchestrate multiple coding agents from desktop and mobile",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,484",
-      "forks": "3,566",
+      "stars": "28,504",
+      "forks": "3,572",
       "addStars": "4,194",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,027",
-      "forks": "1,780",
+      "stars": "37,052",
+      "forks": "1,785",
       "addStars": "1,704",
       "contributors": [
         {
@@ -451,8 +451,8 @@
       "description": "The open agent skills tool - npx skills",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "44,372",
-      "forks": "4,013",
+      "stars": "44,437",
+      "forks": "4,017",
       "addStars": "4,350",
       "contributors": [
         {
@@ -483,7 +483,7 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,937",
+      "stars": "54,963",
       "forks": "6,464",
       "addStars": "2,976",
       "contributors": [
@@ -520,8 +520,8 @@
       "description": "Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "19,947",
-      "forks": "1,586",
+      "stars": "19,963",
+      "forks": "1,587",
       "addStars": "2,332",
       "contributors": [
         {
@@ -552,7 +552,7 @@
       "description": "Multiplayer agent harness for teams",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,688",
+      "stars": "16,686",
       "forks": "2,067",
       "addStars": "979",
       "contributors": [
@@ -589,8 +589,8 @@
       "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "67,369",
-      "forks": "10,232",
+      "stars": "67,506",
+      "forks": "10,259",
       "addStars": "12,464",
       "contributors": [
         {
@@ -626,7 +626,7 @@
       "description": "Context7 Platform -- Up-to-date docs for AI agents",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "66,719",
+      "stars": "66,736",
       "forks": "3,417",
       "addStars": "1,710",
       "contributors": [
