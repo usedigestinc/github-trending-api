@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sat, 19 Dec 2026 22:09:52 GMT</pubDate>
+    <pubDate>Sun, 20 Dec 2026 06:20:26 GMT</pubDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>12,256</stars>
-      <forks>1,440</forks>
-      <addStars>3,250</addStars>
+      <stars>12,310</stars>
+      <forks>1,444</forks>
+      <addStars>3,634</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>42,865</stars>
-      <forks>2,825</forks>
-      <addStars>6,346</addStars>
+      <stars>42,964</stars>
+      <forks>2,833</forks>
+      <addStars>5,515</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>216,581</stars>
-      <forks>12,742</forks>
-      <addStars>7,072</addStars>
+      <stars>216,778</stars>
+      <forks>12,763</forks>
+      <addStars>6,668</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/137048761?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/tt-a1i/archify</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>112,390</stars>
-      <forks>7,713</forks>
-      <addStars>4,421</addStars>
+      <stars>112,480</stars>
+      <forks>7,728</forks>
+      <addStars>3,866</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/53142663?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/cloudflare/security-audit-skill</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>88,993</stars>
-      <forks>6,129</forks>
-      <addStars>4,118</addStars>
+      <stars>89,050</stars>
+      <forks>6,140</forks>
+      <addStars>3,042</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/9935415?s=40&amp;v=4</avatar>
@@ -191,9 +191,9 @@
       <guid>https://github.com/juliangarnier/anime</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>76,171</stars>
-      <forks>5,203</forks>
-      <addStars>472</addStars>
+      <stars>76,181</stars>
+      <forks>5,202</forks>
+      <addStars>520</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1268691?s=40&amp;v=4</avatar>
@@ -229,9 +229,9 @@
       <guid>https://github.com/amElnagdy/delegate-skills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>2,901</stars>
+      <stars>2,904</stars>
       <forks>239</forks>
-      <addStars>142</addStars>
+      <addStars>157</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/7650147?s=40&amp;v=4</avatar>
@@ -267,9 +267,9 @@
       <guid>https://github.com/is-a-dev/register</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>12,182</stars>
-      <forks>39,098</forks>
-      <addStars>138</addStars>
+      <stars>12,185</stars>
+      <forks>39,123</forks>
+      <addStars>100</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/76603072?s=40&amp;v=4</avatar>
@@ -305,9 +305,9 @@
       <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>428</stars>
-      <forks>269</forks>
-      <addStars>66</addStars>
+      <stars>529</stars>
+      <forks>283</forks>
+      <addStars>155</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/48400442?s=40&amp;v=4</avatar>
@@ -343,9 +343,9 @@
       <guid>https://github.com/maboloshi/github-chinese</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>41,549</stars>
+      <stars>41,579</stars>
       <forks>2,268</forks>
-      <addStars>977</addStars>
+      <addStars>1,052</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/7850715?s=40&amp;v=4</avatar>
@@ -371,9 +371,9 @@
       <guid>https://github.com/Javis603/token-monitor</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>4,755</stars>
+      <stars>4,764</stars>
       <forks>454</forks>
-      <addStars>426</addStars>
+      <addStars>439</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81982673?s=40&amp;v=4</avatar>
@@ -409,9 +409,9 @@
       <guid>https://github.com/mozilla-firefox/firefox</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>14,195</stars>
-      <forks>1,949</forks>
-      <addStars>95</addStars>
+      <stars>14,197</stars>
+      <forks>1,950</forks>
+      <addStars>96</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32546304?s=40&amp;v=4</avatar>

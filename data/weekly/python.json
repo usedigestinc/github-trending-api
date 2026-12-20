@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 19 Dec 2026 22:09:52 GMT",
+  "pubDate": "Sun, 20 Dec 2026 06:20:26 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,9 +10,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,529",
-      "forks": "3,442",
-      "addStars": "8,898",
+      "stars": "20,674",
+      "forks": "3,461",
+      "addStars": "9,188",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,072",
-      "forks": "2,431",
-      "addStars": "3,197",
+      "stars": "26,131",
+      "forks": "2,439",
+      "addStars": "2,531",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,566",
-      "forks": "62,728",
-      "addStars": "3,924",
+      "stars": "274,652",
+      "forks": "62,752",
+      "addStars": "3,944",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,291",
-      "forks": "8,258",
-      "addStars": "1,406",
+      "stars": "50,322",
+      "forks": "8,261",
+      "addStars": "1,443",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,045",
-      "forks": "714",
-      "addStars": "1,173",
+      "stars": "7,208",
+      "forks": "723",
+      "addStars": "1,508",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,168",
-      "forks": "11,635",
-      "addStars": "1,372",
+      "stars": "66,267",
+      "forks": "11,643",
+      "addStars": "1,684",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,779",
+      "stars": "1,781",
       "forks": "482",
-      "addStars": "322",
+      "addStars": "202",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/116660077?s=40&v=4",
@@ -259,9 +259,9 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,391",
+      "stars": "3,493",
       "forks": "767",
-      "addStars": "677",
+      "addStars": "777",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8347993?s=40&v=4",
@@ -296,9 +296,9 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,504",
-      "forks": "2,192",
-      "addStars": "1,046",
+      "stars": "30,516",
+      "forks": "2,193",
+      "addStars": "1,073",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
@@ -333,9 +333,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,690",
-      "forks": "3,259",
-      "addStars": "979",
+      "stars": "15,861",
+      "forks": "3,282",
+      "addStars": "1,077",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,099",
-      "forks": "9,281",
-      "addStars": "5,110",
+      "stars": "75,146",
+      "forks": "9,280",
+      "addStars": "4,527",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23314389?s=40&v=4",
@@ -392,9 +392,9 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,330",
-      "forks": "2,878",
-      "addStars": "687",
+      "stars": "20,350",
+      "forks": "2,882",
+      "addStars": "711",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
@@ -429,9 +429,9 @@
       "description": "An MCP server for interacting with Google Colab",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,987",
+      "stars": "1,994",
       "forks": "326",
-      "addStars": "214",
+      "addStars": "199",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20172636?s=40&v=4",
@@ -451,9 +451,9 @@
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,956",
-      "forks": "4,644",
-      "addStars": "490",
+      "stars": "43,963",
+      "forks": "4,646",
+      "addStars": "487",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/553618?s=40&v=4",
@@ -483,9 +483,9 @@
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,588",
-      "forks": "1,126",
-      "addStars": "2,218",
+      "stars": "13,815",
+      "forks": "1,148",
+      "addStars": "2,069",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/173111614?s=40&v=4",
@@ -510,9 +510,9 @@
       "description": "⚒ Evolutionary self-improvement for Hermes Agent — optimize skills, prompts, and code using DSPy + GEPA",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,019",
+      "stars": "6,022",
       "forks": "741",
-      "addStars": "125",
+      "addStars": "135",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
@@ -547,9 +547,9 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,264",
-      "forks": "2,508",
-      "addStars": "860",
+      "stars": "24,273",
+      "forks": "2,510",
+      "addStars": "641",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/239590580?s=40&v=4",
