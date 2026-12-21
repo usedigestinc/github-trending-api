@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 20 Dec 2026 22:25:00 GMT",
+  "pubDate": "Mon, 21 Dec 2026 07:17:14 GMT",
   "items": [
     {
       "title": "BitterSecurity/Decepticon",
@@ -10,9 +10,9 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "21,051",
-      "forks": "3,538",
-      "addStars": "9,188",
+      "stars": "21,288",
+      "forks": "3,583",
+      "addStars": "9,491",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "7,428",
-      "forks": "737",
-      "addStars": "1,508",
+      "stars": "7,504",
+      "forks": "743",
+      "addStars": "2,090",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "274,857",
-      "forks": "62,830",
-      "addStars": "3,944",
+      "stars": "274,984",
+      "forks": "62,870",
+      "addStars": "3,706",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,296",
-      "forks": "2,457",
-      "addStars": "2,531",
+      "stars": "26,435",
+      "forks": "2,472",
+      "addStars": "1,952",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/45992437?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,387",
-      "forks": "8,269",
-      "addStars": "1,443",
+      "stars": "50,430",
+      "forks": "8,274",
+      "addStars": "1,507",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/65760973?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,144",
-      "forks": "3,305",
-      "addStars": "1,077",
+      "stars": "16,191",
+      "forks": "3,318",
+      "addStars": "1,683",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
@@ -207,9 +207,9 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,369",
-      "forks": "11,654",
-      "addStars": "1,684",
+      "stars": "66,407",
+      "forks": "11,662",
+      "addStars": "2,013",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
@@ -244,9 +244,9 @@
       "description": "Skills Catalog for Codex",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,563",
-      "forks": "2,194",
-      "addStars": "1,073",
+      "stars": "30,593",
+      "forks": "2,195",
+      "addStars": "1,016",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/200841172?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "3,643",
+      "stars": "3,702",
       "forks": "769",
-      "addStars": "777",
+      "addStars": "1,097",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8347993?s=40&v=4",
@@ -318,9 +318,9 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,399",
-      "forks": "2,897",
-      "addStars": "711",
+      "stars": "20,422",
+      "forks": "2,901",
+      "addStars": "667",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,988",
+      "stars": "43,996",
       "forks": "4,647",
-      "addStars": "487",
+      "addStars": "469",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/553618?s=40&v=4",
@@ -387,9 +387,9 @@
       "description": "A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,025",
-      "forks": "742",
-      "addStars": "135",
+      "stars": "6,032",
+      "forks": "743",
+      "addStars": "138",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127238744?s=40&v=4",
@@ -424,9 +424,9 @@
       "description": "📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,407",
-      "forks": "3,555",
-      "addStars": "265",
+      "stars": "41,409",
+      "forks": "3,556",
+      "addStars": "215",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8255061?s=40&v=4",
@@ -461,9 +461,9 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "75,363",
-      "forks": "9,275",
-      "addStars": "4,527",
+      "stars": "75,486",
+      "forks": "9,278",
+      "addStars": "3,602",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/23314389?s=40&v=4",
@@ -498,9 +498,9 @@
       "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,310",
-      "forks": "918",
-      "addStars": "727",
+      "stars": "4,351",
+      "forks": "923",
+      "addStars": "730",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6295985?s=40&v=4",
@@ -535,9 +535,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,850",
-      "forks": "3,074",
-      "addStars": "2,231",
+      "stars": "31,238",
+      "forks": "3,098",
+      "addStars": "2,277",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63894509?s=40&v=4",
@@ -572,9 +572,9 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,300",
-      "forks": "2,416",
-      "addStars": "798",
+      "stars": "11,313",
+      "forks": "2,419",
+      "addStars": "807",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/62331655?s=40&v=4",
@@ -594,9 +594,9 @@
       "description": "An OSINT tool to search for accounts by username and email in social networks.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "11,342",
-      "forks": "1,606",
-      "addStars": "843",
+      "stars": "11,348",
+      "forks": "1,607",
+      "addStars": "792",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/57546870?s=40&v=4",
