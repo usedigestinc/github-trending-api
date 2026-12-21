@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Mon, 21 Dec 2026 07:17:14 GMT",
+  "pubDate": "Mon, 21 Dec 2026 16:56:48 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,8 +10,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,510",
-      "forks": "3,499",
+      "stars": "72,561",
+      "forks": "3,498",
       "addStars": "5,531",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "136,647",
-      "forks": "22,571",
+      "stars": "136,741",
+      "forks": "22,596",
       "addStars": "6,462",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,319",
-      "forks": "456",
+      "stars": "5,352",
+      "forks": "460",
       "addStars": "2,164",
       "contributors": [
         {
@@ -116,45 +116,13 @@
       ]
     },
     {
-      "title": "anomalyco/hex",
-      "url": "https://github.com/anomalyco/hex",
-      "description": "Local voice dictation for mac, windows and linux",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "11,310",
-      "forks": "886",
-      "addStars": "3,659",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
-          "name": "kitlangton",
-          "url": "https://github.com/kitlangton"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
-          "name": "thdxr",
-          "url": "https://github.com/thdxr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89211796?s=40&v=4",
-          "name": "R44VC0RP",
-          "url": "https://github.com/R44VC0RP"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
-          "name": "Hona",
-          "url": "https://github.com/Hona"
-        }
-      ]
-    },
-    {
       "title": "magnitudedev/magnitude",
       "url": "https://github.com/magnitudedev/magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,523",
-      "forks": "1,980",
+      "stars": "23,715",
+      "forks": "1,996",
       "addStars": "15,408",
       "contributors": [
         {
@@ -185,8 +153,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "29,886",
-      "forks": "997",
+      "stars": "30,674",
+      "forks": "1,020",
       "addStars": "26,573",
       "contributors": [
         {
@@ -222,8 +190,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,144",
-      "forks": "338",
+      "stars": "6,228",
+      "forks": "344",
       "addStars": "5,086",
       "contributors": [
         {
@@ -259,8 +227,8 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,059",
-      "forks": "3,406",
+      "stars": "24,088",
+      "forks": "3,408",
       "addStars": "4,635",
       "contributors": [
         {
@@ -291,87 +259,13 @@
       ]
     },
     {
-      "title": "herdrdev/herdr-core",
-      "url": "https://github.com/herdrdev/herdr-core",
-      "description": "herdr-core: terminals for coding agents",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "1,347",
-      "forks": "399",
-      "addStars": "501",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7064011?s=40&v=4",
-          "name": "ogulcancelik",
-          "url": "https://github.com/ogulcancelik"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14083666?s=40&v=4",
-          "name": "JJLiebig",
-          "url": "https://github.com/JJLiebig"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25520597?s=40&v=4",
-          "name": "sundarshahi",
-          "url": "https://github.com/sundarshahi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/131599737?s=40&v=4",
-          "name": "archit15singh",
-          "url": "https://github.com/archit15singh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20989130?s=40&v=4",
-          "name": "abhijit-s",
-          "url": "https://github.com/abhijit-s"
-        }
-      ]
-    },
-    {
-      "title": "lbjlaq/Antigravity-Manager",
-      "url": "https://github.com/lbjlaq/Antigravity-Manager",
-      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "35,782",
-      "forks": "3,714",
-      "addStars": "2,494",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/22748003?s=40&v=4",
-          "name": "lbjlaq",
-          "url": "https://github.com/lbjlaq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/100782431?s=40&v=4",
-          "name": "jeikl",
-          "url": "https://github.com/jeikl"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/331041501?s=40&v=4",
-          "name": "JeikCode",
-          "url": "https://github.com/JeikCode"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/195451917?s=40&v=4",
-          "name": "cubelikeplayDaniel",
-          "url": "https://github.com/cubelikeplayDaniel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "CapSoftware/Cap",
       "url": "https://github.com/CapSoftware/Cap",
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,905",
-      "forks": "2,688",
+      "stars": "26,930",
+      "forks": "2,690",
       "addStars": "1,596",
       "contributors": [
         {
@@ -402,13 +296,50 @@
       ]
     },
     {
+      "title": "herdrdev/herdr-core",
+      "url": "https://github.com/herdrdev/herdr-core",
+      "description": "herdr-core: terminals for coding agents",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "1,357",
+      "forks": "402",
+      "addStars": "501",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7064011?s=40&v=4",
+          "name": "ogulcancelik",
+          "url": "https://github.com/ogulcancelik"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/14083666?s=40&v=4",
+          "name": "JJLiebig",
+          "url": "https://github.com/JJLiebig"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25520597?s=40&v=4",
+          "name": "sundarshahi",
+          "url": "https://github.com/sundarshahi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/131599737?s=40&v=4",
+          "name": "archit15singh",
+          "url": "https://github.com/archit15singh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20989130?s=40&v=4",
+          "name": "abhijit-s",
+          "url": "https://github.com/abhijit-s"
+        }
+      ]
+    },
+    {
       "title": "bevyengine/bevy",
       "url": "https://github.com/bevyengine/bevy",
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,659",
-      "forks": "5,220",
+      "stars": "50,669",
+      "forks": "5,221",
       "addStars": "864",
       "contributors": [
         {
@@ -439,39 +370,39 @@
       ]
     },
     {
-      "title": "ardia-browser/ardia",
-      "url": "https://github.com/ardia-browser/ardia",
-      "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
+      "title": "lbjlaq/Antigravity-Manager",
+      "url": "https://github.com/lbjlaq/Antigravity-Manager",
+      "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,173",
-      "forks": "673",
-      "addStars": "2,402",
+      "stars": "35,793",
+      "forks": "3,715",
+      "addStars": "2,494",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
-          "name": "mantrakp04",
-          "url": "https://github.com/mantrakp04"
+          "avatar": "https://avatars.githubusercontent.com/u/22748003?s=40&v=4",
+          "name": "lbjlaq",
+          "url": "https://github.com/lbjlaq"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100782431?s=40&v=4",
+          "name": "jeikl",
+          "url": "https://github.com/jeikl"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/331041501?s=40&v=4",
+          "name": "JeikCode",
+          "url": "https://github.com/JeikCode"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/195451917?s=40&v=4",
+          "name": "cubelikeplayDaniel",
+          "url": "https://github.com/cubelikeplayDaniel"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/91240327?s=40&v=4",
-          "name": "shivamhwp",
-          "url": "https://github.com/shivamhwp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/191039812?s=40&v=4",
-          "name": "araeyn",
-          "url": "https://github.com/araeyn"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/61931072?s=40&v=4",
-          "name": "narasaka",
-          "url": "https://github.com/narasaka"
         }
       ]
     },
@@ -481,8 +412,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "28,805",
-      "forks": "3,519",
+      "stars": "28,922",
+      "forks": "3,525",
       "addStars": "9,754",
       "contributors": [
         {
@@ -518,7 +449,7 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,389",
+      "stars": "7,408",
       "forks": "285",
       "addStars": "4,474",
       "contributors": [
@@ -546,6 +477,107 @@
           "avatar": "https://avatars.githubusercontent.com/u/44445391?s=40&v=4",
           "name": "ashtonchew",
           "url": "https://github.com/ashtonchew"
+        }
+      ]
+    },
+    {
+      "title": "anomalyco/hex",
+      "url": "https://github.com/anomalyco/hex",
+      "description": "Local voice dictation for mac, windows and linux",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "11,370",
+      "forks": "892",
+      "addStars": "3,659",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7587245?s=40&v=4",
+          "name": "kitlangton",
+          "url": "https://github.com/kitlangton"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/826656?s=40&v=4",
+          "name": "thdxr",
+          "url": "https://github.com/thdxr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89211796?s=40&v=4",
+          "name": "R44VC0RP",
+          "url": "https://github.com/R44VC0RP"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
+          "name": "Hona",
+          "url": "https://github.com/Hona"
+        }
+      ]
+    },
+    {
+      "title": "whovian64/pocket-native",
+      "url": "https://github.com/whovian64/pocket-native",
+      "description": "Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "464",
+      "forks": "67",
+      "addStars": "329",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/86082882?s=40&v=4",
+          "name": "whovian64",
+          "url": "https://github.com/whovian64"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61550307?s=40&v=4",
+          "name": "gopnikcosmoslav2077",
+          "url": "https://github.com/gopnikcosmoslav2077"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/153573107?s=40&v=4",
+          "name": "AeolusUX",
+          "url": "https://github.com/AeolusUX"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/158856678?s=40&v=4",
+          "name": "Marlos001",
+          "url": "https://github.com/Marlos001"
+        }
+      ]
+    },
+    {
+      "title": "clash-verge-rev/clash-verge-rev",
+      "url": "https://github.com/clash-verge-rev/clash-verge-rev",
+      "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": "166,484",
+      "forks": "11,898",
+      "addStars": "7,217",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&v=4",
+          "name": "Tunglies",
+          "url": "https://github.com/Tunglies"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/27361820?s=40&v=4",
+          "name": "zzzgydi",
+          "url": "https://github.com/zzzgydi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/96291150?s=40&v=4",
+          "name": "wonfen",
+          "url": "https://github.com/wonfen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/152463842?s=40&v=4",
+          "name": "MystiPanda",
+          "url": "https://github.com/MystiPanda"
         }
       ]
     }

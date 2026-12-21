@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Rust Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 07:17:14 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 16:56:48 GMT</pubDate>
     <item>
       <title>LadybirdBrowser/ladybird</title>
       <link>https://github.com/LadybirdBrowser/ladybird</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/LadybirdBrowser/ladybird</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>72,510</stars>
-      <forks>3,499</forks>
+      <stars>72,561</stars>
+      <forks>3,498</forks>
       <addStars>5,531</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/rustdesk/rustdesk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>136,647</stars>
-      <forks>22,571</forks>
+      <stars>136,741</stars>
+      <forks>22,596</forks>
       <addStars>6,462</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/longbridge/nsh</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,319</stars>
-      <forks>456</forks>
+      <stars>5,352</stars>
+      <forks>460</forks>
       <addStars>2,164</addStars>
       <contributors>
         <contributor>
@@ -119,47 +119,14 @@
       </contributors>
     </item>
     <item>
-      <title>anomalyco/hex</title>
-      <link>https://github.com/anomalyco/hex</link>
-      <description>Local voice dictation for mac, windows and linux</description>
-      <guid>https://github.com/anomalyco/hex</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>11,310</stars>
-      <forks>886</forks>
-      <addStars>3,659</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7587245?s=40&amp;v=4</avatar>
-          <name>kitlangton</name>
-          <url>https://github.com/kitlangton</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/826656?s=40&amp;v=4</avatar>
-          <name>thdxr</name>
-          <url>https://github.com/thdxr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/89211796?s=40&amp;v=4</avatar>
-          <name>R44VC0RP</name>
-          <url>https://github.com/R44VC0RP</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4</avatar>
-          <name>Hona</name>
-          <url>https://github.com/Hona</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>magnitudedev/magnitude</title>
       <link>https://github.com/magnitudedev/magnitude</link>
       <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
       <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,523</stars>
-      <forks>1,980</forks>
+      <stars>23,715</stars>
+      <forks>1,996</forks>
       <addStars>15,408</addStars>
       <contributors>
         <contributor>
@@ -191,8 +158,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>29,886</stars>
-      <forks>997</forks>
+      <stars>30,674</stars>
+      <forks>1,020</forks>
       <addStars>26,573</addStars>
       <contributors>
         <contributor>
@@ -229,8 +196,8 @@
       <guid>https://github.com/FortoGraphy/prism-download-manager</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,144</stars>
-      <forks>338</forks>
+      <stars>6,228</stars>
+      <forks>344</forks>
       <addStars>5,086</addStars>
       <contributors>
         <contributor>
@@ -267,8 +234,8 @@
       <guid>https://github.com/andrewyng/openworker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>24,059</stars>
-      <forks>3,406</forks>
+      <stars>24,088</stars>
+      <forks>3,408</forks>
       <addStars>4,635</addStars>
       <contributors>
         <contributor>
@@ -299,90 +266,14 @@
       </contributors>
     </item>
     <item>
-      <title>herdrdev/herdr-core</title>
-      <link>https://github.com/herdrdev/herdr-core</link>
-      <description>herdr-core: terminals for coding agents</description>
-      <guid>https://github.com/herdrdev/herdr-core</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>1,347</stars>
-      <forks>399</forks>
-      <addStars>501</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7064011?s=40&amp;v=4</avatar>
-          <name>ogulcancelik</name>
-          <url>https://github.com/ogulcancelik</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/14083666?s=40&amp;v=4</avatar>
-          <name>JJLiebig</name>
-          <url>https://github.com/JJLiebig</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25520597?s=40&amp;v=4</avatar>
-          <name>sundarshahi</name>
-          <url>https://github.com/sundarshahi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/131599737?s=40&amp;v=4</avatar>
-          <name>archit15singh</name>
-          <url>https://github.com/archit15singh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20989130?s=40&amp;v=4</avatar>
-          <name>abhijit-s</name>
-          <url>https://github.com/abhijit-s</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>lbjlaq/Antigravity-Manager</title>
-      <link>https://github.com/lbjlaq/Antigravity-Manager</link>
-      <description>Professional Antigravity Account Manager &amp; Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。</description>
-      <guid>https://github.com/lbjlaq/Antigravity-Manager</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>35,782</stars>
-      <forks>3,714</forks>
-      <addStars>2,494</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22748003?s=40&amp;v=4</avatar>
-          <name>lbjlaq</name>
-          <url>https://github.com/lbjlaq</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/100782431?s=40&amp;v=4</avatar>
-          <name>jeikl</name>
-          <url>https://github.com/jeikl</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/331041501?s=40&amp;v=4</avatar>
-          <name>JeikCode</name>
-          <url>https://github.com/JeikCode</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/195451917?s=40&amp;v=4</avatar>
-          <name>cubelikeplayDaniel</name>
-          <url>https://github.com/cubelikeplayDaniel</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>CapSoftware/Cap</title>
       <link>https://github.com/CapSoftware/Cap</link>
       <description>Open source Loom alternative. Beautiful, shareable screen recordings.</description>
       <guid>https://github.com/CapSoftware/Cap</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>26,905</stars>
-      <forks>2,688</forks>
+      <stars>26,930</stars>
+      <forks>2,690</forks>
       <addStars>1,596</addStars>
       <contributors>
         <contributor>
@@ -413,14 +304,52 @@
       </contributors>
     </item>
     <item>
+      <title>herdrdev/herdr-core</title>
+      <link>https://github.com/herdrdev/herdr-core</link>
+      <description>herdr-core: terminals for coding agents</description>
+      <guid>https://github.com/herdrdev/herdr-core</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>1,357</stars>
+      <forks>402</forks>
+      <addStars>501</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7064011?s=40&amp;v=4</avatar>
+          <name>ogulcancelik</name>
+          <url>https://github.com/ogulcancelik</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/14083666?s=40&amp;v=4</avatar>
+          <name>JJLiebig</name>
+          <url>https://github.com/JJLiebig</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25520597?s=40&amp;v=4</avatar>
+          <name>sundarshahi</name>
+          <url>https://github.com/sundarshahi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/131599737?s=40&amp;v=4</avatar>
+          <name>archit15singh</name>
+          <url>https://github.com/archit15singh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20989130?s=40&amp;v=4</avatar>
+          <name>abhijit-s</name>
+          <url>https://github.com/abhijit-s</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>bevyengine/bevy</title>
       <link>https://github.com/bevyengine/bevy</link>
       <description>A refreshingly simple data-driven game engine built in Rust</description>
       <guid>https://github.com/bevyengine/bevy</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>50,659</stars>
-      <forks>5,220</forks>
+      <stars>50,669</stars>
+      <forks>5,221</forks>
       <addStars>864</addStars>
       <contributors>
         <contributor>
@@ -451,40 +380,40 @@
       </contributors>
     </item>
     <item>
-      <title>ardia-browser/ardia</title>
-      <link>https://github.com/ardia-browser/ardia</link>
-      <description>Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.</description>
-      <guid>https://github.com/ardia-browser/ardia</guid>
+      <title>lbjlaq/Antigravity-Manager</title>
+      <link>https://github.com/lbjlaq/Antigravity-Manager</link>
+      <description>Professional Antigravity Account Manager &amp; Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。</description>
+      <guid>https://github.com/lbjlaq/Antigravity-Manager</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,173</stars>
-      <forks>673</forks>
-      <addStars>2,402</addStars>
+      <stars>35,793</stars>
+      <forks>3,715</forks>
+      <addStars>2,494</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4</avatar>
-          <name>mantrakp04</name>
-          <url>https://github.com/mantrakp04</url>
+          <avatar>https://avatars.githubusercontent.com/u/22748003?s=40&amp;v=4</avatar>
+          <name>lbjlaq</name>
+          <url>https://github.com/lbjlaq</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/100782431?s=40&amp;v=4</avatar>
+          <name>jeikl</name>
+          <url>https://github.com/jeikl</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/331041501?s=40&amp;v=4</avatar>
+          <name>JeikCode</name>
+          <url>https://github.com/JeikCode</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/195451917?s=40&amp;v=4</avatar>
+          <name>cubelikeplayDaniel</name>
+          <url>https://github.com/cubelikeplayDaniel</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91240327?s=40&amp;v=4</avatar>
-          <name>shivamhwp</name>
-          <url>https://github.com/shivamhwp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/191039812?s=40&amp;v=4</avatar>
-          <name>araeyn</name>
-          <url>https://github.com/araeyn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61931072?s=40&amp;v=4</avatar>
-          <name>narasaka</name>
-          <url>https://github.com/narasaka</url>
         </contributor>
       </contributors>
     </item>
@@ -495,8 +424,8 @@
       <guid>https://github.com/jub0t/Concat</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>28,805</stars>
-      <forks>3,519</forks>
+      <stars>28,922</stars>
+      <forks>3,525</forks>
       <addStars>9,754</addStars>
       <contributors>
         <contributor>
@@ -533,7 +462,7 @@
       <guid>https://github.com/dmtrKovalenko/fframes</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>7,389</stars>
+      <stars>7,408</stars>
       <forks>285</forks>
       <addStars>4,474</addStars>
       <contributors>
@@ -561,6 +490,110 @@
           <avatar>https://avatars.githubusercontent.com/u/44445391?s=40&amp;v=4</avatar>
           <name>ashtonchew</name>
           <url>https://github.com/ashtonchew</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>anomalyco/hex</title>
+      <link>https://github.com/anomalyco/hex</link>
+      <description>Local voice dictation for mac, windows and linux</description>
+      <guid>https://github.com/anomalyco/hex</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>11,370</stars>
+      <forks>892</forks>
+      <addStars>3,659</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7587245?s=40&amp;v=4</avatar>
+          <name>kitlangton</name>
+          <url>https://github.com/kitlangton</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/826656?s=40&amp;v=4</avatar>
+          <name>thdxr</name>
+          <url>https://github.com/thdxr</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/89211796?s=40&amp;v=4</avatar>
+          <name>R44VC0RP</name>
+          <url>https://github.com/R44VC0RP</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4</avatar>
+          <name>Hona</name>
+          <url>https://github.com/Hona</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>whovian64/pocket-native</title>
+      <link>https://github.com/whovian64/pocket-native</link>
+      <description>Nintendo 3DS games recompiled for the R36S and other Linux handhelds. A fork of Zakuro.</description>
+      <guid>https://github.com/whovian64/pocket-native</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>464</stars>
+      <forks>67</forks>
+      <addStars>329</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/86082882?s=40&amp;v=4</avatar>
+          <name>whovian64</name>
+          <url>https://github.com/whovian64</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/61550307?s=40&amp;v=4</avatar>
+          <name>gopnikcosmoslav2077</name>
+          <url>https://github.com/gopnikcosmoslav2077</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/153573107?s=40&amp;v=4</avatar>
+          <name>AeolusUX</name>
+          <url>https://github.com/AeolusUX</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/158856678?s=40&amp;v=4</avatar>
+          <name>Marlos001</name>
+          <url>https://github.com/Marlos001</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>clash-verge-rev/clash-verge-rev</title>
+      <link>https://github.com/clash-verge-rev/clash-verge-rev</link>
+      <description>A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience</description>
+      <guid>https://github.com/clash-verge-rev/clash-verge-rev</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>166,484</stars>
+      <forks>11,898</forks>
+      <addStars>7,217</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4</avatar>
+          <name>Tunglies</name>
+          <url>https://github.com/Tunglies</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27361820?s=40&amp;v=4</avatar>
+          <name>zzzgydi</name>
+          <url>https://github.com/zzzgydi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96291150?s=40&amp;v=4</avatar>
+          <name>wonfen</name>
+          <url>https://github.com/wonfen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/152463842?s=40&amp;v=4</avatar>
+          <name>MystiPanda</name>
+          <url>https://github.com/MystiPanda</url>
         </contributor>
       </contributors>
     </item>

@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Python Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 07:17:14 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 16:56:48 GMT</pubDate>
     <item>
       <title>elementalsouls/Claude-BugHunter</title>
       <link>https://github.com/elementalsouls/Claude-BugHunter</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/elementalsouls/Claude-BugHunter</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>40,020</stars>
-      <forks>3,671</forks>
+      <stars>40,119</stars>
+      <forks>3,676</forks>
       <addStars>26,947</addStars>
       <contributors>
         <contributor>
@@ -38,47 +38,14 @@
       </contributors>
     </item>
     <item>
-      <title>mvanhorn/last30days-skill</title>
-      <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
-      <guid>https://github.com/mvanhorn/last30days-skill</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>86,275</stars>
-      <forks>7,827</forks>
-      <addStars>15,273</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
-          <name>mvanhorn</name>
-          <url>https://github.com/mvanhorn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/517103?s=40&amp;v=4</avatar>
-          <name>tmchow</name>
-          <url>https://github.com/tmchow</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/158724?s=40&amp;v=4</avatar>
-          <name>iliaal</name>
-          <url>https://github.com/iliaal</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>p-e-w/heretic</title>
       <link>https://github.com/p-e-w/heretic</link>
       <description>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
       <guid>https://github.com/p-e-w/heretic</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>49,054</stars>
-      <forks>10,882</forks>
+      <stars>49,365</stars>
+      <forks>11,049</forks>
       <addStars>6,220</addStars>
       <contributors>
         <contributor>
@@ -104,14 +71,47 @@
       </contributors>
     </item>
     <item>
+      <title>mvanhorn/last30days-skill</title>
+      <link>https://github.com/mvanhorn/last30days-skill</link>
+      <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+      <guid>https://github.com/mvanhorn/last30days-skill</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>86,407</stars>
+      <forks>7,837</forks>
+      <addStars>15,273</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
+          <name>mvanhorn</name>
+          <url>https://github.com/mvanhorn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/517103?s=40&amp;v=4</avatar>
+          <name>tmchow</name>
+          <url>https://github.com/tmchow</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/158724?s=40&amp;v=4</avatar>
+          <name>iliaal</name>
+          <url>https://github.com/iliaal</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>HKUDS/CLI-Anything</title>
       <link>https://github.com/HKUDS/CLI-Anything</link>
       <description>"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/</description>
       <guid>https://github.com/HKUDS/CLI-Anything</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>75,050</stars>
-      <forks>6,885</forks>
+      <stars>75,147</stars>
+      <forks>6,892</forks>
       <addStars>14,224</addStars>
       <contributors>
         <contributor>
@@ -148,8 +148,8 @@
       <guid>https://github.com/anthropics/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>210,336</stars>
-      <forks>24,617</forks>
+      <stars>210,493</stars>
+      <forks>24,639</forks>
       <addStars>12,753</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,210</stars>
-      <forks>1,384</forks>
+      <stars>18,328</stars>
+      <forks>1,391</forks>
       <addStars>9,511</addStars>
       <contributors>
         <contributor>
@@ -214,7 +214,7 @@
       <guid>https://github.com/jingyaogong/minimind</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>77,630</stars>
+      <stars>77,663</stars>
       <forks>10,092</forks>
       <addStars>10,441</addStars>
       <contributors>
@@ -252,8 +252,8 @@
       <guid>https://github.com/jundot/omlx</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>26,059</stars>
-      <forks>2,505</forks>
+      <stars>26,086</stars>
+      <forks>2,508</forks>
       <addStars>2,360</addStars>
       <contributors>
         <contributor>
@@ -285,8 +285,8 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>84,830</stars>
-      <forks>7,947</forks>
+      <stars>84,870</stars>
+      <forks>7,953</forks>
       <addStars>5,179</addStars>
       <contributors>
         <contributor>
@@ -318,8 +318,8 @@
       <guid>https://github.com/openai/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,593</stars>
-      <forks>2,195</forks>
+      <stars>30,647</stars>
+      <forks>2,204</forks>
       <addStars>1,809</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/ethanplusai/sellbird</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,040</stars>
-      <forks>2,384</forks>
+      <stars>12,078</stars>
+      <forks>2,394</forks>
       <addStars>5,283</addStars>
       <contributors>
         <contributor>
@@ -394,8 +394,8 @@
       <guid>https://github.com/forcedotcom/sf-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,785</stars>
-      <forks>482</forks>
+      <stars>1,786</stars>
+      <forks>481</forks>
       <addStars>619</addStars>
       <contributors>
         <contributor>
@@ -432,8 +432,8 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>274,984</stars>
-      <forks>62,870</forks>
+      <stars>275,124</stars>
+      <forks>62,912</forks>
       <addStars>11,175</addStars>
       <contributors>
         <contributor>
@@ -464,52 +464,14 @@
       </contributors>
     </item>
     <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>166,176</stars>
-      <forks>17,409</forks>
-      <addStars>14,474</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3197896?s=40&amp;v=4</avatar>
-          <name>viettranx</name>
-          <url>https://github.com/viettranx</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6857382?s=40&amp;v=4</avatar>
-          <name>mrgoonie</name>
-          <url>https://github.com/mrgoonie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127024890?s=40&amp;v=4</avatar>
-          <name>clark-cant</name>
-          <url>https://github.com/clark-cant</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/45848842?s=40&amp;v=4</avatar>
-          <name>fivvvvvv</name>
-          <url>https://github.com/fivvvvvv</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>bradautomates/claude-video</title>
       <link>https://github.com/bradautomates/claude-video</link>
       <description>Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.</description>
       <guid>https://github.com/bradautomates/claude-video</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>24,049</stars>
-      <forks>2,670</forks>
+      <stars>24,078</stars>
+      <forks>2,673</forks>
       <addStars>2,707</addStars>
       <contributors>
         <contributor>
@@ -531,8 +493,8 @@
       <guid>https://github.com/ahujasid/mcp-for-blender</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>40,374</stars>
-      <forks>3,800</forks>
+      <stars>40,482</stars>
+      <forks>3,818</forks>
       <addStars>5,266</addStars>
       <contributors>
         <contributor>
@@ -563,14 +525,52 @@
       </contributors>
     </item>
     <item>
+      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
+      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>166,382</stars>
+      <forks>17,434</forks>
+      <addStars>14,474</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3197896?s=40&amp;v=4</avatar>
+          <name>viettranx</name>
+          <url>https://github.com/viettranx</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6857382?s=40&amp;v=4</avatar>
+          <name>mrgoonie</name>
+          <url>https://github.com/mrgoonie</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/127024890?s=40&amp;v=4</avatar>
+          <name>clark-cant</name>
+          <url>https://github.com/clark-cant</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45848842?s=40&amp;v=4</avatar>
+          <name>fivvvvvv</name>
+          <url>https://github.com/fivvvvvv</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>blader/humanizer</title>
       <link>https://github.com/blader/humanizer</link>
       <description>Agent skill that removes signs of AI-generated writing from text</description>
       <guid>https://github.com/blader/humanizer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>82,997</stars>
-      <forks>6,623</forks>
+      <stars>83,184</stars>
+      <forks>6,637</forks>
       <addStars>11,521</addStars>
       <contributors>
         <contributor>
@@ -607,8 +607,8 @@
       <guid>https://github.com/ayghri/i-have-adhd</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>67,269</stars>
-      <forks>3,976</forks>
+      <stars>67,325</stars>
+      <forks>3,975</forks>
       <addStars>5,675</addStars>
       <contributors>
         <contributor>
@@ -635,44 +635,6 @@
           <avatar>https://avatars.githubusercontent.com/u/57289446?s=40&amp;v=4</avatar>
           <name>commie70</name>
           <url>https://github.com/commie70</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>yt-dlp/yt-dlp</title>
-      <link>https://github.com/yt-dlp/yt-dlp</link>
-      <description>A feature-rich command-line audio/video downloader</description>
-      <guid>https://github.com/yt-dlp/yt-dlp</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>217,139</stars>
-      <forks>19,276</forks>
-      <addStars>8,244</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1908898?s=40&amp;v=4</avatar>
-          <name>dstftw</name>
-          <url>https://github.com/dstftw</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/779568?s=40&amp;v=4</avatar>
-          <name>phihag</name>
-          <url>https://github.com/phihag</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6623388?s=40&amp;v=4</avatar>
-          <name>pukkandan</name>
-          <url>https://github.com/pukkandan</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10879694?s=40&amp;v=4</avatar>
-          <name>remitamine</name>
-          <url>https://github.com/remitamine</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1239727?s=40&amp;v=4</avatar>
-          <name>jaimeMF</name>
-          <url>https://github.com/jaimeMF</url>
         </contributor>
       </contributors>
     </item>
