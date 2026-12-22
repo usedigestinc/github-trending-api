@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Python Languages in GitHub</description>
-    <pubDate>Mon, 21 Dec 2026 16:56:48 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 01:26:27 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>21,611</stars>
-      <forks>3,627</forks>
-      <addStars>9,491</addStars>
+      <stars>21,924</stars>
+      <forks>3,687</forks>
+      <addStars>8,514</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>7,574</stars>
-      <forks>749</forks>
-      <addStars>2,090</addStars>
+      <stars>7,617</stars>
+      <forks>752</forks>
+      <addStars>2,247</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
@@ -77,9 +77,9 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>275,124</stars>
-      <forks>62,912</forks>
-      <addStars>3,706</addStars>
+      <stars>275,224</stars>
+      <forks>62,952</forks>
+      <addStars>3,412</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/shiyu-coder/Kronos</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>50,463</stars>
-      <forks>8,281</forks>
-      <addStars>1,507</addStars>
+      <stars>50,472</stars>
+      <forks>8,283</forks>
+      <addStars>1,265</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/65760973?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,250</stars>
-      <forks>3,332</forks>
-      <addStars>1,683</addStars>
+      <stars>16,280</stars>
+      <forks>3,338</forks>
+      <addStars>1,794</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127080303?s=40&amp;v=4</avatar>
@@ -176,9 +176,9 @@
       <guid>https://github.com/commaai/openpilot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>66,451</stars>
-      <forks>11,670</forks>
-      <addStars>2,013</addStars>
+      <stars>66,479</stars>
+      <forks>11,681</forks>
+      <addStars>2,104</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8762862?s=40&amp;v=4</avatar>
@@ -208,15 +208,48 @@
       </contributors>
     </item>
     <item>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <description>3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>53,424</stars>
+      <forks>7,697</forks>
+      <addStars>1,921</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
+          <name>sickn33</name>
+          <url>https://github.com/sickn33</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
+          <name>sck000</name>
+          <url>https://github.com/sck000</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
+          <name>WHOISABHISHEKADHIKARI</name>
+          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>future-agi/future-agi</title>
       <link>https://github.com/future-agi/future-agi</link>
       <description>Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.</description>
       <guid>https://github.com/future-agi/future-agi</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>3,722</stars>
+      <stars>3,739</stars>
       <forks>770</forks>
-      <addStars>1,097</addStars>
+      <addStars>1,070</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8347993?s=40&amp;v=4</avatar>
@@ -252,9 +285,9 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>6,643</stars>
-      <forks>681</forks>
-      <addStars>1,023</addStars>
+      <stars>6,735</stars>
+      <forks>700</forks>
+      <addStars>1,089</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4</avatar>
@@ -290,9 +323,9 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>41,483</stars>
-      <forks>6,680</forks>
-      <addStars>1,199</addStars>
+      <stars>41,728</stars>
+      <forks>6,700</forks>
+      <addStars>1,452</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4</avatar>
@@ -323,9 +356,9 @@
       <guid>https://github.com/Wan-Video/Wan2.2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>20,451</stars>
-      <forks>2,905</forks>
-      <addStars>667</addStars>
+      <stars>20,475</stars>
+      <forks>2,910</forks>
+      <addStars>573</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/199940953?s=40&amp;v=4</avatar>
@@ -361,9 +394,9 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>26,518</stars>
-      <forks>2,484</forks>
-      <addStars>1,952</addStars>
+      <stars>26,544</stars>
+      <forks>2,486</forks>
+      <addStars>1,868</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/45992437?s=40&amp;v=4</avatar>
@@ -399,9 +432,9 @@
       <guid>https://github.com/wshobson/agents</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>44,004</stars>
-      <forks>4,649</forks>
-      <addStars>469</addStars>
+      <stars>44,013</stars>
+      <forks>4,650</forks>
+      <addStars>460</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/553618?s=40&amp;v=4</avatar>
@@ -432,9 +465,9 @@
       <guid>https://github.com/experientiallabs/experiential</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,194</stars>
-      <forks>396</forks>
-      <addStars>2,124</addStars>
+      <stars>25,285</stars>
+      <forks>399</forks>
+      <addStars>2,154</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -465,9 +498,9 @@
       <guid>https://github.com/RinDig/icm-architect</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>14,452</stars>
-      <forks>1,192</forks>
-      <addStars>2,255</addStars>
+      <stars>14,526</stars>
+      <forks>1,200</forks>
+      <addStars>2,221</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/173111614?s=40&amp;v=4</avatar>
@@ -493,9 +526,9 @@
       <guid>https://github.com/openai/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,647</stars>
-      <forks>2,204</forks>
-      <addStars>1,016</addStars>
+      <stars>30,662</stars>
+      <forks>2,205</forks>
+      <addStars>951</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/200841172?s=40&amp;v=4</avatar>
@@ -531,9 +564,9 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>31,649</stars>
-      <forks>3,138</forks>
-      <addStars>2,277</addStars>
+      <stars>31,783</stars>
+      <forks>3,149</forks>
+      <addStars>2,940</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/63894509?s=40&amp;v=4</avatar>
