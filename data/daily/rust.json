@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 15:00:44 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:50:59 GMT",
   "items": [
     {
       "title": "1jehuang/jcode",
@@ -10,8 +10,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,641",
-      "forks": "2,774",
+      "stars": "23,731",
+      "forks": "2,778",
       "addStars": "336",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,005",
-      "forks": "995",
+      "stars": "13,244",
+      "forks": "1,005",
       "addStars": "803",
       "contributors": [
         {
@@ -74,8 +74,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "109,417",
-      "forks": "14,127",
+      "stars": "109,674",
+      "forks": "14,147",
       "addStars": "1,237",
       "contributors": [
         {
@@ -106,7 +106,7 @@
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,089",
+      "stars": "73,115",
       "forks": "3,679",
       "addStars": "82",
       "contributors": [
@@ -143,8 +143,8 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,853",
-      "forks": "678",
+      "stars": "7,864",
+      "forks": "679",
       "addStars": "59",
       "contributors": [
         {
@@ -180,9 +180,9 @@
       "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "129,575",
-      "forks": "7,930",
-      "addStars": "400",
+      "stars": "129,738",
+      "forks": "7,932",
+      "addStars": "482",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/43004?s=40&v=4",
@@ -212,7 +212,7 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,784",
+      "stars": "36,812",
       "forks": "2,793",
       "addStars": "135",
       "contributors": [
@@ -244,8 +244,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,457",
-      "forks": "1,078",
+      "stars": "32,834",
+      "forks": "1,088",
       "addStars": "1,877",
       "contributors": [
         {
@@ -281,9 +281,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,533",
-      "forks": "682",
-      "addStars": "225",
+      "stars": "5,626",
+      "forks": "694",
+      "addStars": "296",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
@@ -318,8 +318,8 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,008",
-      "forks": "529",
+      "stars": "6,083",
+      "forks": "535",
       "addStars": "344",
       "contributors": [
         {
@@ -355,9 +355,9 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,850",
-      "forks": "124",
-      "addStars": "183",
+      "stars": "1,875",
+      "forks": "127",
+      "addStars": "91",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34411969?s=40&v=4",
@@ -392,8 +392,8 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,554",
-      "forks": "5,285",
+      "stars": "97,577",
+      "forks": "5,288",
       "addStars": "59",
       "contributors": [
         {
@@ -424,9 +424,9 @@
       "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "522",
+      "stars": "540",
       "forks": "40",
-      "addStars": "124",
+      "addStars": "64",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/85060487?s=40&v=4",
@@ -461,8 +461,8 @@
       "description": "A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "30,031",
-      "forks": "2,040",
+      "stars": "30,040",
+      "forks": "2,043",
       "addStars": "47",
       "contributors": [
         {
@@ -498,7 +498,7 @@
       "description": "EffectCraft: An open-source motion graphics and compositing tool written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,074",
+      "stars": "10,095",
       "forks": "4,894",
       "addStars": "42",
       "contributors": [
@@ -535,7 +535,7 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,065",
+      "stars": "1,072",
       "forks": "211",
       "addStars": "14",
       "contributors": [
@@ -572,9 +572,9 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,526",
-      "forks": "397",
-      "addStars": "125",
+      "stars": "3,541",
+      "forks": "400",
+      "addStars": "113",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&v=4",

@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Go Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 15:00:44 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 23:50:59 GMT</pubDate>
     <item>
       <title>BaaRai/ARTEX</title>
       <link>https://github.com/BaaRai/ARTEX</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/BaaRai/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>49,451</stars>
-      <forks>17,814</forks>
+      <stars>49,792</stars>
+      <forks>17,952</forks>
       <addStars>34,294</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/google-gemini/gemini-api-cli</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,600</stars>
-      <forks>405</forks>
+      <stars>5,606</stars>
+      <forks>406</forks>
       <addStars>5,092</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/grafana/grafana</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>78,683</stars>
-      <forks>15,132</forks>
+      <stars>78,688</stars>
+      <forks>15,134</forks>
       <addStars>971</addStars>
       <contributors>
         <contributor>
@@ -120,7 +120,7 @@
       <guid>https://github.com/cli/cli</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>47,727</stars>
+      <stars>47,734</stars>
       <forks>9,484</forks>
       <addStars>891</addStars>
       <contributors>
@@ -158,8 +158,8 @@
       <guid>https://github.com/multica-ai/multica</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>61,326</stars>
-      <forks>8,054</forks>
+      <stars>61,352</stars>
+      <forks>8,056</forks>
       <addStars>4,370</addStars>
       <contributors>
         <contributor>
@@ -196,8 +196,8 @@
       <guid>https://github.com/tailscale/tailscale</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,414</stars>
-      <forks>3,733</forks>
+      <stars>41,429</stars>
+      <forks>3,738</forks>
       <addStars>2,216</addStars>
       <contributors>
         <contributor>
@@ -234,8 +234,8 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,284</stars>
-      <forks>1,111</forks>
+      <stars>41,294</stars>
+      <forks>1,116</forks>
       <addStars>1,743</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/syncthing/syncthing</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>92,011</stars>
-      <forks>5,723</forks>
+      <stars>92,027</stars>
+      <forks>5,719</forks>
       <addStars>1,652</addStars>
       <contributors>
         <contributor>
@@ -305,8 +305,8 @@
       <guid>https://github.com/gofiber/fiber</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,164</stars>
-      <forks>2,197</forks>
+      <stars>41,170</stars>
+      <forks>2,198</forks>
       <addStars>1,024</addStars>
       <contributors>
         <contributor>
@@ -338,8 +338,8 @@
       <guid>https://github.com/traefik/traefik</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>66,116</stars>
-      <forks>6,406</forks>
+      <stars>66,124</stars>
+      <forks>6,404</forks>
       <addStars>729</addStars>
       <contributors>
         <contributor>
@@ -376,7 +376,7 @@
       <guid>https://github.com/avelino/awesome-go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>201,144</stars>
+      <stars>201,216</stars>
       <forks>13,897</forks>
       <addStars>6,327</addStars>
       <contributors>
@@ -414,8 +414,8 @@
       <guid>https://github.com/t8y2/motty</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,242</stars>
-      <forks>483</forks>
+      <stars>5,258</stars>
+      <forks>488</forks>
       <addStars>3,546</addStars>
       <contributors>
         <contributor>
@@ -452,8 +452,8 @@
       <guid>https://github.com/GopeedLab/gopeed</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>30,321</stars>
-      <forks>1,991</forks>
+      <stars>30,335</stars>
+      <forks>1,992</forks>
       <addStars>2,530</addStars>
       <contributors>
         <contributor>
@@ -486,7 +486,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>30,632</stars>
-      <forks>2,192</forks>
+      <forks>2,191</forks>
       <addStars>225</addStars>
       <contributors>
         <contributor>
@@ -518,8 +518,8 @@
       <guid>https://github.com/grafana/loki</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>29,664</stars>
-      <forks>4,264</forks>
+      <stars>29,665</stars>
+      <forks>4,266</forks>
       <addStars>558</addStars>
       <contributors>
         <contributor>
@@ -546,8 +546,8 @@
       <guid>https://github.com/RuoJi6/ARTEX</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>4,225</stars>
-      <forks>2,425</forks>
+      <stars>4,235</stars>
+      <forks>2,437</forks>
       <addStars>1,816</addStars>
       <contributors>
         <contributor>
@@ -585,7 +585,7 @@
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
       <stars>8,857</stars>
-      <forks>857</forks>
+      <forks>858</forks>
       <addStars>335</addStars>
       <contributors>
         <contributor>
@@ -617,7 +617,7 @@
       <guid>https://github.com/googleapis/mcp-toolbox</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>17,325</stars>
+      <stars>17,334</stars>
       <forks>1,868</forks>
       <addStars>439</addStars>
       <contributors>
@@ -650,8 +650,8 @@
       <guid>https://github.com/juanfont/headscale</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>47,195</stars>
-      <forks>2,701</forks>
+      <stars>47,211</stars>
+      <forks>2,702</forks>
       <addStars>1,303</addStars>
       <contributors>
         <contributor>
@@ -678,8 +678,8 @@
       <guid>https://github.com/k3s-io/k3s</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>34,790</stars>
-      <forks>2,838</forks>
+      <stars>34,792</stars>
+      <forks>2,840</forks>
       <addStars>429</addStars>
       <contributors>
         <contributor>
@@ -716,8 +716,8 @@
       <guid>https://github.com/goharbor/harbor</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>30,270</stars>
-      <forks>5,522</forks>
+      <stars>30,273</stars>
+      <forks>5,524</forks>
       <addStars>516</addStars>
       <contributors>
         <contributor>
@@ -754,8 +754,8 @@
       <guid>https://github.com/tinygo-org/tinygo</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>18,264</stars>
-      <forks>1,165</forks>
+      <stars>18,267</stars>
+      <forks>1,167</forks>
       <addStars>357</addStars>
       <contributors>
         <contributor>
@@ -792,8 +792,8 @@
       <guid>https://github.com/rancher/rancher</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>26,488</stars>
-      <forks>3,272</forks>
+      <stars>26,490</stars>
+      <forks>3,273</forks>
       <addStars>441</addStars>
       <contributors>
         <contributor>
@@ -830,8 +830,8 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,886</stars>
-      <forks>232</forks>
+      <stars>1,901</stars>
+      <forks>233</forks>
       <addStars>1,090</addStars>
       <contributors>
         <contributor>

@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 15:00:44 GMT",
+  "pubDate": "Tue, 22 Dec 2026 23:50:59 GMT",
   "items": [
     {
       "title": "LadybirdBrowser/ladybird",
@@ -10,8 +10,8 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,650",
-      "forks": "3,502",
+      "stars": "72,664",
+      "forks": "3,500",
       "addStars": "5,655",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,911",
-      "forks": "618",
+      "stars": "14,018",
+      "forks": "623",
       "addStars": "5,978",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "136,929",
-      "forks": "22,645",
+      "stars": "136,995",
+      "forks": "22,660",
       "addStars": "6,524",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,429",
-      "forks": "465",
+      "stars": "5,440",
+      "forks": "467",
       "addStars": "2,202",
       "contributors": [
         {
@@ -153,8 +153,8 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,188",
-      "forks": "2,030",
+      "stars": "24,370",
+      "forks": "2,058",
       "addStars": "15,796",
       "contributors": [
         {
@@ -185,8 +185,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,457",
-      "forks": "1,078",
+      "stars": "32,834",
+      "forks": "1,088",
       "addStars": "28,408",
       "contributors": [
         {
@@ -222,8 +222,8 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,373",
-      "forks": "352",
+      "stars": "6,419",
+      "forks": "355",
       "addStars": "5,288",
       "contributors": [
         {
@@ -259,8 +259,8 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,120",
-      "forks": "3,403",
+      "stars": "24,140",
+      "forks": "3,407",
       "addStars": "4,671",
       "contributors": [
         {
@@ -296,7 +296,7 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,977",
+      "stars": "26,993",
       "forks": "2,700",
       "addStars": "1,618",
       "contributors": [
@@ -333,8 +333,8 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,734",
-      "forks": "5,237",
+      "stars": "50,751",
+      "forks": "5,238",
       "addStars": "870",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "herdr-core: terminals for coding agents",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,373",
-      "forks": "404",
+      "stars": "1,377",
+      "forks": "405",
       "addStars": "516",
       "contributors": [
         {
@@ -407,8 +407,8 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,533",
-      "forks": "682",
+      "stars": "5,626",
+      "forks": "694",
       "addStars": "2,765",
       "contributors": [
         {
@@ -444,8 +444,8 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,641",
-      "forks": "2,774",
+      "stars": "23,731",
+      "forks": "2,778",
       "addStars": "1,759",
       "contributors": [
         {
@@ -476,8 +476,8 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,440",
-      "forks": "288",
+      "stars": "7,461",
+      "forks": "290",
       "addStars": "4,506",
       "contributors": [
         {
@@ -513,8 +513,8 @@
       "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,202",
-      "forks": "1,211",
+      "stars": "19,208",
+      "forks": "1,213",
       "addStars": "551",
       "contributors": [
         {
@@ -545,7 +545,7 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "35,824",
+      "stars": "35,825",
       "forks": "3,717",
       "addStars": "2,443",
       "contributors": [
@@ -582,8 +582,8 @@
       "description": "The open-source CapCut alternative (with MCP).",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "29,158",
-      "forks": "3,549",
+      "stars": "29,220",
+      "forks": "3,553",
       "addStars": "9,744",
       "contributors": [
         {
@@ -619,7 +619,7 @@
       "description": "Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "73,089",
+      "stars": "73,115",
       "forks": "3,679",
       "addStars": "2,066",
       "contributors": [
