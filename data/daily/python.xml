@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Python Languages in GitHub</description>
-    <pubDate>Tue, 22 Dec 2026 23:50:59 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 07:16:48 GMT</pubDate>
     <item>
       <title>NVIDIA/NOCA</title>
       <link>https://github.com/NVIDIA/NOCA</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/NVIDIA/NOCA</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,659</stars>
-      <forks>771</forks>
-      <addStars>2,494</addStars>
+      <stars>9,570</stars>
+      <forks>814</forks>
+      <addStars>2,518</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/75244191?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,184</stars>
-      <forks>736</forks>
-      <addStars>2,300</addStars>
+      <stars>8,506</stars>
+      <forks>767</forks>
+      <addStars>2,312</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1136795?s=40&amp;v=4</avatar>
@@ -81,53 +81,15 @@
       </contributors>
     </item>
     <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>7,758</stars>
-      <forks>784</forks>
-      <addStars>457</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4</avatar>
-          <name>kalil0321</name>
-          <url>https://github.com/kalil0321</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/101206178?s=40&amp;v=4</avatar>
-          <name>itzzdev09</name>
-          <url>https://github.com/itzzdev09</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168132204?s=40&amp;v=4</avatar>
-          <name>jarsh921</name>
-          <url>https://github.com/jarsh921</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>google/skills</title>
       <link>https://github.com/google/skills</link>
       <description>Agent Skills for Google products and technologies</description>
       <guid>https://github.com/google/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>26,710</stars>
-      <forks>2,230</forks>
-      <addStars>109</addStars>
+      <stars>26,860</stars>
+      <forks>2,235</forks>
+      <addStars>117</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/277152880?s=40&amp;v=4</avatar>
@@ -157,15 +119,48 @@
       </contributors>
     </item>
     <item>
+      <title>sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <description>3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>54,365</stars>
+      <forks>7,789</forks>
+      <addStars>828</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
+          <name>sickn33</name>
+          <url>https://github.com/sickn33</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
+          <name>sck000</name>
+          <url>https://github.com/sck000</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
+          <name>WHOISABHISHEKADHIKARI</name>
+          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>HKUDS/Vibe-Trading</title>
       <link>https://github.com/HKUDS/Vibe-Trading</link>
       <description>"Vibe-Trading: Your Personal Trading Agent"</description>
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>42,394</stars>
-      <forks>6,748</forks>
-      <addStars>829</addStars>
+      <stars>42,671</stars>
+      <forks>6,763</forks>
+      <addStars>838</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4</avatar>
@@ -196,9 +191,9 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,503</stars>
-      <forks>1,877</forks>
-      <addStars>1,024</addStars>
+      <stars>12,652</stars>
+      <forks>1,883</forks>
+      <addStars>1,025</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/121934?s=40&amp;v=4</avatar>
@@ -229,9 +224,9 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>32,394</stars>
-      <forks>3,200</forks>
-      <addStars>516</addStars>
+      <stars>32,660</stars>
+      <forks>3,219</forks>
+      <addStars>510</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/63894509?s=40&amp;v=4</avatar>
@@ -267,9 +262,9 @@
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>167,282</stars>
-      <forks>17,499</forks>
-      <addStars>415</addStars>
+      <stars>167,685</stars>
+      <forks>17,533</forks>
+      <addStars>432</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -305,9 +300,9 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>100,623</stars>
-      <forks>14,733</forks>
-      <addStars>412</addStars>
+      <stars>100,942</stars>
+      <forks>14,765</forks>
+      <addStars>417</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1267200?s=40&amp;v=4</avatar>
@@ -343,9 +338,9 @@
       <guid>https://github.com/sirkirby/unifi-mcp</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,454</stars>
-      <forks>199</forks>
-      <addStars>105</addStars>
+      <stars>1,464</stars>
+      <forks>201</forks>
+      <addStars>62</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/740137?s=40&amp;v=4</avatar>
@@ -371,9 +366,9 @@
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>78,544</stars>
-      <forks>60,338</forks>
-      <addStars>708</addStars>
+      <stars>78,578</stars>
+      <forks>60,352</forks>
+      <addStars>568</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/42829555?s=40&amp;v=4</avatar>
@@ -409,9 +404,9 @@
       <guid>https://github.com/NVIDIA/TensorRT-LLM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,342</stars>
-      <forks>3,065</forks>
-      <addStars>10</addStars>
+      <stars>15,345</stars>
+      <forks>3,069</forks>
+      <addStars>14</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/90828364?s=40&amp;v=4</avatar>
@@ -441,15 +436,53 @@
       </contributors>
     </item>
     <item>
+      <title>debpalash/VoiceStudio</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <description>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
+      <guid>https://github.com/debpalash/VoiceStudio</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>134,341</stars>
+      <forks>15,066</forks>
+      <addStars>1,362</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4178343?s=40&amp;v=4</avatar>
+          <name>debpalash</name>
+          <url>https://github.com/debpalash</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/270455167?s=40&amp;v=4</avatar>
+          <name>velixio</name>
+          <url>https://github.com/velixio</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/114888155?s=40&amp;v=4</avatar>
+          <name>DeryFerd</name>
+          <url>https://github.com/DeryFerd</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5299031?s=40&amp;v=4</avatar>
+          <name>kevin9327</name>
+          <url>https://github.com/kevin9327</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>QwenLM/Qwen3-TTS</title>
       <link>https://github.com/QwenLM/Qwen3-TTS</link>
       <description>Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.</description>
       <guid>https://github.com/QwenLM/Qwen3-TTS</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,381</stars>
-      <forks>1,957</forks>
-      <addStars>79</addStars>
+      <stars>15,397</stars>
+      <forks>1,960</forks>
+      <addStars>72</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/22543219?s=40&amp;v=4</avatar>
@@ -470,9 +503,9 @@
       <guid>https://github.com/lcy362/agnes-video-generator</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,317</stars>
-      <forks>437</forks>
-      <addStars>84</addStars>
+      <stars>1,329</stars>
+      <forks>441</forks>
+      <addStars>75</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5205437?s=40&amp;v=4</avatar>
@@ -485,14 +518,14 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/306802937?s=40&amp;v=4</avatar>
-          <name>Khaled97Sho</name>
-          <url>https://github.com/Khaled97Sho</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
           <name>cursoragent</name>
           <url>https://github.com/cursoragent</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/306802937?s=40&amp;v=4</avatar>
+          <name>Khaled97Sho</name>
+          <url>https://github.com/Khaled97Sho</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1020226?s=40&amp;v=4</avatar>
@@ -508,9 +541,9 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>86,809</stars>
-      <forks>7,734</forks>
-      <addStars>336</addStars>
+      <stars>86,910</stars>
+      <forks>7,743</forks>
+      <addStars>315</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
@@ -541,9 +574,9 @@
       <guid>https://github.com/MDX-Tom/gpt-instruct</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,058</stars>
-      <forks>1,653</forks>
-      <addStars>126</addStars>
+      <stars>13,083</stars>
+      <forks>1,655</forks>
+      <addStars>93</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6468993?s=40&amp;v=4</avatar>
@@ -574,9 +607,9 @@
       <guid>https://github.com/usestrix/strix</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>81,735</stars>
-      <forks>9,590</forks>
-      <addStars>206</addStars>
+      <stars>81,781</stars>
+      <forks>9,601</forks>
+      <addStars>215</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/49919286?s=40&amp;v=4</avatar>
@@ -607,9 +640,9 @@
       <guid>https://github.com/K-Dense-AI/scientific-agent-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>61,388</stars>
-      <forks>5,347</forks>
-      <addStars>154</addStars>
+      <stars>61,436</stars>
+      <forks>5,353</forks>
+      <addStars>155</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/9168908?s=40&amp;v=4</avatar>

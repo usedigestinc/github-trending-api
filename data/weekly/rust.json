@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Tue, 22 Dec 2026 23:50:59 GMT",
+  "pubDate": "Wed, 23 Dec 2026 07:16:48 GMT",
   "items": [
     {
       "title": "danieldaeschle/rusty-teams",
@@ -10,9 +10,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,770",
-      "forks": "410",
-      "addStars": "2,750",
+      "stars": "3,797",
+      "forks": "411",
+      "addStars": "2,253",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,834",
-      "forks": "1,088",
-      "addStars": "11,237",
+      "stars": "33,429",
+      "forks": "1,103",
+      "addStars": "11,708",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -84,9 +84,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,244",
-      "forks": "1,005",
-      "addStars": "2,079",
+      "stars": "13,431",
+      "forks": "1,013",
+      "addStars": "2,823",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Minecraft 26.3 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,761",
-      "forks": "2,630",
-      "addStars": "3,261",
+      "stars": "15,832",
+      "forks": "2,636",
+      "addStars": "2,217",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,018",
-      "forks": "623",
-      "addStars": "3,009",
+      "stars": "14,105",
+      "forks": "634",
+      "addStars": "3,217",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,370",
-      "forks": "2,058",
-      "addStars": "4,335",
+      "stars": "24,479",
+      "forks": "2,064",
+      "addStars": "4,045",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,731",
-      "forks": "2,778",
-      "addStars": "760",
+      "stars": "23,811",
+      "forks": "2,782",
+      "addStars": "1,094",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -249,19 +249,24 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,864",
-      "forks": "679",
-      "addStars": "245",
+      "stars": "7,882",
+      "forks": "682",
+      "addStars": "259",
       "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30104542?s=40&v=4",
+          "name": "Kayshen-X",
+          "url": "https://github.com/Kayshen-X"
+        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/162498?s=40&v=4",
           "name": "finiking",
           "url": "https://github.com/finiking"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/30104542?s=40&v=4",
-          "name": "Kayshen-X",
-          "url": "https://github.com/Kayshen-X"
+          "avatar": "https://avatars.githubusercontent.com/u/20532645?s=40&v=4",
+          "name": "ArvinChen9539",
+          "url": "https://github.com/ArvinChen9539"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/60176594?s=40&v=4",
@@ -272,11 +277,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5299031?s=40&v=4",
-          "name": "kevin9327",
-          "url": "https://github.com/kevin9327"
         }
       ]
     },
@@ -286,9 +286,9 @@
       "description": "📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "21,761",
-      "forks": "2,269",
-      "addStars": "354",
+      "stars": "21,762",
+      "forks": "2,270",
+      "addStars": "359",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/323320?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,541",
+      "stars": "3,551",
       "forks": "400",
-      "addStars": "269",
+      "addStars": "290",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "166,765",
-      "forks": "11,914",
-      "addStars": "2,193",
+      "stars": "166,866",
+      "forks": "11,918",
+      "addStars": "2,126",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&v=4",
@@ -387,9 +387,9 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,812",
+      "stars": "36,859",
       "forks": "2,793",
-      "addStars": "970",
+      "addStars": "959",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&v=4",
@@ -419,9 +419,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,440",
-      "forks": "467",
-      "addStars": "836",
+      "stars": "5,463",
+      "forks": "470",
+      "addStars": "797",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,626",
-      "forks": "694",
-      "addStars": "1,115",
+      "stars": "5,690",
+      "forks": "700",
+      "addStars": "1,313",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
