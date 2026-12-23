@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Python Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 07:16:48 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 14:57:41 GMT</pubDate>
     <item>
       <title>NVIDIA/NOCA</title>
       <link>https://github.com/NVIDIA/NOCA</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/NVIDIA/NOCA</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,570</stars>
-      <forks>814</forks>
-      <addStars>2,518</addStars>
+      <stars>10,409</stars>
+      <forks>869</forks>
+      <addStars>2,976</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/75244191?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,506</stars>
-      <forks>767</forks>
-      <addStars>2,312</addStars>
+      <stars>8,787</stars>
+      <forks>792</forks>
+      <addStars>1,059</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1136795?s=40&amp;v=4</avatar>
@@ -87,9 +87,9 @@
       <guid>https://github.com/google/skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>26,860</stars>
-      <forks>2,235</forks>
-      <addStars>117</addStars>
+      <stars>27,022</stars>
+      <forks>2,250</forks>
+      <addStars>430</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/277152880?s=40&amp;v=4</avatar>
@@ -125,9 +125,9 @@
       <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>54,365</stars>
-      <forks>7,789</forks>
-      <addStars>828</addStars>
+      <stars>54,584</stars>
+      <forks>7,802</forks>
+      <addStars>539</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
@@ -158,9 +158,9 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>42,671</stars>
-      <forks>6,763</forks>
-      <addStars>838</addStars>
+      <stars>42,901</stars>
+      <forks>6,781</forks>
+      <addStars>744</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4</avatar>
@@ -191,9 +191,9 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,652</stars>
-      <forks>1,883</forks>
-      <addStars>1,025</addStars>
+      <stars>12,793</stars>
+      <forks>1,895</forks>
+      <addStars>508</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/121934?s=40&amp;v=4</avatar>
@@ -224,9 +224,9 @@
       <guid>https://github.com/google-research/harness2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>32,660</stars>
-      <forks>3,219</forks>
-      <addStars>510</addStars>
+      <stars>32,862</stars>
+      <forks>3,230</forks>
+      <addStars>839</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/63894509?s=40&amp;v=4</avatar>
@@ -262,9 +262,9 @@
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>167,685</stars>
-      <forks>17,533</forks>
-      <addStars>432</addStars>
+      <stars>168,093</stars>
+      <forks>17,565</forks>
+      <addStars>1,255</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -300,9 +300,9 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>100,942</stars>
-      <forks>14,765</forks>
-      <addStars>417</addStars>
+      <stars>101,272</stars>
+      <forks>14,796</forks>
+      <addStars>858</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1267200?s=40&amp;v=4</avatar>
@@ -338,7 +338,7 @@
       <guid>https://github.com/sirkirby/unifi-mcp</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,464</stars>
+      <stars>1,474</stars>
       <forks>201</forks>
       <addStars>62</addStars>
       <contributors>
@@ -366,8 +366,8 @@
       <guid>https://github.com/ZhuLinsen/daily_stock_analysis</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>78,578</stars>
-      <forks>60,352</forks>
+      <stars>78,618</stars>
+      <forks>60,369</forks>
       <addStars>568</addStars>
       <contributors>
         <contributor>
@@ -404,8 +404,8 @@
       <guid>https://github.com/NVIDIA/TensorRT-LLM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,345</stars>
-      <forks>3,069</forks>
+      <stars>15,354</stars>
+      <forks>3,071</forks>
       <addStars>14</addStars>
       <contributors>
         <contributor>
@@ -436,52 +436,14 @@
       </contributors>
     </item>
     <item>
-      <title>debpalash/VoiceStudio</title>
-      <link>https://github.com/debpalash/VoiceStudio</link>
-      <description>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</description>
-      <guid>https://github.com/debpalash/VoiceStudio</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>134,341</stars>
-      <forks>15,066</forks>
-      <addStars>1,362</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4178343?s=40&amp;v=4</avatar>
-          <name>debpalash</name>
-          <url>https://github.com/debpalash</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/270455167?s=40&amp;v=4</avatar>
-          <name>velixio</name>
-          <url>https://github.com/velixio</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/114888155?s=40&amp;v=4</avatar>
-          <name>DeryFerd</name>
-          <url>https://github.com/DeryFerd</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5299031?s=40&amp;v=4</avatar>
-          <name>kevin9327</name>
-          <url>https://github.com/kevin9327</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>QwenLM/Qwen3-TTS</title>
       <link>https://github.com/QwenLM/Qwen3-TTS</link>
       <description>Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Group, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning.</description>
       <guid>https://github.com/QwenLM/Qwen3-TTS</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>15,397</stars>
-      <forks>1,960</forks>
+      <stars>15,418</stars>
+      <forks>1,965</forks>
       <addStars>72</addStars>
       <contributors>
         <contributor>
@@ -503,8 +465,8 @@
       <guid>https://github.com/lcy362/agnes-video-generator</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>1,329</stars>
-      <forks>441</forks>
+      <stars>1,346</stars>
+      <forks>447</forks>
       <addStars>75</addStars>
       <contributors>
         <contributor>
@@ -541,8 +503,8 @@
       <guid>https://github.com/mvanhorn/last30days-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>86,910</stars>
-      <forks>7,743</forks>
+      <stars>86,995</stars>
+      <forks>7,751</forks>
       <addStars>315</addStars>
       <contributors>
         <contributor>
@@ -574,8 +536,8 @@
       <guid>https://github.com/MDX-Tom/gpt-instruct</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,083</stars>
-      <forks>1,655</forks>
+      <stars>13,108</stars>
+      <forks>1,658</forks>
       <addStars>93</addStars>
       <contributors>
         <contributor>
@@ -607,8 +569,8 @@
       <guid>https://github.com/usestrix/strix</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>81,781</stars>
-      <forks>9,601</forks>
+      <stars>81,843</stars>
+      <forks>9,608</forks>
       <addStars>215</addStars>
       <contributors>
         <contributor>
@@ -640,8 +602,8 @@
       <guid>https://github.com/K-Dense-AI/scientific-agent-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>61,436</stars>
-      <forks>5,353</forks>
+      <stars>61,499</stars>
+      <forks>5,356</forks>
       <addStars>155</addStars>
       <contributors>
         <contributor>
