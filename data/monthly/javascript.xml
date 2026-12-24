@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 23:45:03 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 07:28:01 GMT</pubDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>12,929</stars>
-      <forks>1,507</forks>
-      <addStars>4,790</addStars>
+      <stars>12,990</stars>
+      <forks>1,508</forks>
+      <addStars>4,867</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/239646192?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>44,147</stars>
-      <forks>2,908</forks>
-      <addStars>9,706</addStars>
+      <stars>44,207</stars>
+      <forks>2,912</forks>
+      <addStars>9,936</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6067714?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/lemomo-ai/lemo-opuscar</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>32,540</stars>
-      <forks>4,323</forks>
-      <addStars>12,372</addStars>
+      <stars>32,689</stars>
+      <forks>4,343</forks>
+      <addStars>12,417</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/97503247?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/mrdoob/three.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>122,262</stars>
-      <forks>37,464</forks>
-      <addStars>3,144</addStars>
+      <stars>122,415</stars>
+      <forks>37,472</forks>
+      <addStars>3,198</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/97088?s=40&amp;v=4</avatar>
@@ -158,8 +158,8 @@
       <guid>https://github.com/tt-a1i/archify</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>113,689</stars>
-      <forks>7,824</forks>
+      <stars>113,771</stars>
+      <forks>7,816</forks>
       <addStars>15,033</addStars>
       <contributors>
         <contributor>
@@ -191,9 +191,9 @@
       <guid>https://github.com/coreyhaines31/marketingskills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>68,118</stars>
-      <forks>10,207</forks>
-      <addStars>5,977</addStars>
+      <stars>68,184</stars>
+      <forks>10,217</forks>
+      <addStars>5,972</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/34802794?s=40&amp;v=4</avatar>
@@ -229,9 +229,9 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>218,835</stars>
-      <forks>12,946</forks>
-      <addStars>22,311</addStars>
+      <stars>218,999</stars>
+      <forks>12,961</forks>
+      <addStars>22,177</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/137048761?s=40&amp;v=4</avatar>
@@ -267,9 +267,9 @@
       <guid>https://github.com/citrolabs/ego-lite</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>29,498</stars>
-      <forks>1,675</forks>
-      <addStars>5,422</addStars>
+      <stars>29,567</stars>
+      <forks>1,676</forks>
+      <addStars>5,455</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8353464?s=40&amp;v=4</avatar>
@@ -305,9 +305,9 @@
       <guid>https://github.com/jackwener/OpenCLI</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>33,753</stars>
-      <forks>3,286</forks>
-      <addStars>2,614</addStars>
+      <stars>33,763</stars>
+      <forks>3,288</forks>
+      <addStars>2,616</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/30525741?s=40&amp;v=4</avatar>
@@ -343,9 +343,9 @@
       <guid>https://github.com/Anil-matcha/Open-Generative-AI</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>39,969</stars>
-      <forks>7,664</forks>
-      <addStars>4,221</addStars>
+      <stars>40,000</stars>
+      <forks>7,667</forks>
+      <addStars>4,147</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4326215?s=40&amp;v=4</avatar>
@@ -381,9 +381,9 @@
       <guid>https://github.com/affaan-m/ECC</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>327,474</stars>
-      <forks>47,779</forks>
-      <addStars>19,075</addStars>
+      <stars>327,603</stars>
+      <forks>47,781</forks>
+      <addStars>19,161</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/124439313?s=40&amp;v=4</avatar>
@@ -419,9 +419,9 @@
       <guid>https://github.com/eslint/eslint</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>27,767</stars>
-      <forks>5,239</forks>
-      <addStars>207</addStars>
+      <stars>27,797</stars>
+      <forks>5,241</forks>
+      <addStars>213</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/38546?s=40&amp;v=4</avatar>
@@ -457,9 +457,9 @@
       <guid>https://github.com/zarazhangrui/frontend-slides</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>35,029</stars>
-      <forks>2,646</forks>
-      <addStars>2,291</addStars>
+      <stars>35,046</stars>
+      <forks>2,647</forks>
+      <addStars>2,304</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/153693696?s=40&amp;v=4</avatar>
@@ -495,8 +495,8 @@
       <guid>https://github.com/unkwsr/open-aim</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>670</stars>
-      <forks>149</forks>
+      <stars>675</stars>
+      <forks>151</forks>
       <addStars>536</addStars>
       <contributors>
         <contributor>

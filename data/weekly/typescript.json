@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:45:03 GMT",
+  "pubDate": "Thu, 24 Dec 2026 07:28:01 GMT",
   "items": [
     {
       "title": "Leonxlnx/cinetic",
@@ -10,9 +10,9 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,577",
-      "forks": "718",
-      "addStars": "8,028",
+      "stars": "11,876",
+      "forks": "734",
+      "addStars": "9,219",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "24,883",
-      "forks": "2,414",
-      "addStars": "7,768",
+      "stars": "24,974",
+      "forks": "2,424",
+      "addStars": "6,692",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/96719161?s=40&v=4",
@@ -57,19 +57,19 @@
           "url": "https://github.com/GdUniverse"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/71435948?s=40&v=4",
-          "name": "remmylove",
-          "url": "https://github.com/remmylove"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/247457381?s=40&v=4",
           "name": "Plastic-time",
           "url": "https://github.com/Plastic-time"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/266496692?s=40&v=4",
-          "name": "sucipnoto5-bit",
-          "url": "https://github.com/sucipnoto5-bit"
+          "avatar": "https://avatars.githubusercontent.com/u/71435948?s=40&v=4",
+          "name": "remmylove",
+          "url": "https://github.com/remmylove"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/8104662?s=40&v=4",
+          "name": "makoto1995",
+          "url": "https://github.com/makoto1995"
         }
       ]
     },
@@ -79,9 +79,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "207,704",
-      "forks": "13,483",
-      "addStars": "19,518",
+      "stars": "208,967",
+      "forks": "13,568",
+      "addStars": "19,541",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Let's use AI to Earn!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,984",
-      "forks": "5,309",
-      "addStars": "1,713",
+      "stars": "31,003",
+      "forks": "5,319",
+      "addStars": "1,590",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30893307?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Your AI workspace for models, agents, and productivity.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "54,749",
-      "forks": "5,439",
-      "addStars": "319",
+      "stars": "54,760",
+      "forks": "5,442",
+      "addStars": "334",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8253512?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "BookOrbit: Your Reading Space",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,890",
-      "forks": "679",
-      "addStars": "743",
+      "stars": "8,899",
+      "forks": "680",
+      "addStars": "760",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18559658?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "145,560",
-      "forks": "21,507",
-      "addStars": "1,340",
+      "stars": "145,588",
+      "forks": "21,512",
+      "addStars": "1,292",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/19957?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "123,753",
-      "forks": "8,060",
-      "addStars": "2,114",
+      "stars": "123,787",
+      "forks": "8,062",
+      "addStars": "2,189",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/27055614?s=40&v=4",
@@ -281,9 +281,9 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "16,720",
-      "forks": "1,658",
-      "addStars": "1,497",
+      "stars": "16,893",
+      "forks": "1,673",
+      "addStars": "1,617",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24760907?s=40&v=4",
@@ -296,19 +296,19 @@
           "url": "https://github.com/wildcatDownstairs"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5108773?s=40&v=4",
-          "name": "dengliu",
-          "url": "https://github.com/dengliu"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/72485427?s=40&v=4",
           "name": "audichuang",
           "url": "https://github.com/audichuang"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47634756?s=40&v=4",
-          "name": "arookieofc",
-          "url": "https://github.com/arookieofc"
+          "avatar": "https://avatars.githubusercontent.com/u/5108773?s=40&v=4",
+          "name": "dengliu",
+          "url": "https://github.com/dengliu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10739460?s=40&v=4",
+          "name": "mansur-akhmadi",
+          "url": "https://github.com/mansur-akhmadi"
         }
       ]
     },
@@ -318,9 +318,9 @@
       "description": "Agent workspace built on Cloudflare Workers for creating documents, building apps, and running agents with your company’s context and systems.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "12,200",
+      "stars": "12,201",
       "forks": "1,542",
-      "addStars": "171",
+      "addStars": "168",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4001805?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "autonomous red teaming platform; multi-agent offensive-security meta-harness",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "7,541",
-      "forks": "1,640",
-      "addStars": "257",
+      "stars": "7,553",
+      "forks": "1,644",
+      "addStars": "280",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1159087?s=40&v=4",
@@ -392,9 +392,9 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "15,093",
-      "forks": "1,658",
-      "addStars": "331",
+      "stars": "15,096",
+      "forks": "1,660",
+      "addStars": "349",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1593821?s=40&v=4",
@@ -424,9 +424,9 @@
       "description": "An open-source database of AI models.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "8,074",
-      "forks": "2,472",
-      "addStars": "113",
+      "stars": "8,084",
+      "forks": "2,474",
+      "addStars": "120",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/63023139?s=40&v=4",
@@ -446,8 +446,8 @@
       "description": "Jitsi Meet - Secure, Simple and Scalable Video Conferences that you use as a standalone app or embed in your web application.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "30,494",
-      "forks": "8,240",
+      "stars": "30,496",
+      "forks": "8,241",
       "addStars": "73",
       "contributors": [
         {
@@ -483,9 +483,9 @@
       "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "72,317",
-      "forks": "8,221",
-      "addStars": "228",
+      "stars": "72,325",
+      "forks": "8,227",
+      "addStars": "223",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/7799382?s=40&v=4",
@@ -520,9 +520,9 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "26,800",
-      "forks": "3,356",
-      "addStars": "562",
+      "stars": "26,819",
+      "forks": "3,360",
+      "addStars": "564",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6551176?s=40&v=4",
@@ -557,8 +557,8 @@
       "description": "The toolchain for agent-written machine code",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,020",
-      "forks": "377",
+      "stars": "6,024",
+      "forks": "379",
       "addStars": "372",
       "contributors": [
         {
@@ -594,8 +594,8 @@
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "100,726",
-      "forks": "54,608",
+      "stars": "100,731",
+      "forks": "54,609",
       "addStars": "143",
       "contributors": [
         {

@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Rust Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 23:45:03 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 07:28:01 GMT</pubDate>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>13,809</stars>
-      <forks>1,031</forks>
-      <addStars>2,823</addStars>
+      <stars>13,865</stars>
+      <forks>1,037</forks>
+      <addStars>3,416</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>34,584</stars>
-      <forks>1,127</forks>
-      <addStars>11,708</addStars>
+      <stars>35,168</stars>
+      <forks>1,148</forks>
+      <addStars>11,651</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/anomalyco/rune</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>14,250</stars>
-      <forks>642</forks>
-      <addStars>3,217</addStars>
+      <stars>14,312</stars>
+      <forks>645</forks>
+      <addStars>3,396</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4</avatar>
@@ -115,9 +115,9 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>23,957</stars>
-      <forks>2,791</forks>
-      <addStars>1,094</addStars>
+      <stars>23,982</stars>
+      <forks>2,794</forks>
+      <addStars>1,315</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4</avatar>
@@ -148,9 +148,9 @@
       <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>24,711</stars>
-      <forks>2,088</forks>
-      <addStars>4,045</addStars>
+      <stars>24,794</stars>
+      <forks>2,097</forks>
+      <addStars>3,718</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4</avatar>
@@ -168,9 +168,9 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/173187461?s=40&amp;v=4</avatar>
-          <name>RafaelK-F</name>
-          <url>https://github.com/RafaelK-F</url>
+          <avatar>https://avatars.githubusercontent.com/u/47555435?s=40&amp;v=4</avatar>
+          <name>AdzerKI</name>
+          <url>https://github.com/AdzerKI</url>
         </contributor>
       </contributors>
     </item>
@@ -181,9 +181,9 @@
       <guid>https://github.com/ZSeven-W/op-studio</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>7,921</stars>
-      <forks>686</forks>
-      <addStars>259</addStars>
+      <stars>7,954</stars>
+      <forks>688</forks>
+      <addStars>301</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/30104542?s=40&amp;v=4</avatar>
@@ -219,9 +219,9 @@
       <guid>https://github.com/horizon-rust/horizon</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,967</stars>
-      <forks>2,653</forks>
-      <addStars>2,217</addStars>
+      <stars>15,988</stars>
+      <forks>2,658</forks>
+      <addStars>1,456</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -257,9 +257,9 @@
       <guid>https://github.com/danieldaeschle/rusty-teams</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>3,856</stars>
-      <forks>420</forks>
-      <addStars>2,253</addStars>
+      <stars>3,866</stars>
+      <forks>425</forks>
+      <addStars>1,597</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/30751516?s=40&amp;v=4</avatar>
@@ -289,48 +289,15 @@
       </contributors>
     </item>
     <item>
-      <title>fabio-rovai/open-ontologies</title>
-      <link>https://github.com/fabio-rovai/open-ontologies</link>
-      <description>Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.</description>
-      <guid>https://github.com/fabio-rovai/open-ontologies</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>3,564</stars>
-      <forks>403</forks>
-      <addStars>290</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/146086869?s=40&amp;v=4</avatar>
-          <name>fabio-rovai</name>
-          <url>https://github.com/fabio-rovai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4</avatar>
-          <name>rudycelekli</name>
-          <url>https://github.com/rudycelekli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/237984?s=40&amp;v=4</avatar>
-          <name>MatthewYe</name>
-          <url>https://github.com/MatthewYe</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>anomalyco/opencode</title>
       <link>https://github.com/anomalyco/opencode</link>
       <description>The open source coding agent.</description>
       <guid>https://github.com/anomalyco/opencode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>235,671</stars>
-      <forks>32,537</forks>
-      <addStars>2,338</addStars>
+      <stars>235,769</stars>
+      <forks>32,552</forks>
+      <addStars>2,339</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4</avatar>
@@ -361,9 +328,9 @@
       <guid>https://github.com/trycua/cua</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>36,926</stars>
-      <forks>2,801</forks>
-      <addStars>959</addStars>
+      <stars>36,955</stars>
+      <forks>2,808</forks>
+      <addStars>932</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/195596869?s=40&amp;v=4</avatar>
@@ -394,9 +361,9 @@
       <guid>https://github.com/ardia-browser/ardia</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,822</stars>
-      <forks>721</forks>
-      <addStars>1,313</addStars>
+      <stars>5,853</stars>
+      <forks>723</forks>
+      <addStars>1,374</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4</avatar>
@@ -432,9 +399,9 @@
       <guid>https://github.com/ruvnet/RuView</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>110,031</stars>
-      <forks>14,177</forks>
-      <addStars>2,573</addStars>
+      <stars>110,229</stars>
+      <forks>14,188</forks>
+      <addStars>2,572</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4</avatar>

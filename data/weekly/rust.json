@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:45:03 GMT",
+  "pubDate": "Thu, 24 Dec 2026 07:28:01 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,9 +10,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "13,809",
-      "forks": "1,031",
-      "addStars": "2,823",
+      "stars": "13,865",
+      "forks": "1,037",
+      "addStars": "3,416",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,584",
-      "forks": "1,127",
-      "addStars": "11,708",
+      "stars": "35,168",
+      "forks": "1,148",
+      "addStars": "11,651",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,250",
-      "forks": "642",
-      "addStars": "3,217",
+      "stars": "14,312",
+      "forks": "645",
+      "addStars": "3,396",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,957",
-      "forks": "2,791",
-      "addStars": "1,094",
+      "stars": "23,982",
+      "forks": "2,794",
+      "addStars": "1,315",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,711",
-      "forks": "2,088",
-      "addStars": "4,045",
+      "stars": "24,794",
+      "forks": "2,097",
+      "addStars": "3,718",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -163,9 +163,9 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/173187461?s=40&v=4",
-          "name": "RafaelK-F",
-          "url": "https://github.com/RafaelK-F"
+          "avatar": "https://avatars.githubusercontent.com/u/47555435?s=40&v=4",
+          "name": "AdzerKI",
+          "url": "https://github.com/AdzerKI"
         }
       ]
     },
@@ -175,9 +175,9 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,921",
-      "forks": "686",
-      "addStars": "259",
+      "stars": "7,954",
+      "forks": "688",
+      "addStars": "301",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30104542?s=40&v=4",
@@ -212,9 +212,9 @@
       "description": "Minecraft 26.4 rewritten in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,967",
-      "forks": "2,653",
-      "addStars": "2,217",
+      "stars": "15,988",
+      "forks": "2,658",
+      "addStars": "1,456",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,856",
-      "forks": "420",
-      "addStars": "2,253",
+      "stars": "3,866",
+      "forks": "425",
+      "addStars": "1,597",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30751516?s=40&v=4",
@@ -281,46 +281,14 @@
       ]
     },
     {
-      "title": "fabio-rovai/open-ontologies",
-      "url": "https://github.com/fabio-rovai/open-ontologies",
-      "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "3,564",
-      "forks": "403",
-      "addStars": "290",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&v=4",
-          "name": "fabio-rovai",
-          "url": "https://github.com/fabio-rovai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/237984?s=40&v=4",
-          "name": "MatthewYe",
-          "url": "https://github.com/MatthewYe"
-        }
-      ]
-    },
-    {
       "title": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "235,671",
-      "forks": "32,537",
-      "addStars": "2,338",
+      "stars": "235,769",
+      "forks": "32,552",
+      "addStars": "2,339",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -350,9 +318,9 @@
       "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "36,926",
-      "forks": "2,801",
-      "addStars": "959",
+      "stars": "36,955",
+      "forks": "2,808",
+      "addStars": "932",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&v=4",
@@ -382,9 +350,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,822",
-      "forks": "721",
-      "addStars": "1,313",
+      "stars": "5,853",
+      "forks": "723",
+      "addStars": "1,374",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
@@ -419,9 +387,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,031",
-      "forks": "14,177",
-      "addStars": "2,573",
+      "stars": "110,229",
+      "forks": "14,188",
+      "addStars": "2,572",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",

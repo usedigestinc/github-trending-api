@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Wed, 23 Dec 2026 23:45:03 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 07:28:01 GMT</pubDate>
     <item>
       <title>aquasecurity/trivy</title>
       <link>https://github.com/aquasecurity/trivy</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/aquasecurity/trivy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,325</stars>
-      <forks>1,122</forks>
-      <addStars>1,065</addStars>
+      <stars>41,337</stars>
+      <forks>1,123</forks>
+      <addStars>1,025</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2253692?s=40&amp;v=4</avatar>
@@ -44,8 +44,8 @@
       <guid>https://github.com/aldinokemal/go-whatsapp-web-multidevice</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,335</stars>
-      <forks>1,306</forks>
+      <stars>5,339</stars>
+      <forks>1,307</forks>
       <addStars>116</addStars>
       <contributors>
         <contributor>
@@ -82,9 +82,9 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,973</stars>
-      <forks>240</forks>
-      <addStars>773</addStars>
+      <stars>2,008</stars>
+      <forks>242</forks>
+      <addStars>815</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/sundowndev/phoneinfoga</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>19,083</stars>
-      <forks>6,675</forks>
-      <addStars>188</addStars>
+      <stars>19,088</stars>
+      <forks>6,678</forks>
+      <addStars>158</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/16480203?s=40&amp;v=4</avatar>
@@ -153,7 +153,7 @@
       <guid>https://github.com/podman-container-tools/podman</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>33,598</stars>
+      <stars>33,599</stars>
       <forks>3,538</forks>
       <addStars>89</addStars>
       <contributors>
@@ -186,9 +186,9 @@
       <guid>https://github.com/Armur-Ai/Pentest-Swarm-AI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,814</stars>
+      <stars>3,818</stars>
       <forks>760</forks>
-      <addStars>256</addStars>
+      <addStars>249</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/26513717?s=40&amp;v=4</avatar>
@@ -220,13 +220,13 @@
     <item>
       <title>t8y2/motty</title>
       <link>https://github.com/t8y2/motty</link>
-      <description>SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.</description>
+      <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
       <guid>https://github.com/t8y2/motty</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>5,382</stars>
-      <forks>504</forks>
-      <addStars>971</addStars>
+      <stars>5,440</stars>
+      <forks>513</forks>
+      <addStars>972</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4</avatar>
@@ -262,9 +262,9 @@
       <guid>https://github.com/betterleaks/betterleaks</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>3,675</stars>
+      <stars>3,680</stars>
       <forks>285</forks>
-      <addStars>319</addStars>
+      <addStars>324</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/15034943?s=40&amp;v=4</avatar>
@@ -282,9 +282,9 @@
           <url>https://github.com/rgmz</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20135619?s=40&amp;v=4</avatar>
-          <name>joeleonjr</name>
-          <url>https://github.com/joeleonjr</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -295,9 +295,9 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>191,210</stars>
-      <forks>19,857</forks>
-      <addStars>946</addStars>
+      <stars>191,239</stars>
+      <forks>19,848</forks>
+      <addStars>950</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2372640?s=40&amp;v=4</avatar>
@@ -333,9 +333,9 @@
       <guid>https://github.com/eugenioenko/ttt</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,474</stars>
-      <forks>183</forks>
-      <addStars>166</addStars>
+      <stars>1,476</stars>
+      <forks>185</forks>
+      <addStars>135</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/17834212?s=40&amp;v=4</avatar>
@@ -366,8 +366,8 @@
       <guid>https://github.com/istio/istio</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>38,638</stars>
-      <forks>8,521</forks>
+      <stars>38,639</stars>
+      <forks>8,523</forks>
       <addStars>50</addStars>
       <contributors>
         <contributor>
@@ -404,9 +404,9 @@
       <guid>https://github.com/dagucloud/dagu</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>4,910</stars>
-      <forks>498</forks>
-      <addStars>72</addStars>
+      <stars>4,912</stars>
+      <forks>500</forks>
+      <addStars>76</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1475839?s=40&amp;v=4</avatar>
@@ -424,9 +424,9 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15062343?s=40&amp;v=4</avatar>
-          <name>751836594</name>
-          <url>https://github.com/751836594</url>
+          <avatar>https://avatars.githubusercontent.com/u/82875882?s=40&amp;v=4</avatar>
+          <name>pcbeingused33</name>
+          <url>https://github.com/pcbeingused33</url>
         </contributor>
       </contributors>
     </item>
@@ -437,7 +437,7 @@
       <guid>https://github.com/gofiber/fiber</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,180</stars>
+      <stars>41,185</stars>
       <forks>2,199</forks>
       <addStars>551</addStars>
       <contributors>
@@ -470,9 +470,9 @@
       <guid>https://github.com/meshery/meshery</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,647</stars>
-      <forks>4,622</forks>
-      <addStars>128</addStars>
+      <stars>12,651</stars>
+      <forks>4,625</forks>
+      <addStars>132</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4</avatar>
@@ -508,9 +508,9 @@
       <guid>https://github.com/mudler/LocalAI</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>51,107</stars>
-      <forks>4,736</forks>
-      <addStars>221</addStars>
+      <stars>51,116</stars>
+      <forks>4,735</forks>
+      <addStars>230</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2420543?s=40&amp;v=4</avatar>
@@ -536,7 +536,7 @@
       <guid>https://github.com/keploy/keploy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>20,478</stars>
+      <stars>20,482</stars>
       <forks>2,528</forks>
       <addStars>278</addStars>
       <contributors>
@@ -574,9 +574,9 @@
       <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,237</stars>
-      <forks>537</forks>
-      <addStars>267</addStars>
+      <stars>2,264</stars>
+      <forks>541</forks>
+      <addStars>270</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4</avatar>
@@ -607,8 +607,8 @@
       <guid>https://github.com/go-gitea/gitea</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>59,807</stars>
-      <forks>7,568</forks>
+      <stars>59,817</stars>
+      <forks>7,571</forks>
       <addStars>170</addStars>
       <contributors>
         <contributor>
@@ -645,9 +645,9 @@
       <guid>https://github.com/pocket-id/pocket-id</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>11,186</stars>
+      <stars>11,192</stars>
       <forks>388</forks>
-      <addStars>196</addStars>
+      <addStars>200</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/58886915?s=40&amp;v=4</avatar>

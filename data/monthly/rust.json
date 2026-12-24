@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Wed, 23 Dec 2026 23:45:03 GMT",
+  "pubDate": "Thu, 24 Dec 2026 07:28:01 GMT",
   "items": [
     {
       "title": "anomalyco/rune",
@@ -10,9 +10,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,250",
-      "forks": "642",
-      "addStars": "6,230",
+      "stars": "14,312",
+      "forks": "645",
+      "addStars": "6,430",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "137,236",
-      "forks": "22,704",
-      "addStars": "6,591",
+      "stars": "137,313",
+      "forks": "22,710",
+      "addStars": "6,628",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,496",
-      "forks": "477",
-      "addStars": "2,223",
+      "stars": "5,520",
+      "forks": "482",
+      "addStars": "2,231",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,712",
-      "forks": "3,504",
-      "addStars": "5,753",
+      "stars": "72,721",
+      "forks": "3,507",
+      "addStars": "5,794",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
@@ -153,8 +153,8 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,031",
-      "forks": "14,177",
+      "stars": "110,229",
+      "forks": "14,188",
       "addStars": "5,411",
       "contributors": [
         {
@@ -185,9 +185,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,711",
-      "forks": "2,088",
-      "addStars": "16,189",
+      "stars": "24,794",
+      "forks": "2,097",
+      "addStars": "16,573",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -205,9 +205,9 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/173187461?s=40&v=4",
-          "name": "RafaelK-F",
-          "url": "https://github.com/RafaelK-F"
+          "avatar": "https://avatars.githubusercontent.com/u/47555435?s=40&v=4",
+          "name": "AdzerKI",
+          "url": "https://github.com/AdzerKI"
         }
       ]
     },
@@ -217,9 +217,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,584",
-      "forks": "1,127",
-      "addStars": "30,310",
+      "stars": "35,168",
+      "forks": "1,148",
+      "addStars": "31,784",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,601",
-      "forks": "357",
-      "addStars": "5,382",
+      "stars": "6,648",
+      "forks": "362",
+      "addStars": "5,337",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,166",
+      "stars": "24,181",
       "forks": "3,407",
-      "addStars": "4,687",
+      "addStars": "4,703",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -328,9 +328,9 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,782",
-      "forks": "5,246",
-      "addStars": "914",
+      "stars": "50,790",
+      "forks": "5,251",
+      "addStars": "930",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2694663?s=40&v=4",
@@ -365,9 +365,9 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,030",
-      "forks": "2,710",
-      "addStars": "1,628",
+      "stars": "27,047",
+      "forks": "2,713",
+      "addStars": "1,611",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&v=4",
@@ -402,9 +402,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,957",
-      "forks": "2,791",
-      "addStars": "1,818",
+      "stars": "23,982",
+      "forks": "2,794",
+      "addStars": "2,037",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -434,8 +434,8 @@
       "description": "A high-performance observability data pipeline.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "23,198",
-      "forks": "2,501",
+      "stars": "23,203",
+      "forks": "2,500",
       "addStars": "386",
       "contributors": [
         {
@@ -466,9 +466,9 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,592",
-      "forks": "301",
-      "addStars": "4,532",
+      "stars": "7,647",
+      "forks": "305",
+      "addStars": "4,629",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
