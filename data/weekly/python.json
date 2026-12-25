@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Fri, 25 Dec 2026 07:41:15 GMT",
+  "pubDate": "Fri, 25 Dec 2026 19:20:25 GMT",
   "items": [
     {
       "title": "kalil0321/reverse-api-engineer",
@@ -10,8 +10,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,508",
-      "forks": "979",
+      "stars": "11,266",
+      "forks": "1,049",
       "addStars": "3,416",
       "contributors": [
         {
@@ -42,168 +42,13 @@
       ]
     },
     {
-      "title": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "8,096",
-      "forks": "800",
-      "addStars": "2,406",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
-          "name": "philschmid",
-          "url": "https://github.com/philschmid"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
-          "name": "markmcd",
-          "url": "https://github.com/markmcd"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
-          "name": "Giom-V",
-          "url": "https://github.com/Giom-V"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&v=4",
-          "name": "thorwebdev",
-          "url": "https://github.com/thorwebdev"
-        }
-      ]
-    },
-    {
-      "title": "HKUDS/Vibe-Trading",
-      "url": "https://github.com/HKUDS/Vibe-Trading",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "43,557",
-      "forks": "6,852",
-      "addStars": "3,183",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
-          "name": "warren618",
-          "url": "https://github.com/warren618"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
-          "name": "shadowinlife",
-          "url": "https://github.com/shadowinlife"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
-          "name": "he-yufeng",
-          "url": "https://github.com/he-yufeng"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "sickn33/agentic-awesome-skills",
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "54,975",
-      "forks": "7,864",
-      "addStars": "3,231",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/184072420?s=40&v=4",
-          "name": "sickn33",
-          "url": "https://github.com/sickn33"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/188885273?s=40&v=4",
-          "name": "sck000",
-          "url": "https://github.com/sck000"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/84014263?s=40&v=4",
-          "name": "WHOISABHISHEKADHIKARI",
-          "url": "https://github.com/WHOISABHISHEKADHIKARI"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "0x4m4/hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "16,766",
-      "forks": "3,398",
-      "addStars": "2,115",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
-          "name": "0x4m4",
-          "url": "https://github.com/0x4m4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24130283?s=40&v=4",
-          "name": "aoxley",
-          "url": "https://github.com/aoxley"
-        }
-      ]
-    },
-    {
-      "title": "commaai/openpilot",
-      "url": "https://github.com/commaai/openpilot",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "66,778",
-      "forks": "11,713",
-      "addStars": "1,845",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
-          "name": "adeebshihadeh",
-          "url": "https://github.com/adeebshihadeh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25857203?s=40&v=4",
-          "name": "sshane",
-          "url": "https://github.com/sshane"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/27770?s=40&v=4",
-          "name": "deanlee",
-          "url": "https://github.com/deanlee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1314752?s=40&v=4",
-          "name": "pd0wm",
-          "url": "https://github.com/pd0wm"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6804392?s=40&v=4",
-          "name": "haraschax",
-          "url": "https://github.com/haraschax"
-        }
-      ]
-    },
-    {
       "title": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,072",
-      "forks": "1,931",
+      "stars": "13,198",
+      "forks": "1,942",
       "addStars": "2,487",
       "contributors": [
         {
@@ -229,34 +74,88 @@
       ]
     },
     {
-      "title": "BitterSecurity/Decepticon",
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "title": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "23,702",
-      "forks": "4,038",
-      "addStars": "4,863",
+      "stars": "43,702",
+      "forks": "6,863",
+      "addStars": "3,183",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
-          "name": "PurpleCHOIms",
-          "url": "https://github.com/PurpleCHOIms"
+          "avatar": "https://avatars.githubusercontent.com/u/127300695?s=40&v=4",
+          "name": "warren618",
+          "url": "https://github.com/warren618"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
-          "name": "NetVar1337",
-          "url": "https://github.com/NetVar1337"
+          "avatar": "https://avatars.githubusercontent.com/u/2840631?s=40&v=4",
+          "name": "shadowinlife",
+          "url": "https://github.com/shadowinlife"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40085740?s=40&v=4",
+          "name": "he-yufeng",
+          "url": "https://github.com/he-yufeng"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "8,187",
+      "forks": "807",
+      "addStars": "2,406",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
+          "name": "philschmid",
+          "url": "https://github.com/philschmid"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
-          "name": "ChazyTheBest",
-          "url": "https://github.com/ChazyTheBest"
+          "avatar": "https://avatars.githubusercontent.com/u/109308?s=40&v=4",
+          "name": "markmcd",
+          "url": "https://github.com/markmcd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3638972?s=40&v=4",
+          "name": "Giom-V",
+          "url": "https://github.com/Giom-V"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5748289?s=40&v=4",
+          "name": "thorwebdev",
+          "url": "https://github.com/thorwebdev"
+        }
+      ]
+    },
+    {
+      "title": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "16,835",
+      "forks": "3,411",
+      "addStars": "2,115",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/127080303?s=40&v=4",
+          "name": "0x4m4",
+          "url": "https://github.com/0x4m4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24130283?s=40&v=4",
+          "name": "aoxley",
+          "url": "https://github.com/aoxley"
         }
       ]
     },
@@ -266,8 +165,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,264",
-      "forks": "3,270",
+      "stars": "33,333",
+      "forks": "3,273",
       "addStars": "4,010",
       "contributors": [
         {
@@ -298,72 +197,13 @@
       ]
     },
     {
-      "title": "MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
-      "url": "https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-2x-DGX-Sparks",
-      "description": "DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "804",
-      "forks": "157",
-      "addStars": "102",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/83042094?s=40&v=4",
-          "name": "MiaAI-Lab",
-          "url": "https://github.com/MiaAI-Lab"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/76170012?s=40&v=4",
-          "name": "hecisaza",
-          "url": "https://github.com/hecisaza"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20738?s=40&v=4",
-          "name": "krunkosaurus",
-          "url": "https://github.com/krunkosaurus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20418690?s=40&v=4",
-          "name": "laidick",
-          "url": "https://github.com/laidick"
-        }
-      ]
-    },
-    {
-      "title": "t3dotgg/tstack",
-      "url": "https://github.com/t3dotgg/tstack",
-      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "5,441",
-      "forks": "439",
-      "addStars": "663",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
-          "name": "t3dotgg",
-          "url": "https://github.com/t3dotgg"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
       "title": "hacksider/Deep-Live-Cam",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,164",
-      "forks": "14,863",
+      "stars": "102,298",
+      "forks": "14,875",
       "addStars": "2,093",
       "contributors": [
         {
@@ -394,98 +234,61 @@
       ]
     },
     {
-      "title": "mbillow/localthings",
-      "url": "https://github.com/mbillow/localthings",
-      "description": "Control your Samsung appliances from Home Assistant over your home network, with no cloud account.",
+      "title": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "2,126",
-      "forks": "229",
-      "addStars": "232",
+      "stars": "66,796",
+      "forks": "11,717",
+      "addStars": "1,845",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8651166?s=40&v=4",
-          "name": "mbillow",
-          "url": "https://github.com/mbillow"
+          "avatar": "https://avatars.githubusercontent.com/u/8762862?s=40&v=4",
+          "name": "adeebshihadeh",
+          "url": "https://github.com/adeebshihadeh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/25415840?s=40&v=4",
-          "name": "perseus177",
-          "url": "https://github.com/perseus177"
+          "avatar": "https://avatars.githubusercontent.com/u/25857203?s=40&v=4",
+          "name": "sshane",
+          "url": "https://github.com/sshane"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/37281333?s=40&v=4",
-          "name": "roweboat123",
-          "url": "https://github.com/roweboat123"
+          "avatar": "https://avatars.githubusercontent.com/u/27770?s=40&v=4",
+          "name": "deanlee",
+          "url": "https://github.com/deanlee"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/848627?s=40&v=4",
-          "name": "antiremy",
-          "url": "https://github.com/antiremy"
+          "avatar": "https://avatars.githubusercontent.com/u/1314752?s=40&v=4",
+          "name": "pd0wm",
+          "url": "https://github.com/pd0wm"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/32430809?s=40&v=4",
-          "name": "Metal-Eagle",
-          "url": "https://github.com/Metal-Eagle"
+          "avatar": "https://avatars.githubusercontent.com/u/6804392?s=40&v=4",
+          "name": "haraschax",
+          "url": "https://github.com/haraschax"
         }
       ]
     },
     {
-      "title": "Wan-Video/Wan2.2",
-      "url": "https://github.com/Wan-Video/Wan2.2",
-      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "title": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,760",
-      "forks": "2,981",
-      "addStars": "582",
+      "stars": "23,889",
+      "forks": "4,070",
+      "addStars": "4,863",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
-          "name": "WanX-Video-1",
-          "url": "https://github.com/WanX-Video-1"
+          "avatar": "https://avatars.githubusercontent.com/u/31537001?s=40&v=4",
+          "name": "PurpleCHOIms",
+          "url": "https://github.com/PurpleCHOIms"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/134917139?s=40&v=4",
-          "name": "Steven-SWZhang",
-          "url": "https://github.com/Steven-SWZhang"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182334647?s=40&v=4",
-          "name": "kelseyee",
-          "url": "https://github.com/kelseyee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7591860?s=40&v=4",
-          "name": "suruoxi",
-          "url": "https://github.com/suruoxi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/37302878?s=40&v=4",
-          "name": "helloyongyang",
-          "url": "https://github.com/helloyongyang"
-        }
-      ]
-    },
-    {
-      "title": "debpalash/VoiceStudio",
-      "url": "https://github.com/debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "135,363",
-      "forks": "15,173",
-      "addStars": "5,925",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
-          "name": "debpalash",
-          "url": "https://github.com/debpalash"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/270455167?s=40&v=4",
-          "name": "velixio",
-          "url": "https://github.com/velixio"
+          "avatar": "https://avatars.githubusercontent.com/u/89574102?s=40&v=4",
+          "name": "NetVar1337",
+          "url": "https://github.com/NetVar1337"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -493,14 +296,36 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/114888155?s=40&v=4",
-          "name": "DeryFerd",
-          "url": "https://github.com/DeryFerd"
+          "avatar": "https://avatars.githubusercontent.com/u/654229?s=40&v=4",
+          "name": "ChazyTheBest",
+          "url": "https://github.com/ChazyTheBest"
+        }
+      ]
+    },
+    {
+      "title": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "30,247",
+      "forks": "6,842",
+      "addStars": "834",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17039389?s=40&v=4",
+          "name": "harupy",
+          "url": "https://github.com/harupy"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5299031?s=40&v=4",
-          "name": "kevin9327",
-          "url": "https://github.com/kevin9327"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31463517?s=40&v=4",
+          "name": "B-Step62",
+          "url": "https://github.com/B-Step62"
         }
       ]
     },
@@ -510,8 +335,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,567",
-      "forks": "2,277",
+      "stars": "27,651",
+      "forks": "2,286",
       "addStars": "1,076",
       "contributors": [
         {
@@ -542,56 +367,61 @@
       ]
     },
     {
-      "title": "openai/openai-python",
-      "url": "https://github.com/openai/openai-python",
-      "description": "The official Python library for the OpenAI API",
+      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "32,446",
-      "forks": "5,237",
-      "addStars": "106",
+      "stars": "171,514",
+      "forks": "17,852",
+      "addStars": "5,998",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/107565488?s=40&v=4",
-          "name": "stainless-bot",
-          "url": "https://github.com/stainless-bot"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/323319819?s=40&v=4",
-          "name": "marcuswood-oai",
-          "url": "https://github.com/marcuswood-oai"
+          "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
+          "name": "viettranx",
+          "url": "https://github.com/viettranx"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/323302876?s=40&v=4",
-          "name": "markstuart-oai",
-          "url": "https://github.com/markstuart-oai"
+          "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
+          "name": "mrgoonie",
+          "url": "https://github.com/mrgoonie"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/269036200?s=40&v=4",
-          "name": "jbeckwith-oai",
-          "url": "https://github.com/jbeckwith-oai"
+          "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
+          "name": "clark-cant",
+          "url": "https://github.com/clark-cant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/45848842?s=40&v=4",
+          "name": "fivvvvvv",
+          "url": "https://github.com/fivvvvvv"
         }
       ]
     },
     {
-      "title": "lcy362/agnes-video-generator",
-      "url": "https://github.com/lcy362/agnes-video-generator",
-      "description": "Free AI video generator — open-source & self-hosted. Text/image to 4–12s 720P clips and multi-shot stories with free TTS narration + subtitles. No subscription, no watermark, no GPU. Powered by Agnes AI.",
+      "title": "debpalash/VoiceStudio",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "1,396",
-      "forks": "461",
-      "addStars": "455",
+      "stars": "135,575",
+      "forks": "15,203",
+      "addStars": "5,925",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5205437?s=40&v=4",
-          "name": "lcy362",
-          "url": "https://github.com/lcy362"
+          "avatar": "https://avatars.githubusercontent.com/u/4178343?s=40&v=4",
+          "name": "debpalash",
+          "url": "https://github.com/debpalash"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/270455167?s=40&v=4",
+          "name": "velixio",
+          "url": "https://github.com/velixio"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -599,14 +429,253 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/306802937?s=40&v=4",
-          "name": "Khaled97Sho",
-          "url": "https://github.com/Khaled97Sho"
+          "avatar": "https://avatars.githubusercontent.com/u/114888155?s=40&v=4",
+          "name": "DeryFerd",
+          "url": "https://github.com/DeryFerd"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1020226?s=40&v=4",
-          "name": "p-w",
-          "url": "https://github.com/p-w"
+          "avatar": "https://avatars.githubusercontent.com/u/5299031?s=40&v=4",
+          "name": "kevin9327",
+          "url": "https://github.com/kevin9327"
+        }
+      ]
+    },
+    {
+      "title": "pydantic/pydantic",
+      "url": "https://github.com/pydantic/pydantic",
+      "description": "Data validation using Python type hints",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "30,452",
+      "forks": "3,420",
+      "addStars": "507",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
+          "name": "samuelcolvin",
+          "url": "https://github.com/samuelcolvin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65306057?s=40&v=4",
+          "name": "Viicos",
+          "url": "https://github.com/Viicos"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/54324534?s=40&v=4",
+          "name": "sydney-runkle",
+          "url": "https://github.com/sydney-runkle"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35119617?s=40&v=4",
+          "name": "dmontagu",
+          "url": "https://github.com/dmontagu"
+        }
+      ]
+    },
+    {
+      "title": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "20,811",
+      "forks": "2,987",
+      "addStars": "582",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199940953?s=40&v=4",
+          "name": "WanX-Video-1",
+          "url": "https://github.com/WanX-Video-1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134917139?s=40&v=4",
+          "name": "Steven-SWZhang",
+          "url": "https://github.com/Steven-SWZhang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/182334647?s=40&v=4",
+          "name": "kelseyee",
+          "url": "https://github.com/kelseyee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7591860?s=40&v=4",
+          "name": "suruoxi",
+          "url": "https://github.com/suruoxi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37302878?s=40&v=4",
+          "name": "helloyongyang",
+          "url": "https://github.com/helloyongyang"
+        }
+      ]
+    },
+    {
+      "title": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "41,355",
+      "forks": "3,918",
+      "addStars": "1,518",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11807284?s=40&v=4",
+          "name": "ahujasid",
+          "url": "https://github.com/ahujasid"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28426666?s=40&v=4",
+          "name": "ElgoogUdiab",
+          "url": "https://github.com/ElgoogUdiab"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10742417?s=40&v=4",
+          "name": "earthtojake",
+          "url": "https://github.com/earthtojake"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/134954614?s=40&v=4",
+          "name": "siddikisahil47",
+          "url": "https://github.com/siddikisahil47"
+        }
+      ]
+    },
+    {
+      "title": "django/django",
+      "url": "https://github.com/django/django",
+      "description": "The Web framework for perfectionists with deadlines.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "90,273",
+      "forks": "34,481",
+      "addStars": "292",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/411869?s=40&v=4",
+          "name": "timgraham",
+          "url": "https://github.com/timgraham"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/180401?s=40&v=4",
+          "name": "adrianholovaty",
+          "url": "https://github.com/adrianholovaty"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6923?s=40&v=4",
+          "name": "malcolmt",
+          "url": "https://github.com/malcolmt"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2865885?s=40&v=4",
+          "name": "felixxm",
+          "url": "https://github.com/felixxm"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/37345?s=40&v=4",
+          "name": "freakboy3742",
+          "url": "https://github.com/freakboy3742"
+        }
+      ]
+    },
+    {
+      "title": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "9,769",
+      "forks": "877",
+      "addStars": "7,757",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1136795?s=40&v=4",
+          "name": "gaspardzoss",
+          "url": "https://github.com/gaspardzoss"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5279482?s=40&v=4",
+          "name": "bednarikjan",
+          "url": "https://github.com/bednarikjan"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/296568301?s=40&v=4",
+          "name": "mircom-g",
+          "url": "https://github.com/mircom-g"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3314985?s=40&v=4",
+          "name": "alexanderwaldin",
+          "url": "https://github.com/alexanderwaldin"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26604270?s=40&v=4",
+          "name": "winbergs",
+          "url": "https://github.com/winbergs"
+        }
+      ]
+    },
+    {
+      "title": "t3dotgg/tstack",
+      "url": "https://github.com/t3dotgg/tstack",
+      "description": "The agent skills I use every day. Works with Claude Code and Codex.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "5,456",
+      "forks": "439",
+      "addStars": "663",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
+          "name": "t3dotgg",
+          "url": "https://github.com/t3dotgg"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "pytorch/pytorch",
+      "url": "https://github.com/pytorch/pytorch",
+      "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "106,359",
+      "forks": "30,367",
+      "addStars": "323",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97764156?s=40&v=4",
+          "name": "pytorchmergebot",
+          "url": "https://github.com/pytorchmergebot"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2453524?s=40&v=4",
+          "name": "malfet",
+          "url": "https://github.com/malfet"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13564?s=40&v=4",
+          "name": "ezyang",
+          "url": "https://github.com/ezyang"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5652049?s=40&v=4",
+          "name": "zou3519",
+          "url": "https://github.com/zou3519"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/17618148?s=40&v=4",
+          "name": "cyyever",
+          "url": "https://github.com/cyyever"
         }
       ]
     }
