@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Sat, 26 Dec 2026 14:17:22 GMT</pubDate>
+    <pubDate>Sat, 26 Dec 2026 22:48:53 GMT</pubDate>
     <item>
       <title>google/GNM</title>
       <link>https://github.com/google/GNM</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/google/GNM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,051</stars>
-      <forks>925</forks>
+      <stars>10,162</stars>
+      <forks>935</forks>
       <addStars>7,767</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>13,415</stars>
-      <forks>835</forks>
+      <stars>13,681</stars>
+      <forks>858</forks>
       <addStars>9,306</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,291</stars>
-      <forks>1,132</forks>
+      <stars>12,804</stars>
+      <forks>1,178</forks>
       <addStars>4,978</addStars>
       <contributors>
         <contributor>
@@ -120,8 +120,8 @@
       <guid>https://github.com/deepseek-ai/3FS</guid>
       <language>C++</language>
       <languageColor>#f34b7d</languageColor>
-      <stars>12,849</stars>
-      <forks>1,347</forks>
+      <stars>12,885</stars>
+      <forks>1,348</forks>
       <addStars>2,137</addStars>
       <contributors>
         <contributor>
@@ -158,8 +158,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>14,601</stars>
-      <forks>1,072</forks>
+      <stars>14,656</stars>
+      <forks>1,076</forks>
       <addStars>4,169</addStars>
       <contributors>
         <contributor>
@@ -191,8 +191,8 @@
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,304</stars>
-      <forks>1,950</forks>
+      <stars>13,354</stars>
+      <forks>1,958</forks>
       <addStars>2,675</addStars>
       <contributors>
         <contributor>
@@ -224,8 +224,8 @@
       <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,847</stars>
-      <forks>6,887</forks>
+      <stars>43,936</stars>
+      <forks>6,901</forks>
       <addStars>3,482</addStars>
       <contributors>
         <contributor>
@@ -253,12 +253,12 @@
     <item>
       <title>sickn33/agentic-awesome-skills</title>
       <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
+      <description>3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
       <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>55,151</stars>
-      <forks>7,893</forks>
+      <stars>55,207</stars>
+      <forks>7,907</forks>
       <addStars>3,351</addStars>
       <contributors>
         <contributor>
@@ -290,8 +290,8 @@
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>18,951</stars>
-      <forks>2,660</forks>
+      <stars>19,523</stars>
+      <forks>2,697</forks>
       <addStars>2,685</addStars>
       <contributors>
         <contributor>
@@ -323,8 +323,8 @@
       <guid>https://github.com/immich-app/immich</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>124,208</stars>
-      <forks>8,096</forks>
+      <stars>124,287</stars>
+      <forks>8,111</forks>
       <addStars>2,295</addStars>
       <contributors>
         <contributor>
@@ -356,8 +356,8 @@
       <guid>https://github.com/shanraisshan/claude-code-best-practice</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>76,044</stars>
-      <forks>7,347</forks>
+      <stars>76,142</stars>
+      <forks>7,351</forks>
       <addStars>2,788</addStars>
       <contributors>
         <contributor>
@@ -389,8 +389,8 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>38,207</stars>
-      <forks>1,244</forks>
+      <stars>38,625</stars>
+      <forks>1,256</forks>
       <addStars>11,506</addStars>
       <contributors>
         <contributor>
@@ -427,8 +427,8 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>102,366</stars>
-      <forks>14,876</forks>
+      <stars>102,437</stars>
+      <forks>14,887</forks>
       <addStars>2,749</addStars>
       <contributors>
         <contributor>
@@ -465,8 +465,8 @@
       <guid>https://github.com/mlflow/mlflow</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,479</stars>
-      <forks>6,859</forks>
+      <stars>30,526</stars>
+      <forks>6,861</forks>
       <addStars>934</addStars>
       <contributors>
         <contributor>
@@ -493,8 +493,8 @@
       <guid>https://github.com/Jakubantalik/transitions.dev</guid>
       <language>HTML</language>
       <languageColor>#e34c26</languageColor>
-      <stars>8,119</stars>
-      <forks>377</forks>
+      <stars>8,165</stars>
+      <forks>380</forks>
       <addStars>1,047</addStars>
       <contributors>
         <contributor>

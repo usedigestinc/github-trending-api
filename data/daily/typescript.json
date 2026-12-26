@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 14:17:22 GMT",
+  "pubDate": "Sat, 26 Dec 2026 22:48:53 GMT",
   "items": [
     {
       "title": "anthropics/claude-code-action",
@@ -10,8 +10,8 @@
       "description": "",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,879",
-      "forks": "2,409",
+      "stars": "10,997",
+      "forks": "2,420",
       "addStars": "251",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "26,451",
-      "forks": "1,737",
+      "stars": "26,745",
+      "forks": "1,748",
       "addStars": "910",
       "contributors": [
         {
@@ -84,9 +84,9 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "37,660",
-      "forks": "2,862",
-      "addStars": "271",
+      "stars": "37,808",
+      "forks": "2,869",
+      "addStars": "230",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2781099?s=40&v=4",
@@ -111,14 +111,51 @@
       ]
     },
     {
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "9,289",
+      "forks": "1,417",
+      "addStars": "126",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12794925?s=40&v=4",
+          "name": "agegr",
+          "url": "https://github.com/agegr"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/190373053?s=40&v=4",
+          "name": "shani-singh1",
+          "url": "https://github.com/shani-singh1"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/143140385?s=40&v=4",
+          "name": "Zhangs-11",
+          "url": "https://github.com/Zhangs-11"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
       "title": "TanStack/table",
       "url": "https://github.com/TanStack/table",
       "description": "🤖 Headless UI for building powerful tables & datagrids for TS/JS - React-Table, Vue-Table, Solid-Table, Svelte-Table",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,880",
-      "forks": "3,637",
-      "addStars": "51",
+      "stars": "28,894",
+      "forks": "3,638",
+      "addStars": "28",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5580297?s=40&v=4",
@@ -138,7 +175,7 @@
       "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,782",
+      "stars": "9,789",
       "forks": "481",
       "addStars": "295",
       "contributors": [
@@ -175,8 +212,8 @@
       "description": "Open Source Alternative to Vercel, Netlify and Heroku.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "39,207",
-      "forks": "3,296",
+      "stars": "39,217",
+      "forks": "3,297",
       "addStars": "14",
       "contributors": [
         {
@@ -207,9 +244,9 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "214,662",
-      "forks": "13,984",
-      "addStars": "2,825",
+      "stars": "215,182",
+      "forks": "14,022",
+      "addStars": "1,973",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
@@ -244,9 +281,9 @@
       "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,602",
-      "forks": "1,627",
-      "addStars": "61",
+      "stars": "11,623",
+      "forks": "1,632",
+      "addStars": "45",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/125997726?s=40&v=4",
@@ -281,7 +318,7 @@
       "description": "Free, Open Source, Self-Hosted WhatsApp API Gateway",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "18,088",
+      "stars": "18,097",
       "forks": "4,205",
       "addStars": "39",
       "contributors": [
@@ -313,8 +350,8 @@
       "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,386",
-      "forks": "572",
+      "stars": "2,412",
+      "forks": "573",
       "addStars": "103",
       "contributors": [
         {
@@ -350,8 +387,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "112,928",
-      "forks": "18,573",
+      "stars": "113,288",
+      "forks": "18,621",
       "addStars": "1,263",
       "contributors": [
         {
@@ -387,9 +424,9 @@
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "96,602",
-      "forks": "15,467",
-      "addStars": "277",
+      "stars": "96,731",
+      "forks": "15,490",
+      "addStars": "332",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8016841?s=40&v=4",
@@ -424,8 +461,8 @@
       "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration. Used by OpenAI and Anthropic.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "28,890",
-      "forks": "3,162",
+      "stars": "28,901",
+      "forks": "3,172",
       "addStars": "42",
       "contributors": [
         {
@@ -446,51 +483,14 @@
       ]
     },
     {
-      "title": "chrisryugj/kordoc",
-      "url": "https://github.com/chrisryugj/kordoc",
-      "description": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI and MCP server.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "3,411",
-      "forks": "599",
-      "addStars": "9",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/212630997?s=40&v=4",
-          "name": "chrisryugj",
-          "url": "https://github.com/chrisryugj"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107241795?s=40&v=4",
-          "name": "VerifiedIdiot",
-          "url": "https://github.com/VerifiedIdiot"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/277417572?s=40&v=4",
-          "name": "orca-ide",
-          "url": "https://github.com/orca-ide"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/191600949?s=40&v=4",
-          "name": "billy-baek",
-          "url": "https://github.com/billy-baek"
-        }
-      ]
-    },
-    {
       "title": "emilkowalski/sonner",
       "url": "https://github.com/emilkowalski/sonner",
       "description": "An opinionated toast component for React.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,802",
-      "forks": "543",
-      "addStars": "80",
+      "stars": "13,816",
+      "forks": "544",
+      "addStars": "59",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/36730035?s=40&v=4",
@@ -525,8 +525,8 @@
       "description": "Fix X/Twitter and Bluesky embeds! Use multiple images, videos, polls, translations and more on Discord, Telegram and others",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,734",
-      "forks": "376",
+      "stars": "6,743",
+      "forks": "377",
       "addStars": "37",
       "contributors": [
         {
@@ -552,8 +552,8 @@
       "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "2,200",
-      "forks": "248",
+      "stars": "2,209",
+      "forks": "249",
       "addStars": "82",
       "contributors": [
         {
@@ -589,7 +589,7 @@
       "description": "A one-of-a-kind resume builder that keeps your privacy in mind. Completely secure, customizable, portable, open-source and free forever. Try it out today!",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "46,975",
+      "stars": "46,978",
       "forks": "5,071",
       "addStars": "15",
       "contributors": [

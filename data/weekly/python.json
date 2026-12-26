@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Weekly Trending",
   "description": "Weekly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 14:17:22 GMT",
+  "pubDate": "Sat, 26 Dec 2026 22:48:53 GMT",
   "items": [
     {
       "title": "google/GNM",
@@ -10,8 +10,8 @@
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,051",
-      "forks": "925",
+      "stars": "10,162",
+      "forks": "935",
       "addStars": "7,767",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,291",
-      "forks": "1,132",
+      "stars": "12,804",
+      "forks": "1,178",
       "addStars": "4,978",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "the LLM vulnerability scanner",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "13,304",
-      "forks": "1,950",
+      "stars": "13,354",
+      "forks": "1,958",
       "addStars": "2,675",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,847",
-      "forks": "6,887",
+      "stars": "43,936",
+      "forks": "6,901",
       "addStars": "3,482",
       "contributors": [
         {
@@ -145,11 +145,11 @@
     {
       "title": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,151",
-      "forks": "7,893",
+      "stars": "55,207",
+      "forks": "7,907",
       "addStars": "3,351",
       "contributors": [
         {
@@ -180,8 +180,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "18,954",
-      "forks": "2,660",
+      "stars": "19,524",
+      "forks": "2,697",
       "addStars": "2,685",
       "contributors": [
         {
@@ -212,8 +212,8 @@
       "description": "real time face swap and one-click video deepfake with only a single image",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "102,366",
-      "forks": "14,876",
+      "stars": "102,437",
+      "forks": "14,887",
       "addStars": "2,749",
       "contributors": [
         {
@@ -249,8 +249,8 @@
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,479",
-      "forks": "6,859",
+      "stars": "30,526",
+      "forks": "6,861",
       "addStars": "934",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "172,472",
-      "forks": "17,919",
+      "stars": "172,924",
+      "forks": "17,947",
       "addStars": "6,250",
       "contributors": [
         {
@@ -313,8 +313,8 @@
       "description": "",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "33,453",
-      "forks": "3,284",
+      "stars": "33,543",
+      "forks": "3,292",
       "addStars": "3,811",
       "contributors": [
         {
@@ -350,7 +350,7 @@
       "description": "Open-source voice-and-screen agent. Say it, your Mac does it.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,919",
+      "stars": "4,927",
       "forks": "780",
       "addStars": "746",
       "contributors": [
@@ -382,8 +382,8 @@
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "135,898",
-      "forks": "15,242",
+      "stars": "136,068",
+      "forks": "15,268",
       "addStars": "6,021",
       "contributors": [
         {
@@ -419,8 +419,8 @@
       "description": "Agent Skills for Google products and technologies",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,700",
-      "forks": "2,292",
+      "stars": "27,730",
+      "forks": "2,294",
       "addStars": "1,436",
       "contributors": [
         {
@@ -456,8 +456,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,879",
-      "forks": "3,007",
+      "stars": "20,911",
+      "forks": "3,015",
       "addStars": "597",
       "contributors": [
         {
@@ -493,8 +493,8 @@
       "description": "Data validation using Python type hints",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "30,473",
-      "forks": "3,424",
+      "stars": "30,492",
+      "forks": "3,433",
       "addStars": "515",
       "contributors": [
         {
@@ -525,8 +525,8 @@
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "106,397",
-      "forks": "30,377",
+      "stars": "106,423",
+      "forks": "30,379",
       "addStars": "317",
       "contributors": [
         {
@@ -562,8 +562,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,267",
-      "forks": "813",
+      "stars": "8,309",
+      "forks": "817",
       "addStars": "1,810",
       "contributors": [
         {
@@ -594,8 +594,8 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,183",
-      "forks": "4,139",
+      "stars": "24,380",
+      "forks": "4,175",
       "addStars": "4,118",
       "contributors": [
         {
@@ -631,8 +631,8 @@
       "description": "The Web framework for perfectionists with deadlines.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "90,317",
-      "forks": "34,475",
+      "stars": "90,350",
+      "forks": "34,481",
       "addStars": "286",
       "contributors": [
         {
@@ -668,8 +668,8 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,511",
-      "forks": "3,937",
+      "stars": "41,591",
+      "forks": "3,940",
       "addStars": "1,511",
       "contributors": [
         {

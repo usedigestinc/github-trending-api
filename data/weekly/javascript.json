@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 14:17:22 GMT",
+  "pubDate": "Sat, 26 Dec 2026 22:48:53 GMT",
   "items": [
     {
       "title": "mrdoob/three.js",
@@ -10,8 +10,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "122,750",
-      "forks": "37,522",
+      "stars": "122,822",
+      "forks": "37,537",
       "addStars": "1,100",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "90,422",
-      "forks": "5,452",
+      "stars": "90,444",
+      "forks": "5,460",
       "addStars": "367",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "99,582",
-      "forks": "32,455",
+      "stars": "99,590",
+      "forks": "32,457",
       "addStars": "93",
       "contributors": [
         {
@@ -106,8 +106,8 @@
       "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "66,024",
-      "forks": "9,501",
+      "stars": "66,029",
+      "forks": "9,507",
       "addStars": "48",
       "contributors": [
         {
@@ -133,8 +133,8 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "67,914",
-      "forks": "12,053",
+      "stars": "67,923",
+      "forks": "12,057",
       "addStars": "62",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "1,418",
-      "forks": "439",
+      "stars": "1,419",
+      "forks": "446",
       "addStars": "1,184",
       "contributors": [
         {
@@ -207,8 +207,8 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,679",
-      "forks": "78,571",
+      "stars": "175,684",
+      "forks": "78,573",
       "addStars": "535",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "7,920",
-      "forks": "680",
+      "stars": "7,939",
+      "forks": "684",
       "addStars": "1,138",
       "contributors": [
         {
@@ -276,8 +276,8 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,067",
-      "forks": "2,690",
+      "stars": "33,104",
+      "forks": "2,697",
       "addStars": "539",
       "contributors": [
         {
@@ -298,7 +298,7 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "42,545",
+      "stars": "42,587",
       "forks": "2,308",
       "addStars": "1,072",
       "contributors": [
@@ -325,8 +325,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,228",
-      "forks": "1,537",
+      "stars": "13,260",
+      "forks": "1,539",
       "addStars": "1,245",
       "contributors": [
         {
@@ -362,8 +362,8 @@
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "27,816",
-      "forks": "5,245",
+      "stars": "27,826",
+      "forks": "5,249",
       "addStars": "121",
       "contributors": [
         {
@@ -399,8 +399,8 @@
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "122,663",
-      "forks": "37,566",
+      "stars": "122,688",
+      "forks": "37,569",
       "addStars": "288",
       "contributors": [
         {
@@ -436,8 +436,8 @@
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "251,634",
-      "forks": "51,932",
+      "stars": "251,652",
+      "forks": "51,930",
       "addStars": "410",
       "contributors": [
         {
@@ -473,8 +473,8 @@
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "109,596",
-      "forks": "12,145",
+      "stars": "109,606",
+      "forks": "12,148",
       "addStars": "169",
       "contributors": [
         {
@@ -505,8 +505,8 @@
       "description": "A modern JavaScript utility library delivering modularity, performance, & extras.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "61,508",
-      "forks": "7,264",
+      "stars": "61,528",
+      "forks": "7,270",
       "addStars": "163",
       "contributors": [
         {
