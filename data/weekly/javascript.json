@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 14:38:32 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:53:32 GMT",
   "items": [
     {
       "title": "HiveForensics-AI/knolo-core",
@@ -11,7 +11,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "1,423",
-      "forks": "462",
+      "forks": "470",
       "addStars": "1,086",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "122,931",
-      "forks": "37,553",
+      "stars": "123,026",
+      "forks": "37,564",
       "addStars": "1,123",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "90,475",
-      "forks": "5,463",
+      "stars": "90,482",
+      "forks": "5,466",
       "addStars": "371",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "99,595",
-      "forks": "32,459",
+      "stars": "99,598",
+      "forks": "32,462",
       "addStars": "91",
       "contributors": [
         {
@@ -144,7 +144,7 @@
       "language": "JavaScript",
       "languageColor": "#f1e05a",
       "stars": "66,025",
-      "forks": "9,506",
+      "forks": "9,505",
       "addStars": "45",
       "contributors": [
         {
@@ -170,8 +170,8 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,687",
-      "forks": "78,572",
+      "stars": "175,689",
+      "forks": "78,571",
       "addStars": "538",
       "contributors": [
         {
@@ -202,8 +202,8 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "67,926",
-      "forks": "12,064",
+      "stars": "67,927",
+      "forks": "12,068",
       "addStars": "60",
       "contributors": [
         {
@@ -239,8 +239,8 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,149",
-      "forks": "2,704",
+      "stars": "33,171",
+      "forks": "2,708",
       "addStars": "543",
       "contributors": [
         {
@@ -261,8 +261,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,093",
-      "forks": "685",
+      "stars": "11,268",
+      "forks": "692",
       "addStars": "2,905",
       "contributors": [
         {
@@ -293,8 +293,8 @@
       "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "7,991",
-      "forks": "687",
+      "stars": "8,076",
+      "forks": "689",
       "addStars": "1,180",
       "contributors": [
         {
@@ -330,7 +330,7 @@
       "description": "Open-source web graphics engine built on WebGPU and WebGL2",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "17,625",
+      "stars": "17,628",
       "forks": "2,122",
       "addStars": "91",
       "contributors": [
@@ -367,8 +367,8 @@
       "description": "The React Framework",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "144,118",
-      "forks": "32,179",
+      "stars": "144,129",
+      "forks": "32,181",
       "addStars": "280",
       "contributors": [
         {
@@ -404,8 +404,8 @@
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "27,829",
-      "forks": "5,249",
+      "stars": "27,833",
+      "forks": "5,250",
       "addStars": "122",
       "contributors": [
         {
@@ -441,8 +441,8 @@
       "description": "Fast and low overhead web framework, for Node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "37,574",
-      "forks": "3,129",
+      "stars": "37,576",
+      "forks": "3,131",
       "addStars": "72",
       "contributors": [
         {
@@ -473,8 +473,8 @@
       "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "251,669",
-      "forks": "51,929",
+      "stars": "251,673",
+      "forks": "51,928",
       "addStars": "411",
       "contributors": [
         {
@@ -510,7 +510,7 @@
       "description": "GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "42,706",
+      "stars": "42,724",
       "forks": "2,310",
       "addStars": "1,083",
       "contributors": [

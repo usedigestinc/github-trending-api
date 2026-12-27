@@ -2,7 +2,7 @@
   "title": "GitHub Python Languages Monthly Trending",
   "description": "Monthly Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 14:38:32 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:53:32 GMT",
   "items": [
     {
       "title": "langbot-app/LangBot",
@@ -10,8 +10,8 @@
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,401",
-      "forks": "2,584",
+      "stars": "27,443",
+      "forks": "2,588",
       "addStars": "8,146",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "50,074",
-      "forks": "11,438",
+      "stars": "50,107",
+      "forks": "11,453",
       "addStars": "6,959",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "8,373",
-      "forks": "824",
+      "stars": "8,409",
+      "forks": "826",
       "addStars": "3,548",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,027",
-      "forks": "7,820",
+      "stars": "88,125",
+      "forks": "7,831",
       "addStars": "12,685",
       "contributors": [
         {
@@ -143,8 +143,8 @@
       "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "85,418",
-      "forks": "8,022",
+      "stars": "85,457",
+      "forks": "8,030",
       "addStars": "5,253",
       "contributors": [
         {
@@ -175,8 +175,8 @@
       "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "26,398",
-      "forks": "2,550",
+      "stars": "26,419",
+      "forks": "2,556",
       "addStars": "2,463",
       "contributors": [
         {
@@ -209,11 +209,11 @@
     {
       "title": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "55,349",
-      "forks": "7,932",
+      "stars": "55,430",
+      "forks": "7,943",
       "addStars": "4,962",
       "contributors": [
         {
@@ -244,8 +244,8 @@
       "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,988",
-      "forks": "3,026",
+      "stars": "21,057",
+      "forks": "3,039",
       "addStars": "2,001",
       "contributors": [
         {
@@ -281,7 +281,7 @@
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,386",
+      "stars": "25,410",
       "forks": "3,117",
       "addStars": "8,704",
       "contributors": [
@@ -318,8 +318,8 @@
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "66,855",
-      "forks": "11,734",
+      "stars": "66,867",
+      "forks": "11,737",
       "addStars": "2,720",
       "contributors": [
         {
@@ -355,8 +355,8 @@
       "description": "Public repository for Agent Skills",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "212,711",
-      "forks": "24,805",
+      "stars": "212,817",
+      "forks": "24,822",
       "addStars": "12,154",
       "contributors": [
         {
@@ -392,8 +392,8 @@
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,158",
-      "forks": "3,552",
+      "stars": "41,188",
+      "forks": "3,557",
       "addStars": "17,677",
       "contributors": [
         {
@@ -424,8 +424,8 @@
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,814",
-      "forks": "2,550",
+      "stars": "24,836",
+      "forks": "2,552",
       "addStars": "2,236",
       "contributors": [
         {
@@ -461,8 +461,8 @@
       "description": "Community plugin to control Blender 3D with any LLM of your choice. Not affiliated with the official Blender Foundation.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "41,812",
-      "forks": "3,961",
+      "stars": "41,901",
+      "forks": "3,967",
       "addStars": "5,804",
       "contributors": [
         {
@@ -498,8 +498,8 @@
       "description": "The agent that grows with you",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "276,592",
-      "forks": "63,554",
+      "stars": "276,679",
+      "forks": "63,581",
       "addStars": "11,446",
       "contributors": [
         {
@@ -535,8 +535,8 @@
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "44,171",
-      "forks": "6,930",
+      "stars": "44,288",
+      "forks": "6,941",
       "addStars": "5,099",
       "contributors": [
         {
@@ -567,8 +567,8 @@
       "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "12,891",
-      "forks": "2,546",
+      "stars": "12,947",
+      "forks": "2,556",
       "addStars": "5,469",
       "contributors": [
         {
@@ -604,8 +604,8 @@
       "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "20,507",
-      "forks": "2,794",
+      "stars": "20,953",
+      "forks": "2,828",
       "addStars": "5,181",
       "contributors": [
         {
@@ -636,8 +636,8 @@
       "description": "Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "24,513",
-      "forks": "2,744",
+      "stars": "24,545",
+      "forks": "2,752",
       "addStars": "2,657",
       "contributors": [
         {
@@ -658,8 +658,8 @@
       "description": "Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,634",
-      "forks": "1,769",
+      "stars": "10,636",
+      "forks": "1,771",
       "addStars": "1,280",
       "contributors": [
         {

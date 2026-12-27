@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Daily Trending",
   "description": "Daily Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 14:38:32 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:53:32 GMT",
   "items": [
     {
       "title": "agegr/pi-web",
@@ -10,8 +10,8 @@
       "description": "Web UI for the pi coding agent",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,457",
-      "forks": "1,436",
+      "stars": "9,501",
+      "forks": "1,444",
       "addStars": "196",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "1,402",
-      "forks": "227",
+      "stars": "1,674",
+      "forks": "242",
       "addStars": "46",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,789",
-      "forks": "3,025",
+      "stars": "11,959",
+      "forks": "3,060",
       "addStars": "456",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "27,212",
-      "forks": "1,770",
+      "stars": "27,333",
+      "forks": "1,780",
       "addStars": "791",
       "contributors": [
         {
@@ -153,9 +153,9 @@
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "96,896",
-      "forks": "15,535",
-      "addStars": "332",
+      "stars": "97,015",
+      "forks": "15,559",
+      "addStars": "321",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/8016841?s=40&v=4",
@@ -190,8 +190,8 @@
       "description": "Socket-based TS/JavaScript API for WhatsApp Web",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "12,124",
-      "forks": "3,640",
+      "stars": "12,126",
+      "forks": "3,641",
       "addStars": "40",
       "contributors": [
         {
@@ -227,8 +227,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "114,781",
-      "forks": "10,987",
+      "stars": "115,006",
+      "forks": "11,021",
       "addStars": "590",
       "contributors": [
         {
@@ -264,8 +264,8 @@
       "description": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "103,586",
-      "forks": "7,332",
+      "stars": "103,632",
+      "forks": "7,337",
       "addStars": "99",
       "contributors": [
         {
@@ -301,9 +301,9 @@
       "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,815",
-      "forks": "482",
-      "addStars": "235",
+      "stars": "9,824",
+      "forks": "484",
+      "addStars": "38",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/268149062?s=40&v=4",
@@ -338,8 +338,8 @@
       "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "50,891",
-      "forks": "4,230",
+      "stars": "50,898",
+      "forks": "4,229",
       "addStars": "28",
       "contributors": [
         {
@@ -370,8 +370,8 @@
       "description": "The open-source app everyone uses to manage agents at work",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "124,712",
-      "forks": "20,816",
+      "stars": "124,794",
+      "forks": "20,823",
       "addStars": "206",
       "contributors": [
         {
@@ -407,8 +407,8 @@
       "description": "An open source design system that's fully customizable and agent ready",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "38,017",
-      "forks": "2,886",
+      "stars": "38,064",
+      "forks": "2,890",
       "addStars": "397",
       "contributors": [
         {
@@ -440,8 +440,8 @@
       "language": "TypeScript",
       "languageColor": "#3178c6",
       "stars": "2,225",
-      "forks": "254",
-      "addStars": "73",
+      "forks": "255",
+      "addStars": "19",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/18425020?s=40&v=4",
@@ -476,8 +476,8 @@
       "description": "",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,153",
-      "forks": "2,431",
+      "stars": "11,189",
+      "forks": "2,436",
       "addStars": "308",
       "contributors": [
         {
@@ -513,8 +513,8 @@
       "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "512,325",
-      "forks": "121,599",
+      "stars": "512,676",
+      "forks": "121,627",
       "addStars": "1,013",
       "contributors": [
         {
@@ -550,8 +550,8 @@
       "description": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,855",
-      "forks": "5,147",
+      "stars": "34,878",
+      "forks": "5,151",
       "addStars": "163",
       "contributors": [
         {
@@ -582,8 +582,8 @@
       "description": "TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "36,734",
-      "forks": "6,753",
+      "stars": "36,739",
+      "forks": "6,755",
       "addStars": "8",
       "contributors": [
         {
@@ -619,8 +619,8 @@
       "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "13,641",
-      "forks": "1,204",
+      "stars": "13,646",
+      "forks": "1,205",
       "addStars": "12",
       "contributors": [
         {
@@ -651,8 +651,8 @@
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "100,798",
-      "forks": "54,641",
+      "stars": "100,803",
+      "forks": "54,646",
       "addStars": "29",
       "contributors": [
         {

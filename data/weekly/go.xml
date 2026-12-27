@@ -3,7 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Sun, 27 Dec 2026 14:38:32 GMT</pubDate>
+    <pubDate>Sun, 27 Dec 2026 22:53:32 GMT</pubDate>
     <item>
       <title>HuskerMinion/techo5</title>
       <link>https://github.com/HuskerMinion/techo5</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,336</stars>
-      <forks>264</forks>
+      <stars>2,363</stars>
+      <forks>266</forks>
       <addStars>1,029</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/kubernetes/kubernetes</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>127,938</stars>
-      <forks>44,619</forks>
+      <stars>127,945</stars>
+      <forks>44,626</forks>
       <addStars>276</addStars>
       <contributors>
         <contributor>
@@ -82,8 +82,8 @@
       <guid>https://github.com/gohugoio/hugo</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>91,081</stars>
-      <forks>8,495</forks>
+      <stars>91,090</stars>
+      <forks>8,497</forks>
       <addStars>308</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/alibaba/open-code-review</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>62,102</stars>
-      <forks>4,814</forks>
+      <stars>62,135</stars>
+      <forks>4,815</forks>
       <addStars>2,488</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/gin-gonic/gin</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>89,859</stars>
-      <forks>8,911</forks>
+      <stars>89,866</stars>
+      <forks>8,910</forks>
       <addStars>134</addStars>
       <contributors>
         <contributor>
@@ -186,8 +186,8 @@
       <guid>https://github.com/podman-container-tools/podman</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>33,627</stars>
-      <forks>3,551</forks>
+      <stars>33,632</stars>
+      <forks>3,552</forks>
       <addStars>84</addStars>
       <contributors>
         <contributor>
@@ -219,8 +219,8 @@
       <guid>https://github.com/margbug01/OpenBar</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,063</stars>
-      <forks>197</forks>
+      <stars>1,095</stars>
+      <forks>203</forks>
       <addStars>497</addStars>
       <contributors>
         <contributor>
@@ -257,7 +257,7 @@
       <guid>https://github.com/hashicorp/terraform</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>50,647</stars>
+      <stars>50,652</stars>
       <forks>10,608</forks>
       <addStars>153</addStars>
       <contributors>
@@ -295,8 +295,8 @@
       <guid>https://github.com/jaegertracing/jaeger</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>23,594</stars>
-      <forks>3,423</forks>
+      <stars>23,595</stars>
+      <forks>3,427</forks>
       <addStars>66</addStars>
       <contributors>
         <contributor>
@@ -328,8 +328,8 @@
       <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,426</stars>
-      <forks>586</forks>
+      <stars>2,434</stars>
+      <forks>588</forks>
       <addStars>347</addStars>
       <contributors>
         <contributor>
@@ -361,8 +361,8 @@
       <guid>https://github.com/ollama/ollama</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>191,589</stars>
-      <forks>19,929</forks>
+      <stars>191,618</stars>
+      <forks>19,939</forks>
       <addStars>926</addStars>
       <contributors>
         <contributor>
@@ -399,8 +399,8 @@
       <guid>https://github.com/etcd-io/etcd</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>52,882</stars>
-      <forks>10,713</forks>
+      <stars>52,888</stars>
+      <forks>10,712</forks>
       <addStars>121</addStars>
       <contributors>
         <contributor>
@@ -437,8 +437,8 @@
       <guid>https://github.com/traefik/traefik</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>66,202</stars>
-      <forks>6,439</forks>
+      <stars>66,212</stars>
+      <forks>6,442</forks>
       <addStars>181</addStars>
       <contributors>
         <contributor>
@@ -475,8 +475,8 @@
       <guid>https://github.com/cockroachdb/cockroach</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>32,752</stars>
-      <forks>4,211</forks>
+      <stars>32,756</stars>
+      <forks>4,210</forks>
       <addStars>74</addStars>
       <contributors>
         <contributor>
@@ -551,8 +551,8 @@
       <guid>https://github.com/golang/go</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>138,653</stars>
-      <forks>19,613</forks>
+      <stars>138,667</stars>
+      <forks>19,614</forks>
       <addStars>412</addStars>
       <contributors>
         <contributor>
@@ -589,7 +589,7 @@
       <guid>https://github.com/syncthing/syncthing</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>92,223</stars>
+      <stars>92,240</stars>
       <forks>5,729</forks>
       <addStars>377</addStars>
       <contributors>
@@ -627,8 +627,8 @@
       <guid>https://github.com/vllm-project/semantic-router</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,957</stars>
-      <forks>1,290</forks>
+      <stars>6,965</stars>
+      <forks>1,291</forks>
       <addStars>161</addStars>
       <contributors>
         <contributor>
@@ -660,7 +660,7 @@
       <guid>https://github.com/pulumi/pulumi</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>26,060</stars>
+      <stars>26,063</stars>
       <forks>1,559</forks>
       <addStars>49</addStars>
       <contributors>
@@ -693,7 +693,7 @@
       <guid>https://github.com/pingcap/tidb</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>40,898</stars>
+      <stars>40,901</stars>
       <forks>6,376</forks>
       <addStars>67</addStars>
       <contributors>
@@ -731,8 +731,8 @@
       <guid>https://github.com/containerd/containerd</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>21,662</stars>
-      <forks>4,314</forks>
+      <stars>21,664</stars>
+      <forks>4,316</forks>
       <addStars>63</addStars>
       <contributors>
         <contributor>
@@ -769,8 +769,8 @@
       <guid>https://github.com/tailscale/tailscale</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>41,775</stars>
-      <forks>3,766</forks>
+      <stars>41,790</stars>
+      <forks>3,765</forks>
       <addStars>589</addStars>
       <contributors>
         <contributor>

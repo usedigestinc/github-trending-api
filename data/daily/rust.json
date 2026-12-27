@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Daily Trending",
   "description": "Daily Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 14:38:32 GMT",
+  "pubDate": "Sun, 27 Dec 2026 22:53:32 GMT",
   "items": [
     {
       "title": "pydantic/monty",
@@ -10,9 +10,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,429",
+      "stars": "10,453",
       "forks": "628",
-      "addStars": "277",
+      "addStars": "67",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Cross-platform Rust rewrite of the GNU coreutils",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,571",
-      "forks": "2,344",
-      "addStars": "11",
+      "stars": "24,573",
+      "forks": "2,345",
+      "addStars": "12",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/733326?s=40&v=4",
@@ -79,8 +79,8 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,196",
-      "forks": "1,046",
+      "stars": "2,392",
+      "forks": "1,150",
       "addStars": "1,142",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "Durable, searchable memory of your past agent sessions.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "1,603",
-      "forks": "117",
+      "stars": "1,673",
+      "forks": "119",
       "addStars": "336",
       "contributors": [
         {
@@ -138,8 +138,8 @@
       "description": "Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "236",
-      "forks": "29",
+      "stars": "252",
+      "forks": "30",
       "addStars": "65",
       "contributors": [
         {
@@ -170,7 +170,7 @@
       "description": "Scalable datastore for metrics, events, and real-time analytics",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "31,915",
+      "stars": "31,921",
       "forks": "3,783",
       "addStars": "7",
       "contributors": [
@@ -202,8 +202,8 @@
       "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,631",
-      "forks": "358",
+      "stars": "5,688",
+      "forks": "360",
       "addStars": "114",
       "contributors": [
         {
@@ -239,9 +239,9 @@
       "description": "LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "17,322",
-      "forks": "6,413",
-      "addStars": "34",
+      "stars": "17,340",
+      "forks": "6,420",
+      "addStars": "57",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -271,8 +271,8 @@
       "description": "Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "39,195",
-      "forks": "4,014",
+      "stars": "39,211",
+      "forks": "4,015",
       "addStars": "18",
       "contributors": [
         {
