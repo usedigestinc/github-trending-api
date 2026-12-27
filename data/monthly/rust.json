@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 26 Dec 2026 22:48:53 GMT",
+  "pubDate": "Sun, 27 Dec 2026 07:15:53 GMT",
   "items": [
     {
       "title": "anomalyco/rune",
@@ -10,9 +10,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,838",
-      "forks": "692",
-      "addStars": "6,660",
+      "stars": "14,908",
+      "forks": "700",
+      "addStars": "6,758",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -42,8 +42,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "137,756",
-      "forks": "22,796",
+      "stars": "137,806",
+      "forks": "22,809",
       "addStars": "6,529",
       "contributors": [
         {
@@ -79,9 +79,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,510",
-      "forks": "14,218",
-      "addStars": "5,652",
+      "stars": "110,529",
+      "forks": "14,224",
+      "addStars": "5,593",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "5,645",
-      "forks": "498",
-      "addStars": "2,167",
+      "stars": "5,655",
+      "forks": "502",
+      "addStars": "2,138",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "50,876",
-      "forks": "5,272",
-      "addStars": "951",
+      "stars": "50,881",
+      "forks": "5,274",
+      "addStars": "952",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2694663?s=40&v=4",
@@ -185,9 +185,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "25,466",
-      "forks": "2,160",
-      "addStars": "16,931",
+      "stars": "25,539",
+      "forks": "2,170",
+      "addStars": "16,699",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "38,625",
-      "forks": "1,256",
-      "addStars": "34,408",
+      "stars": "39,041",
+      "forks": "1,265",
+      "addStars": "35,580",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "Serialization framework for Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "11,301",
+      "stars": "11,306",
       "forks": "1,121",
-      "addStars": "390",
+      "addStars": "394",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1940490?s=40&v=4",
@@ -286,14 +286,14 @@
       ]
     },
     {
-      "title": "grapedjuice/ytm-rs",
-      "url": "https://github.com/grapedjuice/ytm-rs",
+      "title": "grapedjuice/aeri",
+      "url": "https://github.com/grapedjuice/aeri",
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,655",
-      "forks": "590",
-      "addStars": "5,934",
+      "stars": "6,691",
+      "forks": "595",
+      "addStars": "6,035",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/82706397?s=40&v=4",
@@ -316,9 +316,9 @@
           "url": "https://github.com/Pelotrio"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/156310846?s=40&v=4",
-          "name": "Twil3akine",
-          "url": "https://github.com/Twil3akine"
+          "avatar": "https://avatars.githubusercontent.com/u/178480541?s=40&v=4",
+          "name": "iNguyenQuocDoan",
+          "url": "https://github.com/iNguyenQuocDoan"
         }
       ]
     },
@@ -328,9 +328,9 @@
       "description": "Free, open-source IDM alternative for Windows, macOS and Linux — up to 32 connections, browser integration, video & MP3 downloads, torrents, crash-safe resume.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,168",
-      "forks": "390",
-      "addStars": "5,428",
+      "stars": "7,230",
+      "forks": "397",
+      "addStars": "5,504",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/102880056?s=40&v=4",
@@ -365,9 +365,9 @@
       "description": "",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,225",
+      "stars": "24,231",
       "forks": "3,409",
-      "addStars": "4,715",
+      "addStars": "4,709",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1796239?s=40&v=4",
@@ -402,9 +402,9 @@
       "description": "Truly independent web browser",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "72,850",
-      "forks": "3,519",
-      "addStars": "4,045",
+      "stars": "72,860",
+      "forks": "3,522",
+      "addStars": "3,830",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
@@ -439,9 +439,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,387",
-      "forks": "620",
-      "addStars": "1,116",
+      "stars": "10,407",
+      "forks": "625",
+      "addStars": "1,391",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
@@ -476,9 +476,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,656",
-      "forks": "1,076",
-      "addStars": "4,503",
+      "stars": "14,726",
+      "forks": "1,079",
+      "addStars": "4,692",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -508,9 +508,9 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,868",
-      "forks": "321",
-      "addStars": "4,864",
+      "stars": "7,892",
+      "forks": "323",
+      "addStars": "4,910",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",
@@ -545,9 +545,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,142",
-      "forks": "2,816",
-      "addStars": "2,167",
+      "stars": "24,157",
+      "forks": "2,821",
+      "addStars": "2,221",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -577,9 +577,9 @@
       "description": "Open source Loom alternative. Beautiful, shareable screen recordings.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "27,151",
-      "forks": "2,723",
-      "addStars": "1,579",
+      "stars": "27,160",
+      "forks": "2,727",
+      "addStars": "1,573",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33632126?s=40&v=4",
@@ -614,9 +614,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,110",
-      "forks": "761",
-      "addStars": "3,072",
+      "stars": "6,140",
+      "forks": "764",
+      "addStars": "3,070",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
