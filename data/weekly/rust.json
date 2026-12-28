@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sun, 27 Dec 2026 22:53:32 GMT",
+  "pubDate": "Mon, 28 Dec 2026 08:07:46 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,9 +10,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "14,886",
-      "forks": "1,085",
-      "addStars": "3,827",
+      "stars": "15,011",
+      "forks": "1,103",
+      "addStars": "3,474",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "39,885",
-      "forks": "1,295",
-      "addStars": "11,333",
+      "stars": "40,656",
+      "forks": "1,316",
+      "addStars": "11,111",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,181",
-      "forks": "2,824",
-      "addStars": "1,500",
+      "stars": "24,190",
+      "forks": "2,825",
+      "addStars": "1,350",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,453",
-      "forks": "628",
-      "addStars": "1,027",
+      "stars": "10,476",
+      "forks": "630",
+      "addStars": "1,082",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,062",
-      "forks": "711",
-      "addStars": "2,262",
+      "stars": "15,132",
+      "forks": "712",
+      "addStars": "1,740",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,288",
-      "forks": "16,254",
-      "addStars": "675",
+      "stars": "122,315",
+      "forks": "16,259",
+      "addStars": "708",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,598",
+      "stars": "97,603",
       "forks": "5,302",
-      "addStars": "343",
+      "addStars": "316",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&v=4",
@@ -249,9 +249,9 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,907",
-      "forks": "4,592",
-      "addStars": "417",
+      "stars": "32,918",
+      "forks": "4,596",
+      "addStars": "425",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22510164?s=40&v=4",
@@ -286,9 +286,9 @@
       "description": "The open source coding agent.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "236,894",
-      "forks": "32,822",
-      "addStars": "2,323",
+      "stars": "237,020",
+      "forks": "32,839",
+      "addStars": "2,324",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -318,8 +318,8 @@
       "description": "Fast, disk space efficient package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,384",
-      "forks": "2,071",
+      "stars": "37,389",
+      "forks": "2,072",
       "addStars": "102",
       "contributors": [
         {
@@ -355,9 +355,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,584",
-      "forks": "14,233",
-      "addStars": "2,857",
+      "stars": "110,642",
+      "forks": "14,241",
+      "addStars": "2,856",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
@@ -387,9 +387,9 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,392",
-      "forks": "1,150",
-      "addStars": "1,389",
+      "stars": "2,686",
+      "forks": "1,271",
+      "addStars": "1,581",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11659178?s=40&v=4",
@@ -419,9 +419,9 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,728",
-      "forks": "576",
-      "addStars": "341",
+      "stars": "3,746",
+      "forks": "579",
+      "addStars": "349",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "A free, open-source Stardock Fences alternative for Windows 11 and 10. Glass fences, live folders, tabs, Peek. Rust, a few MB of RAM at rest, 11 languages, portable.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "2,164",
-      "forks": "140",
-      "addStars": "634",
+      "stars": "2,270",
+      "forks": "143",
+      "addStars": "610",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/34411969?s=40&v=4",
@@ -493,9 +493,9 @@
       "description": "Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,202",
-      "forks": "778",
-      "addStars": "1,250",
+      "stars": "6,242",
+      "forks": "783",
+      "addStars": "1,200",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
