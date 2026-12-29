@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Javascript Languages in GitHub</description>
-    <pubDate>Mon, 28 Dec 2026 23:23:43 GMT</pubDate>
+    <pubDate>Tue, 29 Dec 2026 08:21:10 GMT</pubDate>
     <item>
       <title>HeyPuter/everything</title>
       <link>https://github.com/HeyPuter/everything</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/HeyPuter/everything</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>16,071</stars>
-      <forks>1,595</forks>
-      <addStars>2,780</addStars>
+      <stars>16,240</stars>
+      <forks>1,614</forks>
+      <addStars>2,380</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1715019?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/google-gemini/demolab</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>11,662</stars>
-      <forks>724</forks>
-      <addStars>583</addStars>
+      <stars>11,732</stars>
+      <forks>728</forks>
+      <addStars>501</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
@@ -77,8 +77,8 @@
       <guid>https://github.com/serhii-londar/open-source-mac-os-apps</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>52,684</stars>
-      <forks>4,035</forks>
+      <stars>52,690</stars>
+      <forks>4,039</forks>
       <addStars>26</addStars>
       <contributors>
         <contributor>
@@ -115,9 +115,9 @@
       <guid>https://github.com/DaxPerera/after-effects-mcp</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>1,428</stars>
+      <stars>1,457</stars>
       <forks>209</forks>
-      <addStars>243</addStars>
+      <addStars>297</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/155803241?s=40&amp;v=4</avatar>
@@ -154,8 +154,8 @@
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
       <stars>979</stars>
-      <forks>2,128</forks>
-      <addStars>4</addStars>
+      <forks>2,129</forks>
+      <addStars>3</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/3996641?s=40&amp;v=4</avatar>
@@ -191,8 +191,8 @@
       <guid>https://github.com/ulsklyc/yuvomi</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>2,729</stars>
-      <forks>292</forks>
+      <stars>2,734</stars>
+      <forks>296</forks>
       <addStars>8</addStars>
       <contributors>
         <contributor>
@@ -206,6 +206,11 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/70096370?s=40&amp;v=4</avatar>
+          <name>cblly</name>
+          <url>https://github.com/cblly</url>
+        </contributor>
+        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/293667467?s=40&amp;v=4</avatar>
           <name>keinzufall85</name>
           <url>https://github.com/keinzufall85</url>
@@ -214,11 +219,6 @@
           <avatar>https://avatars.githubusercontent.com/u/4605083?s=40&amp;v=4</avatar>
           <name>rafaelfoster</name>
           <url>https://github.com/rafaelfoster</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/70096370?s=40&amp;v=4</avatar>
-          <name>cblly</name>
-          <url>https://github.com/cblly</url>
         </contributor>
       </contributors>
     </item>
@@ -229,9 +229,9 @@
       <guid>https://github.com/MagicMirrorOrg/MagicMirror</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>24,338</stars>
+      <stars>24,339</stars>
       <forks>4,598</forks>
-      <addStars>13</addStars>
+      <addStars>11</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/210954?s=40&amp;v=4</avatar>
@@ -267,9 +267,9 @@
       <guid>https://github.com/pmndrs/postprocessing</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>3,228</stars>
-      <forks>305</forks>
-      <addStars>25</addStars>
+      <stars>3,236</stars>
+      <forks>306</forks>
+      <addStars>19</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/9214917?s=40&amp;v=4</avatar>

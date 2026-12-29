@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:23:43 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:21:10 GMT",
   "items": [
     {
       "title": "fastrepl/anarlog",
@@ -10,9 +10,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,154",
-      "forks": "1,106",
-      "addStars": "3,474",
+      "stars": "15,232",
+      "forks": "1,108",
+      "addStars": "2,923",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "41,744",
-      "forks": "1,351",
-      "addStars": "11,111",
+      "stars": "42,595",
+      "forks": "1,368",
+      "addStars": "10,904",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,491",
+      "stars": "10,499",
       "forks": "631",
-      "addStars": "1,082",
+      "addStars": "1,132",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4039449?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "OP Studio (formerly OpenPencil) is an open-source AI-native editor for vector design, prototypes and editable 3D scenes. Built with Rust and Jian, with a built-in MCP server and GLB export.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,127",
+      "stars": "8,141",
       "forks": "701",
-      "addStars": "342",
+      "addStars": "335",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/162498?s=40&v=4",
@@ -153,9 +153,9 @@
       "description": "Empowering everyone to build reliable and efficient software.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "122,393",
-      "forks": "16,268",
-      "addStars": "708",
+      "stars": "122,419",
+      "forks": "16,274",
+      "addStars": "717",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3372342?s=40&v=4",
@@ -190,9 +190,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,214",
-      "forks": "2,830",
-      "addStars": "1,350",
+      "stars": "24,239",
+      "forks": "2,834",
+      "addStars": "935",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -222,9 +222,9 @@
       "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "97,625",
+      "stars": "97,638",
       "forks": "5,306",
-      "addStars": "316",
+      "addStars": "289",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/709451?s=40&v=4",
@@ -254,9 +254,9 @@
       "description": "Production-grade Rust-native trading engine with deterministic event-driven architecture",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "32,941",
-      "forks": "4,598",
-      "addStars": "425",
+      "stars": "32,950",
+      "forks": "4,599",
+      "addStars": "426",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22510164?s=40&v=4",
@@ -291,9 +291,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,214",
-      "forks": "714",
-      "addStars": "1,740",
+      "stars": "15,265",
+      "forks": "721",
+      "addStars": "1,708",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,612",
+      "stars": "3,615",
       "forks": "411",
-      "addStars": "233",
+      "addStars": "205",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/146086869?s=40&v=4",
@@ -355,9 +355,9 @@
       "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,453",
-      "forks": "1,558",
-      "addStars": "1,581",
+      "stars": "4,433",
+      "forks": "1,897",
+      "addStars": "2,478",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11659178?s=40&v=4",
@@ -387,9 +387,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,710",
-      "forks": "14,253",
-      "addStars": "2,856",
+      "stars": "110,752",
+      "forks": "14,254",
+      "addStars": "2,819",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
@@ -419,9 +419,9 @@
       "description": "A fast, free and open-source GIS in pure Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "3,764",
-      "forks": "579",
-      "addStars": "349",
+      "stars": "3,776",
+      "forks": "580",
+      "addStars": "371",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5016453?s=40&v=4",
@@ -456,9 +456,9 @@
       "description": "Fast, disk space efficient package manager",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "37,399",
-      "forks": "2,071",
-      "addStars": "102",
+      "stars": "37,400",
+      "forks": "2,072",
+      "addStars": "109",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1927579?s=40&v=4",

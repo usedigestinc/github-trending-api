@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:23:43 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:21:10 GMT",
   "items": [
     {
       "title": "mrdoob/three.js",
@@ -10,9 +10,9 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "123,226",
-      "forks": "37,589",
-      "addStars": "1,218",
+      "stars": "123,278",
+      "forks": "37,599",
+      "addStars": "1,335",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/97088?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "web development for the rest of us",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "90,516",
-      "forks": "5,472",
-      "addStars": "390",
+      "stars": "90,534",
+      "forks": "5,475",
+      "addStars": "403",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1162160?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,662",
-      "forks": "724",
-      "addStars": "3,060",
+      "stars": "11,732",
+      "forks": "728",
+      "addStars": "3,496",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "99,609",
-      "forks": "32,467",
-      "addStars": "105",
+      "stars": "99,615",
+      "forks": "32,468",
+      "addStars": "108",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3165635?s=40&v=4",
@@ -138,9 +138,9 @@
       "description": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "66,026",
-      "forks": "9,513",
-      "addStars": "52",
+      "stars": "66,027",
+      "forks": "9,515",
+      "addStars": "55",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1365881?s=40&v=4",
@@ -165,9 +165,9 @@
       "description": "Simple HTML5 Charts using the <canvas> tag",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "67,930",
-      "forks": "12,078",
-      "addStars": "71",
+      "stars": "67,931",
+      "forks": "12,083",
+      "addStars": "76",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6757853?s=40&v=4",
@@ -202,9 +202,9 @@
       "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "175,698",
-      "forks": "78,567",
-      "addStars": "540",
+      "stars": "175,699",
+      "forks": "78,569",
+      "addStars": "546",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/98681?s=40&v=4",
@@ -234,9 +234,9 @@
       "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "16,071",
-      "forks": "1,595",
-      "addStars": "4,455",
+      "stars": "16,240",
+      "forks": "1,614",
+      "addStars": "4,821",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1715019?s=40&v=4",
@@ -266,9 +266,9 @@
       "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "1,430",
-      "forks": "483",
-      "addStars": "765",
+      "stars": "1,432",
+      "forks": "482",
+      "addStars": "263",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/48400442?s=40&v=4",
@@ -303,9 +303,9 @@
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,266",
-      "forks": "2,715",
-      "addStars": "566",
+      "stars": "33,297",
+      "forks": "2,716",
+      "addStars": "565",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2389714?s=40&v=4",
@@ -325,9 +325,9 @@
       "description": "The React Framework",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "144,160",
-      "forks": "32,188",
-      "addStars": "291",
+      "stars": "144,175",
+      "forks": "32,190",
+      "addStars": "302",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/22380829?s=40&v=4",
@@ -362,9 +362,9 @@
       "description": "Fast and low overhead web framework, for Node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "37,579",
-      "forks": "3,133",
-      "addStars": "65",
+      "stars": "37,582",
+      "forks": "3,132",
+      "addStars": "70",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/52195?s=40&v=4",
@@ -394,9 +394,9 @@
       "description": "Find and fix problems in your JavaScript code.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "27,839",
-      "forks": "5,252",
-      "addStars": "129",
+      "stars": "27,840",
+      "forks": "5,251",
+      "addStars": "135",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/38546?s=40&v=4",
@@ -431,9 +431,9 @@
       "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,686",
-      "forks": "949",
-      "addStars": "240",
+      "stars": "12,694",
+      "forks": "950",
+      "addStars": "241",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4738965?s=40&v=4",
@@ -463,9 +463,9 @@
       "description": "Promise based HTTP client for the browser and node.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "109,630",
-      "forks": "12,164",
-      "addStars": "183",
+      "stars": "109,634",
+      "forks": "12,167",
+      "addStars": "195",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/4814473?s=40&v=4",

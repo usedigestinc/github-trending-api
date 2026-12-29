@@ -2,7 +2,7 @@
   "title": "GitHub Go Languages Weekly Trending",
   "description": "Weekly Trending of Go Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Mon, 28 Dec 2026 23:23:43 GMT",
+  "pubDate": "Tue, 29 Dec 2026 08:21:10 GMT",
   "items": [
     {
       "title": "kubernetes/kubernetes",
@@ -10,9 +10,9 @@
       "description": "Production-Grade Container Scheduling and Management",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "127,987",
-      "forks": "44,645",
-      "addStars": "304",
+      "stars": "127,999",
+      "forks": "44,650",
+      "addStars": "329",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/20407524?s=40&v=4",
@@ -42,9 +42,9 @@
       "description": "The world’s fastest framework for building websites.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "91,102",
-      "forks": "8,496",
-      "addStars": "324",
+      "stars": "91,106",
+      "forks": "8,495",
+      "addStars": "328",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/394382?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,258",
-      "forks": "4,825",
-      "addStars": "2,532",
+      "stars": "62,299",
+      "forks": "4,829",
+      "addStars": "2,562",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/254839944?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,425",
-      "forks": "274",
-      "addStars": "913",
+      "stars": "2,444",
+      "forks": "277",
+      "addStars": "800",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28571744?s=40&v=4",
@@ -149,8 +149,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "89,882",
-      "forks": "8,915",
-      "addStars": "136",
+      "forks": "8,920",
+      "addStars": "142",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/127379?s=40&v=4",
@@ -180,9 +180,9 @@
       "description": "OpenBar — The best open-source native TradingView alternative for Windows & macOS. Built with Go + MyGo (no Electron, login, or API key): crypto, CME futures, forex & stocks, Pine Script v5/v6, 41 layouts, price alerts & bar replay.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "1,176",
-      "forks": "218",
-      "addStars": "539",
+      "stars": "1,206",
+      "forks": "223",
+      "addStars": "576",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/243919927?s=40&v=4",
@@ -217,9 +217,9 @@
       "description": "Podman: A tool for managing OCI containers and pods.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "33,642",
-      "forks": "3,554",
-      "addStars": "94",
+      "stars": "33,643",
+      "forks": "3,555",
+      "addStars": "102",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/30189218?s=40&v=4",
@@ -249,7 +249,7 @@
       "description": "Terraform enables you to safely and predictably create, change, and improve infrastructure. It is a source-available tool that codifies APIs into declarative configuration files that can be shared amongst team members, treated as code, edited, reviewed, and versioned.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "50,668",
+      "stars": "50,671",
       "forks": "10,610",
       "addStars": "166",
       "contributors": [
@@ -286,9 +286,9 @@
       "description": "TiDB is built for agentic workloads that grow unpredictably, with ACID guarantees and native support for transactions, analytics, and vector search. No data silos. No noisy neighbors. No infrastructure ceiling.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "40,904",
+      "stars": "40,908",
       "forks": "6,377",
-      "addStars": "67",
+      "addStars": "66",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3427324?s=40&v=4",
@@ -323,9 +323,9 @@
       "description": "CockroachDB — the cloud native, distributed SQL database designed for high availability, effortless scale, and control over data placement.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "32,756",
+      "stars": "32,759",
       "forks": "4,212",
-      "addStars": "72",
+      "addStars": "70",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5076964?s=40&v=4",
@@ -360,9 +360,9 @@
       "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "3,046",
+      "stars": "3,066",
       "forks": "176",
-      "addStars": "1,399",
+      "addStars": "1,428",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/33343170?s=40&v=4",
@@ -397,9 +397,9 @@
       "description": "Distributed reliable key-value store for the most critical data of a distributed system",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "52,898",
-      "forks": "10,715",
-      "addStars": "122",
+      "stars": "52,901",
+      "forks": "10,716",
+      "addStars": "119",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/6799218?s=40&v=4",
@@ -434,9 +434,9 @@
       "description": "把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "2,469",
-      "forks": "598",
-      "addStars": "318",
+      "stars": "2,488",
+      "forks": "603",
+      "addStars": "314",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/168344685?s=40&v=4",
@@ -457,6 +457,11 @@
           "avatar": "https://avatars.githubusercontent.com/u/160254324?s=40&v=4",
           "name": "SunshineR04",
           "url": "https://github.com/SunshineR04"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/75309282?s=40&v=4",
+          "name": "ptrel1",
+          "url": "https://github.com/ptrel1"
         }
       ]
     },
@@ -466,9 +471,9 @@
       "description": "The Go programming language",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "138,704",
-      "forks": "19,617",
-      "addStars": "466",
+      "stars": "138,719",
+      "forks": "19,619",
+      "addStars": "488",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/104030?s=40&v=4",
@@ -504,8 +509,8 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "23,596",
-      "forks": "3,433",
-      "addStars": "72",
+      "forks": "3,434",
+      "addStars": "70",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3523016?s=40&v=4",
@@ -535,9 +540,9 @@
       "description": "The Cloud Native Application Proxy",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "66,229",
-      "forks": "6,445",
-      "addStars": "180",
+      "stars": "66,240",
+      "forks": "6,447",
+      "addStars": "177",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5674651?s=40&v=4",
@@ -572,9 +577,9 @@
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "191,749",
-      "forks": "19,967",
-      "addStars": "910",
+      "stars": "191,782",
+      "forks": "19,981",
+      "addStars": "939",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2372640?s=40&v=4",
@@ -609,9 +614,9 @@
       "description": "Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a reference, or even copy directly. Owned by my cybersecurity company 👇",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "10,564",
-      "forks": "1,556",
-      "addStars": "401",
+      "stars": "10,579",
+      "forks": "1,561",
+      "addStars": "414",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/188120068?s=40&v=4",
@@ -631,9 +636,9 @@
       "description": "Complete container management platform",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,506",
-      "forks": "3,278",
-      "addStars": "57",
+      "stars": "26,507",
+      "forks": "3,277",
+      "addStars": "58",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1754002?s=40&v=4",
@@ -668,9 +673,9 @@
       "description": "Pulumi - Infrastructure as Code in any programming language 🚀",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "26,066",
+      "stars": "26,067",
       "forks": "1,563",
-      "addStars": "50",
+      "addStars": "55",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1398274?s=40&v=4",
@@ -701,7 +706,7 @@
       "language": "Go",
       "languageColor": "#00ADD8",
       "stars": "21,665",
-      "forks": "4,317",
+      "forks": "4,318",
       "addStars": "64",
       "contributors": [
         {
@@ -737,8 +742,8 @@
       "description": "\"rsync for cloud storage\" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "62,015",
-      "forks": "5,968",
+      "stars": "62,026",
+      "forks": "5,970",
       "addStars": "202",
       "contributors": [
         {
