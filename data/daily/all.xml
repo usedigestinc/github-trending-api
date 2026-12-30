@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 20:48:27 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:55:42 GMT</pubDate>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>12,819</stars>
-      <forks>1,062</forks>
-      <addStars>2,028</addStars>
+      <stars>13,843</stars>
+      <forks>1,121</forks>
+      <addStars>2,086</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/148287731?s=40&amp;v=4</avatar>
@@ -25,6 +25,21 @@
           <name>claude</name>
           <url>https://github.com/claude</url>
         </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4</avatar>
+          <name>rudycelekli</name>
+          <url>https://github.com/rudycelekli</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/111489906?s=40&amp;v=4</avatar>
+          <name>AUMANSH</name>
+          <url>https://github.com/AUMANSH</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/141454284?s=40&amp;v=4</avatar>
+          <name>KaustubhRai-89</name>
+          <url>https://github.com/KaustubhRai-89</url>
+        </contributor>
       </contributors>
     </item>
     <item>
@@ -34,9 +49,9 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>30,101</stars>
-      <forks>5,304</forks>
-      <addStars>2,514</addStars>
+      <stars>30,950</stars>
+      <forks>5,443</forks>
+      <addStars>2,508</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/31537001?s=40&amp;v=4</avatar>
@@ -67,9 +82,9 @@
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>23,648</stars>
-      <forks>3,060</forks>
-      <addStars>1,223</addStars>
+      <stars>24,188</stars>
+      <forks>3,116</forks>
+      <addStars>1,197</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/72613958?s=40&amp;v=4</avatar>
@@ -105,9 +120,9 @@
       <guid>https://github.com/thisnick/agent-wechat</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,059</stars>
-      <forks>2,103</forks>
-      <addStars>1,875</addStars>
+      <stars>5,545</stars>
+      <forks>2,232</forks>
+      <addStars>1,877</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/11659178?s=40&amp;v=4</avatar>
@@ -134,13 +149,13 @@
     <item>
       <title>shinyobjectz/raea</title>
       <link>https://github.com/shinyobjectz/raea</link>
-      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</description>
+      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
       <guid>https://github.com/shinyobjectz/raea</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>7,589</stars>
-      <forks>586</forks>
-      <addStars>222</addStars>
+      <stars>8,383</stars>
+      <forks>623</forks>
+      <addStars>295</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/198368214?s=40&amp;v=4</avatar>
@@ -176,9 +191,9 @@
       <guid>https://github.com/infiniflow/ragflow</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>96,596</stars>
-      <forks>11,846</forks>
-      <addStars>273</addStars>
+      <stars>96,874</stars>
+      <forks>11,880</forks>
+      <addStars>280</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/8089971?s=40&amp;v=4</avatar>
@@ -214,9 +229,9 @@
       <guid>https://github.com/Panniantong/Agent-Reach</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>130,096</stars>
-      <forks>11,682</forks>
-      <addStars>1,682</addStars>
+      <stars>130,759</stars>
+      <forks>11,725</forks>
+      <addStars>1,676</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/73925474?s=40&amp;v=4</avatar>
@@ -252,9 +267,9 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>360,609</stars>
-      <forks>30,518</forks>
-      <addStars>1,073</addStars>
+      <stars>361,372</stars>
+      <forks>30,576</forks>
+      <addStars>1,134</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4</avatar>
@@ -280,9 +295,9 @@
       <guid>https://github.com/pbakaus/impeccable</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>132,880</stars>
-      <forks>8,144</forks>
-      <addStars>528</addStars>
+      <stars>133,319</stars>
+      <forks>8,166</forks>
+      <addStars>561</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4</avatar>
@@ -313,9 +328,9 @@
       <guid>https://github.com/HeyPuter/everything</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>17,217</stars>
-      <forks>1,666</forks>
-      <addStars>865</addStars>
+      <stars>18,188</stars>
+      <forks>1,732</forks>
+      <addStars>692</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1715019?s=40&amp;v=4</avatar>
@@ -346,9 +361,9 @@
       <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>277,413</stars>
-      <forks>63,809</forks>
-      <addStars>365</addStars>
+      <stars>277,747</stars>
+      <forks>63,868</forks>
+      <addStars>390</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4</avatar>
@@ -361,14 +376,14 @@
           <url>https://github.com/kshitijk4poor</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/770929?s=40&amp;v=4</avatar>
-          <name>OutThisLife</name>
-          <url>https://github.com/OutThisLife</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/446070?s=40&amp;v=4</avatar>
           <name>c2h5oh</name>
           <url>https://github.com/c2h5oh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/770929?s=40&amp;v=4</avatar>
+          <name>OutThisLife</name>
+          <url>https://github.com/OutThisLife</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/196404565?s=40&amp;v=4</avatar>

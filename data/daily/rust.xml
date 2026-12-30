@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Rust Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 20:48:27 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:55:42 GMT</pubDate>
     <item>
       <title>thisnick/agent-wechat</title>
       <link>https://github.com/thisnick/agent-wechat</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/thisnick/agent-wechat</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,059</stars>
-      <forks>2,103</forks>
-      <addStars>1,875</addStars>
+      <stars>5,544</stars>
+      <forks>2,232</forks>
+      <addStars>1,877</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/11659178?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/pbakaus/impeccable</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>132,879</stars>
-      <forks>8,144</forks>
-      <addStars>528</addStars>
+      <stars>133,321</stars>
+      <forks>8,166</forks>
+      <addStars>561</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4</avatar>
@@ -77,9 +77,9 @@
       <guid>https://github.com/harry0703/MangoDisk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>8,040</stars>
-      <forks>538</forks>
-      <addStars>162</addStars>
+      <stars>8,088</stars>
+      <forks>541</forks>
+      <addStars>155</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4928832?s=40&amp;v=4</avatar>
@@ -110,9 +110,9 @@
       <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>4,317</stars>
-      <forks>366</forks>
-      <addStars>452</addStars>
+      <stars>4,858</stars>
+      <forks>402</forks>
+      <addStars>541</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4</avatar>
@@ -148,9 +148,9 @@
       <guid>https://github.com/t8y2/dbx</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>35,011</stars>
-      <forks>3,150</forks>
-      <addStars>193</addStars>
+      <stars>35,133</stars>
+      <forks>3,154</forks>
+      <addStars>186</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4</avatar>
@@ -181,9 +181,9 @@
       <guid>https://github.com/flectar/mail</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>5,991</stars>
-      <forks>377</forks>
-      <addStars>186</addStars>
+      <stars>6,030</stars>
+      <forks>389</forks>
+      <addStars>187</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/15818451?s=40&amp;v=4</avatar>
@@ -219,9 +219,9 @@
       <guid>https://github.com/zalify/offdesk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>604</stars>
-      <forks>174</forks>
-      <addStars>107</addStars>
+      <stars>666</stars>
+      <forks>189</forks>
+      <addStars>94</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1624785?s=40&amp;v=4</avatar>
@@ -252,9 +252,9 @@
       <guid>https://github.com/herdrdev/herdr-app</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>4,447</stars>
-      <forks>1,114</forks>
-      <addStars>30</addStars>
+      <stars>4,470</stars>
+      <forks>1,118</forks>
+      <addStars>29</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/7064011?s=40&amp;v=4</avatar>
@@ -290,9 +290,9 @@
       <guid>https://github.com/AprilNEA/OpenLogi</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>28,011</stars>
-      <forks>1,160</forks>
-      <addStars>115</addStars>
+      <stars>28,051</stars>
+      <forks>1,161</forks>
+      <addStars>114</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/37977109?s=40&amp;v=4</avatar>
@@ -318,9 +318,9 @@
       <guid>https://github.com/akitaonrails/ai-memory</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>17,430</stars>
+      <stars>17,445</stars>
       <forks>1,399</forks>
-      <addStars>34</addStars>
+      <addStars>35</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2840?s=40&amp;v=4</avatar>

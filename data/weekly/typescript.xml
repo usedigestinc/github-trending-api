@@ -3,7 +3,7 @@
     <title>GitHub Typescript Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Typescript Languages in GitHub</description>
-    <pubDate>Tue, 29 Dec 2026 20:48:27 GMT</pubDate>
+    <pubDate>Wed, 30 Dec 2026 07:55:42 GMT</pubDate>
     <item>
       <title>Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/Leonxlnx/cinetic</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>15,724</stars>
-      <forks>1,010</forks>
-      <addStars>6,968</addStars>
+      <stars>15,989</stars>
+      <forks>1,023</forks>
+      <addStars>5,743</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/anthropics/sandbox-runtime</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,736</stars>
-      <forks>780</forks>
-      <addStars>1,054</addStars>
+      <stars>8,784</stars>
+      <forks>783</forks>
+      <addStars>1,075</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/278458262?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/openhackai/OpenHack</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>6,614</stars>
-      <forks>986</forks>
-      <addStars>2,828</addStars>
+      <stars>6,635</stars>
+      <forks>989</forks>
+      <addStars>1,899</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5569219?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>13,040</stars>
-      <forks>3,339</forks>
-      <addStars>1,791</addStars>
+      <stars>13,164</stars>
+      <forks>3,364</forks>
+      <addStars>2,195</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/9844218?s=40&amp;v=4</avatar>
@@ -158,9 +158,9 @@
       <guid>https://github.com/immich-app/immich</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>124,747</stars>
-      <forks>8,139</forks>
-      <addStars>1,305</addStars>
+      <stars>124,785</stars>
+      <forks>8,141</forks>
+      <addStars>1,230</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/27055614?s=40&amp;v=4</avatar>
@@ -191,9 +191,9 @@
       <guid>https://github.com/earendil-works/pi</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>130,494</stars>
-      <forks>17,016</forks>
-      <addStars>2,323</addStars>
+      <stars>130,578</stars>
+      <forks>17,024</forks>
+      <addStars>2,224</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/514052?s=40&amp;v=4</avatar>
@@ -229,9 +229,9 @@
       <guid>https://github.com/anthropics/claude-code-action</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>11,309</stars>
-      <forks>2,445</forks>
-      <addStars>883</addStars>
+      <stars>11,317</stars>
+      <forks>2,450</forks>
+      <addStars>913</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
@@ -267,9 +267,9 @@
       <guid>https://github.com/ant-design/ant-design</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>100,825</stars>
-      <forks>54,656</forks>
-      <addStars>163</addStars>
+      <stars>100,835</stars>
+      <forks>54,652</forks>
+      <addStars>141</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/507615?s=40&amp;v=4</avatar>
@@ -305,9 +305,9 @@
       <guid>https://github.com/awslabs/aidlc-workflows</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>7,605</stars>
-      <forks>1,321</forks>
-      <addStars>931</addStars>
+      <stars>7,618</stars>
+      <forks>1,323</forks>
+      <addStars>889</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2102737?s=40&amp;v=4</avatar>
@@ -343,9 +343,9 @@
       <guid>https://github.com/pixijs/pixijs</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>49,397</stars>
-      <forks>5,295</forks>
-      <addStars>167</addStars>
+      <stars>49,401</stars>
+      <forks>5,298</forks>
+      <addStars>147</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/3112434?s=40&amp;v=4</avatar>
@@ -381,9 +381,9 @@
       <guid>https://github.com/solidjs/solid</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>37,298</stars>
-      <forks>1,277</forks>
-      <addStars>173</addStars>
+      <stars>37,299</stars>
+      <forks>1,279</forks>
+      <addStars>148</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2768267?s=40&amp;v=4</avatar>
@@ -414,9 +414,9 @@
       <guid>https://github.com/pascalorg/editor</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>27,082</stars>
-      <forks>3,393</forks>
-      <addStars>450</addStars>
+      <stars>27,097</stars>
+      <forks>3,394</forks>
+      <addStars>412</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6551176?s=40&amp;v=4</avatar>
@@ -452,9 +452,9 @@
       <guid>https://github.com/nestjs/nest</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>77,514</stars>
-      <forks>8,622</forks>
-      <addStars>239</addStars>
+      <stars>77,520</stars>
+      <forks>8,623</forks>
+      <addStars>221</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/23244943?s=40&amp;v=4</avatar>
@@ -480,9 +480,9 @@
       <guid>https://github.com/jitsi/jitsi-meet</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>30,523</stars>
-      <forks>8,251</forks>
-      <addStars>75</addStars>
+      <stars>30,525</stars>
+      <forks>8,250</forks>
+      <addStars>56</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/317464?s=40&amp;v=4</avatar>
@@ -518,9 +518,9 @@
       <guid>https://github.com/Ikaleio/dubias</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>8,673</stars>
-      <forks>240</forks>
-      <addStars>2,263</addStars>
+      <stars>8,813</stars>
+      <forks>242</forks>
+      <addStars>2,001</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/48874489?s=40&amp;v=4</avatar>
@@ -556,9 +556,9 @@
       <guid>https://github.com/ionic-team/ionic-framework</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>52,896</stars>
-      <forks>13,300</forks>
-      <addStars>49</addStars>
+      <stars>52,899</stars>
+      <forks>13,301</forks>
+      <addStars>43</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6577830?s=40&amp;v=4</avatar>
@@ -594,9 +594,9 @@
       <guid>https://github.com/agegr/pi-web</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>9,802</stars>
-      <forks>1,481</forks>
-      <addStars>950</addStars>
+      <stars>9,840</stars>
+      <forks>1,486</forks>
+      <addStars>1,025</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -632,9 +632,9 @@
       <guid>https://github.com/chakra-ui/chakra-ui</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>40,844</stars>
-      <forks>3,682</forks>
-      <addStars>31</addStars>
+      <stars>40,843</stars>
+      <forks>3,681</forks>
+      <addStars>27</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/6916170?s=40&amp;v=4</avatar>
@@ -665,9 +665,9 @@
       <guid>https://github.com/stablyai/orca</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>222,769</stars>
-      <forks>14,551</forks>
-      <addStars>18,464</addStars>
+      <stars>224,220</stars>
+      <forks>14,662</forks>
+      <addStars>18,635</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4138956?s=40&amp;v=4</avatar>
@@ -703,9 +703,9 @@
       <guid>https://github.com/honojs/hono</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>33,713</stars>
+      <stars>33,723</stars>
       <forks>1,669</forks>
-      <addStars>216</addStars>
+      <addStars>166</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10682?s=40&amp;v=4</avatar>
@@ -736,9 +736,9 @@
       <guid>https://github.com/nocodb/nocodb</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>65,860</stars>
+      <stars>65,868</stars>
       <forks>5,190</forks>
-      <addStars>114</addStars>
+      <addStars>84</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/61551451?s=40&amp;v=4</avatar>
