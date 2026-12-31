@@ -3,7 +3,7 @@
     <title>GitHub Javascript Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Wed, 30 Dec 2026 20:16:02 GMT</pubDate>
+    <pubDate>Thu, 31 Dec 2026 07:58:51 GMT</pubDate>
     <item>
       <title>google-gemini/demolab</title>
       <link>https://github.com/google-gemini/demolab</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/google-gemini/demolab</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>12,076</stars>
-      <forks>749</forks>
-      <addStars>3,593</addStars>
+      <stars>12,162</stars>
+      <forks>753</forks>
+      <addStars>3,561</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
@@ -44,9 +44,9 @@
       <guid>https://github.com/HeyPuter/everything</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>18,731</stars>
-      <forks>1,774</forks>
-      <addStars>5,631</addStars>
+      <stars>19,000</stars>
+      <forks>1,801</forks>
+      <addStars>7,508</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1715019?s=40&amp;v=4</avatar>
@@ -77,9 +77,9 @@
       <guid>https://github.com/open-gsd/gsd-core</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>12,736</stars>
-      <forks>956</forks>
-      <addStars>236</addStars>
+      <stars>12,745</stars>
+      <forks>957</forks>
+      <addStars>230</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/4738965?s=40&amp;v=4</avatar>
@@ -110,9 +110,9 @@
       <guid>https://github.com/mrdoob/three.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>123,511</stars>
-      <forks>37,637</forks>
-      <addStars>1,310</addStars>
+      <stars>123,577</stars>
+      <forks>37,654</forks>
+      <addStars>1,331</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/97088?s=40&amp;v=4</avatar>
@@ -148,9 +148,9 @@
       <guid>https://github.com/MyLuxy/overdrive</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>1,898</stars>
+      <stars>1,911</stars>
       <forks>340</forks>
-      <addStars>302</addStars>
+      <addStars>307</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/240354279?s=40&amp;v=4</avatar>
@@ -186,8 +186,8 @@
       <guid>https://github.com/jaisurya-dev-art/rigby2d</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>833</stars>
-      <forks>98</forks>
+      <stars>841</stars>
+      <forks>99</forks>
       <addStars>152</addStars>
       <contributors>
         <contributor>
@@ -219,9 +219,9 @@
       <guid>https://github.com/InukaAsith/TwinDesk</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>8,550</stars>
-      <forks>725</forks>
-      <addStars>908</addStars>
+      <stars>8,628</stars>
+      <forks>733</forks>
+      <addStars>944</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/70461117?s=40&amp;v=4</avatar>
@@ -257,9 +257,9 @@
       <guid>https://github.com/affaan-m/ECC</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>332,165</stars>
-      <forks>48,319</forks>
-      <addStars>5,192</addStars>
+      <stars>332,387</stars>
+      <forks>48,344</forks>
+      <addStars>5,160</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/124439313?s=40&amp;v=4</avatar>
@@ -295,9 +295,9 @@
       <guid>https://github.com/Snailclimb/JavaGuide</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>160,081</stars>
+      <stars>160,103</stars>
       <forks>46,019</forks>
-      <addStars>173</addStars>
+      <addStars>190</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/29880145?s=40&amp;v=4</avatar>
@@ -333,9 +333,9 @@
       <guid>https://github.com/rorygallagher2024/glasshouse</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>3,129</stars>
-      <forks>257</forks>
-      <addStars>291</addStars>
+      <stars>3,146</stars>
+      <forks>258</forks>
+      <addStars>315</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/167408991?s=40&amp;v=4</avatar>
@@ -358,9 +358,9 @@
           <url>https://github.com/Bigdazza18</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3795956?s=40&amp;v=4</avatar>
-          <name>Nutcasey</name>
-          <url>https://github.com/Nutcasey</url>
+          <avatar>https://avatars.githubusercontent.com/u/28867813?s=40&amp;v=4</avatar>
+          <name>grzegorz914</name>
+          <url>https://github.com/grzegorz914</url>
         </contributor>
       </contributors>
     </item>
@@ -371,9 +371,9 @@
       <guid>https://github.com/playcanvas/engine</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>17,659</stars>
-      <forks>2,130</forks>
-      <addStars>101</addStars>
+      <stars>17,667</stars>
+      <forks>2,133</forks>
+      <addStars>105</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/697563?s=40&amp;v=4</avatar>
