@@ -2,7 +2,7 @@
   "title": "GitHub Javascript Languages Monthly Trending",
   "description": "Monthly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Fri, 01 Jan 2027 08:20:16 GMT",
+  "pubDate": "Fri, 01 Jan 2027 20:53:08 GMT",
   "items": [
     {
       "title": "google-gemini/demolab",
@@ -10,8 +10,8 @@
       "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "12,332",
-      "forks": "760",
+      "stars": "12,422",
+      "forks": "762",
       "addStars": "8,854",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "OpenAI Plugins",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,774",
-      "forks": "1,591",
+      "stars": "13,821",
+      "forks": "1,596",
       "addStars": "5,392",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "45,487",
-      "forks": "2,992",
+      "stars": "45,607",
+      "forks": "3,000",
       "addStars": "11,107",
       "contributors": [
         {
@@ -111,8 +111,8 @@
       "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "123,738",
-      "forks": "37,693",
+      "stars": "123,849",
+      "forks": "37,716",
       "addStars": "3,997",
       "contributors": [
         {
@@ -148,8 +148,8 @@
       "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "34,007",
-      "forks": "3,331",
+      "stars": "34,020",
+      "forks": "3,341",
       "addStars": "2,616",
       "contributors": [
         {
@@ -182,11 +182,11 @@
     {
       "title": "tt-a1i/archify",
       "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "116,424",
-      "forks": "7,996",
+      "stars": "116,737",
+      "forks": "8,011",
       "addStars": "14,972",
       "contributors": [
         {
@@ -212,13 +212,40 @@
       ]
     },
     {
+      "title": "iart-ai/motion-skills",
+      "url": "https://github.com/iart-ai/motion-skills",
+      "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "4,031",
+      "forks": "499",
+      "addStars": "1,561",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9105298?s=40&v=4",
+          "name": "fuyunfei",
+          "url": "https://github.com/fuyunfei"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43563584?s=40&v=4",
+          "name": "ZhangcanDing",
+          "url": "https://github.com/ZhangcanDing"
+        }
+      ]
+    },
+    {
       "title": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "70,444",
-      "forks": "10,546",
+      "stars": "70,566",
+      "forks": "10,565",
       "addStars": "7,003",
       "contributors": [
         {
@@ -249,114 +276,13 @@
       ]
     },
     {
-      "title": "heydamir/unslop",
-      "url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "36,090",
-      "forks": "2,437",
-      "addStars": "11,971",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97800728?s=40&v=4",
-          "name": "heydamir",
-          "url": "https://github.com/heydamir"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35871415?s=40&v=4",
-          "name": "dhruv1220",
-          "url": "https://github.com/dhruv1220"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/111167585?s=40&v=4",
-          "name": "Parsa-Emami",
-          "url": "https://github.com/Parsa-Emami"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/208817291?s=40&v=4",
-          "name": "ryoaonetsuki",
-          "url": "https://github.com/ryoaonetsuki"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        }
-      ]
-    },
-    {
-      "title": "iart-ai/motion-skills",
-      "url": "https://github.com/iart-ai/motion-skills",
-      "description": "56 open-source skills that teach your AI coding agent to make motion graphics, animation & video — kinetic typography, data-viz, explainers, TikTok/Reels, WebGL, Manim. 19 installable packs. By iart.ai, the AI motion agent.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "4,010",
-      "forks": "498",
-      "addStars": "1,561",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9105298?s=40&v=4",
-          "name": "fuyunfei",
-          "url": "https://github.com/fuyunfei"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43563584?s=40&v=4",
-          "name": "ZhangcanDing",
-          "url": "https://github.com/ZhangcanDing"
-        }
-      ]
-    },
-    {
-      "title": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "332,823",
-      "forks": "48,415",
-      "addStars": "20,391",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
-          "name": "affaan-m",
-          "url": "https://github.com/affaan-m"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49814733?s=40&v=4",
-          "name": "haelyra",
-          "url": "https://github.com/haelyra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24193489?s=40&v=4",
-          "name": "montjeffrey",
-          "url": "https://github.com/montjeffrey"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&v=4",
-          "name": "Afloat16",
-          "url": "https://github.com/Afloat16"
-        }
-      ]
-    },
-    {
       "title": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "223,398",
-      "forks": "13,352",
+      "stars": "223,760",
+      "forks": "13,382",
       "addStars": "21,882",
       "contributors": [
         {
@@ -387,13 +313,119 @@
       ]
     },
     {
+      "title": "heydamir/unslop",
+      "url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "36,305",
+      "forks": "2,446",
+      "addStars": "11,971",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/97800728?s=40&v=4",
+          "name": "heydamir",
+          "url": "https://github.com/heydamir"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35871415?s=40&v=4",
+          "name": "dhruv1220",
+          "url": "https://github.com/dhruv1220"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/111167585?s=40&v=4",
+          "name": "Parsa-Emami",
+          "url": "https://github.com/Parsa-Emami"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/208817291?s=40&v=4",
+          "name": "ryoaonetsuki",
+          "url": "https://github.com/ryoaonetsuki"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        }
+      ]
+    },
+    {
+      "title": "affaan-m/ECC",
+      "url": "https://github.com/affaan-m/ECC",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "333,091",
+      "forks": "48,446",
+      "addStars": "20,391",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
+          "name": "affaan-m",
+          "url": "https://github.com/affaan-m"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/49814733?s=40&v=4",
+          "name": "haelyra",
+          "url": "https://github.com/haelyra"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24193489?s=40&v=4",
+          "name": "montjeffrey",
+          "url": "https://github.com/montjeffrey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&v=4",
+          "name": "Afloat16",
+          "url": "https://github.com/Afloat16"
+        }
+      ]
+    },
+    {
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "19,583",
+      "forks": "1,861",
+      "addStars": "9,268",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1715019?s=40&v=4",
+          "name": "jelveh",
+          "url": "https://github.com/jelveh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25314977?s=40&v=4",
+          "name": "Salazareo",
+          "url": "https://github.com/Salazareo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/233973883?s=40&v=4",
+          "name": "tokg-venv",
+          "url": "https://github.com/tokg-venv"
+        }
+      ]
+    },
+    {
       "title": "prettier/prettier",
       "url": "https://github.com/prettier/prettier",
       "description": "Prettier is an opinionated code formatter.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,876",
-      "forks": "5,129",
+      "stars": "52,878",
+      "forks": "5,134",
       "addStars": "512",
       "contributors": [
         {
@@ -414,12 +446,44 @@
       ]
     },
     {
+      "title": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "56,546",
+      "forks": "2,953",
+      "addStars": "3,083",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48634587?s=40&v=4",
+          "name": "DavidHDev",
+          "url": "https://github.com/DavidHDev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/176131572?s=40&v=4",
+          "name": "EnderRomantice",
+          "url": "https://github.com/EnderRomantice"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59484474?s=40&v=4",
+          "name": "PedroMarianoAlmeida",
+          "url": "https://github.com/PedroMarianoAlmeida"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/144530321?s=40&v=4",
+          "name": "joyalgeorgekj",
+          "url": "https://github.com/joyalgeorgekj"
+        }
+      ]
+    },
+    {
       "title": "citrolabs/ego-lite",
       "url": "https://github.com/citrolabs/ego-lite",
       "description": "The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "30,835",
+      "stars": "30,898",
       "forks": "1,738",
       "addStars": "5,784",
       "contributors": [
@@ -451,45 +515,13 @@
       ]
     },
     {
-      "title": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "19,381",
-      "forks": "1,839",
-      "addStars": "9,268",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1715019?s=40&v=4",
-          "name": "jelveh",
-          "url": "https://github.com/jelveh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25314977?s=40&v=4",
-          "name": "Salazareo",
-          "url": "https://github.com/Salazareo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/233973883?s=40&v=4",
-          "name": "tokg-venv",
-          "url": "https://github.com/tokg-venv"
-        }
-      ]
-    },
-    {
       "title": "greensock/GSAP",
       "url": "https://github.com/greensock/GSAP",
       "description": "GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "33,521",
-      "forks": "2,728",
+      "stars": "33,558",
+      "forks": "2,732",
       "addStars": "2,044",
       "contributors": [
         {
@@ -510,8 +542,8 @@
       "description": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "52,738",
-      "forks": "4,097",
+      "stars": "52,744",
+      "forks": "4,109",
       "addStars": "1,199",
       "contributors": [
         {
@@ -547,8 +579,8 @@
       "description": "Community curated list of templates for the nuclei engine to find security vulnerabilities.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "13,648",
-      "forks": "3,915",
+      "stars": "13,653",
+      "forks": "3,916",
       "addStars": "226",
       "contributors": [
         {

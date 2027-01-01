@@ -3,7 +3,7 @@
     <title>GitHub Python Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Python Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 08:20:16 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 20:53:08 GMT</pubDate>
     <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>33,398</stars>
-      <forks>5,908</forks>
+      <stars>34,005</stars>
+      <forks>6,026</forks>
       <addStars>26,025</addStars>
       <contributors>
         <contributor>
@@ -45,12 +45,12 @@
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <description>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</description>
+      <description>Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.</description>
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,244</stars>
-      <forks>1,316</forks>
+      <stars>16,636</stars>
+      <forks>1,346</forks>
       <addStars>9,413</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/langbot-app/LangBot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>28,342</stars>
-      <forks>2,657</forks>
+      <stars>28,433</stars>
+      <forks>2,662</forks>
       <addStars>9,119</addStars>
       <contributors>
         <contributor>
@@ -125,8 +125,8 @@
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,064</stars>
-      <forks>3,210</forks>
+      <stars>25,244</stars>
+      <forks>3,236</forks>
       <addStars>9,553</addStars>
       <contributors>
         <contributor>
@@ -163,8 +163,8 @@
       <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>17,601</stars>
-      <forks>1,628</forks>
+      <stars>18,218</stars>
+      <forks>1,673</forks>
       <addStars>12,054</addStars>
       <contributors>
         <contributor>
@@ -201,8 +201,8 @@
       <guid>https://github.com/google-gemini/gemini-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>8,913</stars>
-      <forks>862</forks>
+      <stars>8,969</stars>
+      <forks>864</forks>
       <addStars>3,932</addStars>
       <contributors>
         <contributor>
@@ -234,8 +234,8 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>86,305</stars>
-      <forks>8,109</forks>
+      <stars>86,529</stars>
+      <forks>8,123</forks>
       <addStars>5,869</addStars>
       <contributors>
         <contributor>
@@ -267,8 +267,8 @@
       <guid>https://github.com/Wan-Video/Wan2.2</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>21,844</stars>
-      <forks>3,121</forks>
+      <stars>21,913</stars>
+      <forks>3,131</forks>
       <addStars>2,760</addStars>
       <contributors>
         <contributor>
@@ -299,47 +299,14 @@
       </contributors>
     </item>
     <item>
-      <title>sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <description>4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</description>
-      <guid>https://github.com/sickn33/agentic-awesome-skills</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>56,200</stars>
-      <forks>8,065</forks>
-      <addStars>5,710</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/184072420?s=40&amp;v=4</avatar>
-          <name>sickn33</name>
-          <url>https://github.com/sickn33</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/188885273?s=40&amp;v=4</avatar>
-          <name>sck000</name>
-          <url>https://github.com/sck000</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/84014263?s=40&amp;v=4</avatar>
-          <name>WHOISABHISHEKADHIKARI</name>
-          <url>https://github.com/WHOISABHISHEKADHIKARI</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
       <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
       <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
       <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>177,544</stars>
-      <forks>18,325</forks>
+      <stars>177,898</stars>
+      <forks>18,362</forks>
       <addStars>21,694</addStars>
       <contributors>
         <contributor>
@@ -376,8 +343,8 @@
       <guid>https://github.com/jundot/omlx</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>26,663</stars>
-      <forks>2,594</forks>
+      <stars>26,677</stars>
+      <forks>2,597</forks>
       <addStars>2,633</addStars>
       <contributors>
         <contributor>
@@ -408,47 +375,14 @@
       </contributors>
     </item>
     <item>
-      <title>HKUDS/Vibe-Trading</title>
-      <link>https://github.com/HKUDS/Vibe-Trading</link>
-      <description>"Vibe-Trading: Your Personal Trading Agent"</description>
-      <guid>https://github.com/HKUDS/Vibe-Trading</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>45,104</stars>
-      <forks>7,021</forks>
-      <addStars>5,926</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4</avatar>
-          <name>warren618</name>
-          <url>https://github.com/warren618</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2840631?s=40&amp;v=4</avatar>
-          <name>shadowinlife</name>
-          <url>https://github.com/shadowinlife</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/40085740?s=40&amp;v=4</avatar>
-          <name>he-yufeng</name>
-          <url>https://github.com/he-yufeng</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>NVIDIA/garak</title>
       <link>https://github.com/NVIDIA/garak</link>
       <description>the LLM vulnerability scanner</description>
       <guid>https://github.com/NVIDIA/garak</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,837</stars>
-      <forks>2,043</forks>
+      <stars>13,852</stars>
+      <forks>2,047</forks>
       <addStars>3,609</addStars>
       <contributors>
         <contributor>
@@ -474,40 +408,35 @@
       </contributors>
     </item>
     <item>
-      <title>NousResearch/hermes-agent</title>
-      <link>https://github.com/NousResearch/hermes-agent</link>
-      <description>The agent that grows with you</description>
-      <guid>https://github.com/NousResearch/hermes-agent</guid>
+      <title>HKUDS/Vibe-Trading</title>
+      <link>https://github.com/HKUDS/Vibe-Trading</link>
+      <description>"Vibe-Trading: Your Personal Trading Agent"</description>
+      <guid>https://github.com/HKUDS/Vibe-Trading</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>278,633</stars>
-      <forks>64,068</forks>
-      <addStars>12,708</addStars>
+      <stars>45,146</stars>
+      <forks>7,028</forks>
+      <addStars>5,926</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4</avatar>
-          <name>teknium1</name>
-          <url>https://github.com/teknium1</url>
+          <avatar>https://avatars.githubusercontent.com/u/127300695?s=40&amp;v=4</avatar>
+          <name>warren618</name>
+          <url>https://github.com/warren618</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/82637225?s=40&amp;v=4</avatar>
-          <name>kshitijk4poor</name>
-          <url>https://github.com/kshitijk4poor</url>
+          <avatar>https://avatars.githubusercontent.com/u/2840631?s=40&amp;v=4</avatar>
+          <name>shadowinlife</name>
+          <url>https://github.com/shadowinlife</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/446070?s=40&amp;v=4</avatar>
-          <name>c2h5oh</name>
-          <url>https://github.com/c2h5oh</url>
+          <avatar>https://avatars.githubusercontent.com/u/40085740?s=40&amp;v=4</avatar>
+          <name>he-yufeng</name>
+          <url>https://github.com/he-yufeng</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/770929?s=40&amp;v=4</avatar>
-          <name>OutThisLife</name>
-          <url>https://github.com/OutThisLife</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/196404565?s=40&amp;v=4</avatar>
-          <name>BearHuddleston</name>
-          <url>https://github.com/BearHuddleston</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
@@ -518,8 +447,8 @@
       <guid>https://github.com/commaai/openpilot</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>67,000</stars>
-      <forks>11,763</forks>
+      <stars>67,018</stars>
+      <forks>11,766</forks>
       <addStars>2,828</addStars>
       <contributors>
         <contributor>
@@ -550,35 +479,40 @@
       </contributors>
     </item>
     <item>
-      <title>mvanhorn/last30days-skill</title>
-      <link>https://github.com/mvanhorn/last30days-skill</link>
-      <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
-      <guid>https://github.com/mvanhorn/last30days-skill</guid>
+      <title>NousResearch/hermes-agent</title>
+      <link>https://github.com/NousResearch/hermes-agent</link>
+      <description>The agent that grows with you</description>
+      <guid>https://github.com/NousResearch/hermes-agent</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>89,229</stars>
-      <forks>7,965</forks>
-      <addStars>11,549</addStars>
+      <stars>278,765</stars>
+      <forks>64,117</forks>
+      <addStars>12,708</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
-          <name>mvanhorn</name>
-          <url>https://github.com/mvanhorn</url>
+          <avatar>https://avatars.githubusercontent.com/u/127238744?s=40&amp;v=4</avatar>
+          <name>teknium1</name>
+          <url>https://github.com/teknium1</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/82637225?s=40&amp;v=4</avatar>
+          <name>kshitijk4poor</name>
+          <url>https://github.com/kshitijk4poor</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/517103?s=40&amp;v=4</avatar>
-          <name>tmchow</name>
-          <url>https://github.com/tmchow</url>
+          <avatar>https://avatars.githubusercontent.com/u/446070?s=40&amp;v=4</avatar>
+          <name>c2h5oh</name>
+          <url>https://github.com/c2h5oh</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/158724?s=40&amp;v=4</avatar>
-          <name>iliaal</name>
-          <url>https://github.com/iliaal</url>
+          <avatar>https://avatars.githubusercontent.com/u/770929?s=40&amp;v=4</avatar>
+          <name>OutThisLife</name>
+          <url>https://github.com/OutThisLife</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/196404565?s=40&amp;v=4</avatar>
+          <name>BearHuddleston</name>
+          <url>https://github.com/BearHuddleston</url>
         </contributor>
       </contributors>
     </item>
@@ -589,8 +523,8 @@
       <guid>https://github.com/hacksider/Deep-Live-Cam</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>103,680</stars>
-      <forks>15,002</forks>
+      <stars>103,694</stars>
+      <forks>15,004</forks>
       <addStars>4,941</addStars>
       <contributors>
         <contributor>
@@ -627,8 +561,8 @@
       <guid>https://github.com/0x4m4/hexstrike-ai</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>17,594</stars>
-      <forks>3,578</forks>
+      <stars>17,646</stars>
+      <forks>3,585</forks>
       <addStars>3,614</addStars>
       <contributors>
         <contributor>
@@ -644,20 +578,20 @@
       </contributors>
     </item>
     <item>
-      <title>ethanplusai/sellbird</title>
-      <link>https://github.com/ethanplusai/sellbird</link>
-      <description>Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.</description>
-      <guid>https://github.com/ethanplusai/sellbird</guid>
+      <title>opendatalab/MinerU</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <description>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</description>
+      <guid>https://github.com/opendatalab/MinerU</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>13,396</stars>
-      <forks>2,675</forks>
-      <addStars>5,805</addStars>
+      <stars>90,979</stars>
+      <forks>7,305</forks>
+      <addStars>6,554</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/249879463?s=40&amp;v=4</avatar>
-          <name>ethanplusai</name>
-          <url>https://github.com/ethanplusai</url>
+          <avatar>https://avatars.githubusercontent.com/u/11393164?s=40&amp;v=4</avatar>
+          <name>myhloli</name>
+          <url>https://github.com/myhloli</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -665,75 +599,14 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/324858924?s=40&amp;v=4</avatar>
-          <name>gabrielaoimevbore-beep</name>
-          <url>https://github.com/gabrielaoimevbore-beep</url>
+          <avatar>https://avatars.githubusercontent.com/u/54933042?s=40&amp;v=4</avatar>
+          <name>Sidney233</name>
+          <url>https://github.com/Sidney233</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/113460291?s=40&amp;v=4</avatar>
-          <name>thekasyap</name>
-          <url>https://github.com/thekasyap</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/336808523?s=40&amp;v=4</avatar>
-          <name>xiaoheiai4719-collab</name>
-          <url>https://github.com/xiaoheiai4719-collab</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>p-e-w/heretic</title>
-      <link>https://github.com/p-e-w/heretic</link>
-      <description>Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more</description>
-      <guid>https://github.com/p-e-w/heretic</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>50,489</stars>
-      <forks>11,688</forks>
-      <addStars>6,705</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2702526?s=40&amp;v=4</avatar>
-          <name>p-e-w</name>
-          <url>https://github.com/p-e-w</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/175500353?s=40&amp;v=4</avatar>
-          <name>Vinay-Umrethe</name>
-          <url>https://github.com/Vinay-Umrethe</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1325515?s=40&amp;v=4</avatar>
-          <name>anrp</name>
-          <url>https://github.com/anrp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/133602907?s=40&amp;v=4</avatar>
-          <name>spikymoth</name>
-          <url>https://github.com/spikymoth</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>MervinPraison/PraisonAI</title>
-      <link>https://github.com/MervinPraison/PraisonAI</link>
-      <description>Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.</description>
-      <guid>https://github.com/MervinPraison/PraisonAI</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>10,669</stars>
-      <forks>1,794</forks>
-      <addStars>881</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/454862?s=40&amp;v=4</avatar>
-          <name>MervinPraison</name>
-          <url>https://github.com/MervinPraison</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/102640628?s=40&amp;v=4</avatar>
+          <name>dt-yy</name>
+          <url>https://github.com/dt-yy</url>
         </contributor>
       </contributors>
     </item>
@@ -744,8 +617,8 @@
       <guid>https://github.com/Panniantong/Agent-Reach</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>131,887</stars>
-      <forks>11,840</forks>
+      <stars>132,147</stars>
+      <forks>11,865</forks>
       <addStars>16,162</addStars>
       <contributors>
         <contributor>
@@ -772,6 +645,100 @@
           <avatar>https://avatars.githubusercontent.com/u/289980115?s=40&amp;v=4</avatar>
           <name>nyxst4ck</name>
           <url>https://github.com/nyxst4ck</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openai/skills</title>
+      <link>https://github.com/openai/skills</link>
+      <description>Skills Catalog for Codex</description>
+      <guid>https://github.com/openai/skills</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>30,954</stars>
+      <forks>2,238</forks>
+      <addStars>1,828</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/200841172?s=40&amp;v=4</avatar>
+          <name>dkundel-openai</name>
+          <url>https://github.com/dkundel-openai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/235382312?s=40&amp;v=4</avatar>
+          <name>gverma-openai</name>
+          <url>https://github.com/gverma-openai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/250380837?s=40&amp;v=4</avatar>
+          <name>vb-openai</name>
+          <url>https://github.com/vb-openai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/173195103?s=40&amp;v=4</avatar>
+          <name>ae-openai</name>
+          <url>https://github.com/ae-openai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32676955?s=40&amp;v=4</avatar>
+          <name>quuu</name>
+          <url>https://github.com/quuu</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>mvanhorn/last30days-skill</title>
+      <link>https://github.com/mvanhorn/last30days-skill</link>
+      <description>The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.</description>
+      <guid>https://github.com/mvanhorn/last30days-skill</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>89,328</stars>
+      <forks>7,976</forks>
+      <addStars>11,549</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/455140?s=40&amp;v=4</avatar>
+          <name>mvanhorn</name>
+          <url>https://github.com/mvanhorn</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/517103?s=40&amp;v=4</avatar>
+          <name>tmchow</name>
+          <url>https://github.com/tmchow</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/158724?s=40&amp;v=4</avatar>
+          <name>iliaal</name>
+          <url>https://github.com/iliaal</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>MervinPraison/PraisonAI</title>
+      <link>https://github.com/MervinPraison/PraisonAI</link>
+      <description>Open-source Python framework for AI agent teams. Run them in Telegram, Discord, Slack or WhatsApp, on a schedule with spend caps, or fully offline on your own computer.</description>
+      <guid>https://github.com/MervinPraison/PraisonAI</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>10,676</stars>
+      <forks>1,794</forks>
+      <addStars>881</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/454862?s=40&amp;v=4</avatar>
+          <name>MervinPraison</name>
+          <url>https://github.com/MervinPraison</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
       </contributors>
     </item>
