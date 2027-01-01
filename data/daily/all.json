@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Daily Trending",
   "description": "Daily Trending of All Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 20:33:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:20:16 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
@@ -10,9 +10,9 @@
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "15,843",
-      "forks": "1,286",
-      "addStars": "1,251",
+      "stars": "16,242",
+      "forks": "1,316",
+      "addStars": "1,260",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
       "languageColor": "#89e051",
-      "stars": "363,486",
-      "forks": "30,736",
-      "addStars": "1,482",
+      "stars": "363,892",
+      "forks": "30,780",
+      "addStars": "1,489",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28293365?s=40&v=4",
@@ -74,9 +74,9 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "55,935",
-      "forks": "6,605",
-      "addStars": "178",
+      "stars": "56,128",
+      "forks": "6,625",
+      "addStars": "207",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/178829317?s=40&v=4",
@@ -111,9 +111,9 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "90,468",
-      "forks": "7,267",
-      "addStars": "971",
+      "stars": "90,788",
+      "forks": "7,288",
+      "addStars": "968",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
@@ -143,9 +143,9 @@
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "42,841",
-      "forks": "3,571",
-      "addStars": "134",
+      "stars": "43,161",
+      "forks": "3,591",
+      "addStars": "152",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
@@ -170,9 +170,9 @@
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "227,247",
-      "forks": "11,846",
-      "addStars": "1,192",
+      "stars": "227,625",
+      "forks": "11,875",
+      "addStars": "1,189",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
@@ -202,9 +202,9 @@
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,395",
-      "forks": "681",
-      "addStars": "430",
+      "stars": "9,906",
+      "forks": "706",
+      "addStars": "318",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
@@ -239,9 +239,9 @@
       "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
       "language": "Go",
       "languageColor": "#00ADD8",
-      "stars": "8,708",
-      "forks": "594",
-      "addStars": "22",
+      "stars": "8,855",
+      "forks": "603",
+      "addStars": "35",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/25448214?s=40&v=4",
@@ -271,9 +271,9 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,198",
-      "forks": "12,640",
-      "addStars": "403",
+      "stars": "88,432",
+      "forks": "12,670",
+      "addStars": "376",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/219644?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "7,602",
-      "forks": "544",
-      "addStars": "1,777",
+      "stars": "8,164",
+      "forks": "572",
+      "addStars": "1,774",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/93106514?s=40&v=4",
@@ -333,9 +333,9 @@
           "url": "https://github.com/steppergg"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/185898027?s=40&v=4",
-          "name": "forgottenlab",
-          "url": "https://github.com/forgottenlab"
+          "avatar": "https://avatars.githubusercontent.com/u/112902220?s=40&v=4",
+          "name": "Unbistrackted",
+          "url": "https://github.com/Unbistrackted"
         }
       ]
     },
@@ -345,9 +345,9 @@
       "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "27,992",
-      "forks": "2,202",
-      "addStars": "208",
+      "stars": "28,154",
+      "forks": "2,215",
+      "addStars": "213",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28106858?s=40&v=4",

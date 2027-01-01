@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Monthly Trending",
   "description": "Monthly Trending of Rust Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Thu, 31 Dec 2026 20:33:10 GMT",
+  "pubDate": "Fri, 01 Jan 2027 08:20:16 GMT",
   "items": [
     {
       "title": "rustdesk/rustdesk",
@@ -10,9 +10,9 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "138,926",
-      "forks": "22,947",
-      "addStars": "7,053",
+      "stars": "139,003",
+      "forks": "22,956",
+      "addStars": "7,124",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/71636191?s=40&v=4",
@@ -47,9 +47,9 @@
       "description": "Rune: Native UI framework",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,609",
-      "forks": "748",
-      "addStars": "6,798",
+      "stars": "15,653",
+      "forks": "755",
+      "addStars": "6,736",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/10430890?s=40&v=4",
@@ -79,9 +79,9 @@
       "description": "Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS & Android.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,425",
-      "forks": "832",
-      "addStars": "3,099",
+      "stars": "6,444",
+      "forks": "837",
+      "addStars": "3,111",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/87142457?s=40&v=4",
@@ -116,9 +116,9 @@
       "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "110,989",
-      "forks": "14,272",
-      "addStars": "5,762",
+      "stars": "111,017",
+      "forks": "14,275",
+      "addStars": "5,746",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2934394?s=40&v=4",
@@ -148,9 +148,9 @@
       "description": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "19,730",
-      "forks": "1,571",
-      "addStars": "6,855",
+      "stars": "19,894",
+      "forks": "1,593",
+      "addStars": "6,808",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -175,9 +175,9 @@
       "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "6,154",
+      "stars": "6,199",
       "forks": "541",
-      "addStars": "2,430",
+      "addStars": "2,479",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/5518?s=40&v=4",
@@ -195,14 +195,14 @@
           "url": "https://github.com/madcodelife"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/20092316?s=40&v=4",
-          "name": "sunli829",
-          "url": "https://github.com/sunli829"
-        },
-        {
           "avatar": "https://avatars.githubusercontent.com/u/69903523?s=40&v=4",
           "name": "AuroraZiling",
           "url": "https://github.com/AuroraZiling"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20092316?s=40&v=4",
+          "name": "sunli829",
+          "url": "https://github.com/sunli829"
         }
       ]
     },
@@ -212,9 +212,9 @@
       "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "24,315",
+      "stars": "24,331",
       "forks": "2,854",
-      "addStars": "2,300",
+      "addStars": "2,292",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/94247773?s=40&v=4",
@@ -244,9 +244,9 @@
       "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "42,239",
-      "forks": "2,798",
-      "addStars": "2,823",
+      "stars": "42,251",
+      "forks": "2,801",
+      "addStars": "2,882",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/1235925?s=40&v=4",
@@ -271,9 +271,9 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "46,470",
-      "forks": "1,476",
-      "addStars": "42,073",
+      "stars": "46,888",
+      "forks": "1,491",
+      "addStars": "43,254",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/101520596?s=40&v=4",
@@ -308,9 +308,9 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,386",
-      "forks": "2,268",
-      "addStars": "17,164",
+      "stars": "26,429",
+      "forks": "2,271",
+      "addStars": "17,221",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/28166244?s=40&v=4",
@@ -340,9 +340,9 @@
       "description": "A refreshingly simple data-driven game engine built in Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "51,050",
-      "forks": "5,294",
-      "addStars": "1,025",
+      "stars": "51,065",
+      "forks": "5,295",
+      "addStars": "1,037",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/2694663?s=40&v=4",
@@ -377,9 +377,9 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "169,389",
-      "forks": "12,057",
-      "addStars": "8,239",
+      "stars": "169,488",
+      "forks": "12,067",
+      "addStars": "8,312",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/77394545?s=40&v=4",
@@ -409,9 +409,9 @@
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "15,493",
-      "forks": "1,123",
-      "addStars": "5,494",
+      "stars": "15,512",
+      "forks": "1,126",
+      "addStars": "5,549",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/61503739?s=40&v=4",
@@ -441,7 +441,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "10,548",
+      "stars": "10,550",
       "forks": "638",
       "addStars": "1,365",
       "contributors": [
@@ -478,9 +478,9 @@
       "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,413",
-      "forks": "684",
-      "addStars": "6,639",
+      "stars": "9,466",
+      "forks": "693",
+      "addStars": "6,686",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3757771?s=40&v=4",
@@ -515,9 +515,9 @@
       "description": "programmatic video rendering framework that is actually fast",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "8,647",
-      "forks": "361",
-      "addStars": "5,658",
+      "stars": "8,815",
+      "forks": "366",
+      "addStars": "5,685",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/16926049?s=40&v=4",

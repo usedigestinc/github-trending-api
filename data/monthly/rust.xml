@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Rust Languages in GitHub</description>
-    <pubDate>Thu, 31 Dec 2026 20:33:10 GMT</pubDate>
+    <pubDate>Fri, 01 Jan 2027 08:20:16 GMT</pubDate>
     <item>
       <title>rustdesk/rustdesk</title>
       <link>https://github.com/rustdesk/rustdesk</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/rustdesk/rustdesk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>138,926</stars>
-      <forks>22,947</forks>
-      <addStars>7,053</addStars>
+      <stars>139,003</stars>
+      <forks>22,956</forks>
+      <addStars>7,124</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/71636191?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/anomalyco/rune</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,609</stars>
-      <forks>748</forks>
-      <addStars>6,798</addStars>
+      <stars>15,653</stars>
+      <forks>755</forks>
+      <addStars>6,736</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/10430890?s=40&amp;v=4</avatar>
@@ -82,9 +82,9 @@
       <guid>https://github.com/ardia-browser/ardia</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,425</stars>
-      <forks>832</forks>
-      <addStars>3,099</addStars>
+      <stars>6,444</stars>
+      <forks>837</forks>
+      <addStars>3,111</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/ruvnet/RuView</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>110,989</stars>
-      <forks>14,272</forks>
-      <addStars>5,762</addStars>
+      <stars>111,017</stars>
+      <forks>14,275</forks>
+      <addStars>5,746</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2934394?s=40&amp;v=4</avatar>
@@ -153,9 +153,9 @@
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>19,730</stars>
-      <forks>1,571</forks>
-      <addStars>6,855</addStars>
+      <stars>19,894</stars>
+      <forks>1,593</forks>
+      <addStars>6,808</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -181,9 +181,9 @@
       <guid>https://github.com/longbridge/nsh</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,154</stars>
+      <stars>6,199</stars>
       <forks>541</forks>
-      <addStars>2,430</addStars>
+      <addStars>2,479</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5518?s=40&amp;v=4</avatar>
@@ -201,14 +201,14 @@
           <url>https://github.com/madcodelife</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20092316?s=40&amp;v=4</avatar>
-          <name>sunli829</name>
-          <url>https://github.com/sunli829</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/69903523?s=40&amp;v=4</avatar>
           <name>AuroraZiling</name>
           <url>https://github.com/AuroraZiling</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20092316?s=40&amp;v=4</avatar>
+          <name>sunli829</name>
+          <url>https://github.com/sunli829</url>
         </contributor>
       </contributors>
     </item>
@@ -219,9 +219,9 @@
       <guid>https://github.com/1jehuang/jcode</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>24,315</stars>
+      <stars>24,331</stars>
       <forks>2,854</forks>
-      <addStars>2,300</addStars>
+      <addStars>2,292</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4</avatar>
@@ -252,9 +252,9 @@
       <guid>https://github.com/AlexsJones/llmfit</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>42,239</stars>
-      <forks>2,798</forks>
-      <addStars>2,823</addStars>
+      <stars>42,251</stars>
+      <forks>2,801</forks>
+      <addStars>2,882</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
@@ -280,9 +280,9 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>46,470</stars>
-      <forks>1,476</forks>
-      <addStars>42,073</addStars>
+      <stars>46,888</stars>
+      <forks>1,491</forks>
+      <addStars>43,254</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4</avatar>
@@ -318,9 +318,9 @@
       <guid>https://github.com/magnitudedev/magnitude</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>26,386</stars>
-      <forks>2,268</forks>
-      <addStars>17,164</addStars>
+      <stars>26,429</stars>
+      <forks>2,271</forks>
+      <addStars>17,221</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4</avatar>
@@ -351,9 +351,9 @@
       <guid>https://github.com/bevyengine/bevy</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>51,050</stars>
-      <forks>5,294</forks>
-      <addStars>1,025</addStars>
+      <stars>51,065</stars>
+      <forks>5,295</forks>
+      <addStars>1,037</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2694663?s=40&amp;v=4</avatar>
@@ -389,9 +389,9 @@
       <guid>https://github.com/clash-verge-rev/clash-verge-rev</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>169,389</stars>
-      <forks>12,057</forks>
-      <addStars>8,239</addStars>
+      <stars>169,488</stars>
+      <forks>12,067</forks>
+      <addStars>8,312</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4</avatar>
@@ -422,9 +422,9 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,493</stars>
-      <forks>1,123</forks>
-      <addStars>5,494</addStars>
+      <stars>15,512</stars>
+      <forks>1,126</forks>
+      <addStars>5,549</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/61503739?s=40&amp;v=4</avatar>
@@ -455,7 +455,7 @@
       <guid>https://github.com/pydantic/monty</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,548</stars>
+      <stars>10,550</stars>
       <forks>638</forks>
       <addStars>1,365</addStars>
       <contributors>
@@ -493,9 +493,9 @@
       <guid>https://github.com/zed-industries/gpui</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,413</stars>
-      <forks>684</forks>
-      <addStars>6,639</addStars>
+      <stars>9,466</stars>
+      <forks>693</forks>
+      <addStars>6,686</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4</avatar>
@@ -531,9 +531,9 @@
       <guid>https://github.com/dmtrKovalenko/fframes</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>8,647</stars>
-      <forks>361</forks>
-      <addStars>5,658</addStars>
+      <stars>8,815</stars>
+      <forks>366</forks>
+      <addStars>5,685</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/16926049?s=40&amp;v=4</avatar>
