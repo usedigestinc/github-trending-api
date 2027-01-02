@@ -3,7 +3,7 @@
     <title>GitHub All Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of All Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:46:04 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:58:11 GMT</pubDate>
     <item>
       <title>0x0funky/agent-sprite-forge</title>
       <link>https://github.com/0x0funky/agent-sprite-forge</link>
@@ -11,8 +11,8 @@
       <guid>https://github.com/0x0funky/agent-sprite-forge</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>16,852</stars>
-      <forks>1,362</forks>
+      <stars>17,152</stars>
+      <forks>1,381</forks>
       <addStars>9,273</addStars>
       <contributors>
         <contributor>
@@ -49,8 +49,8 @@
       <guid>https://github.com/Thysrael/Horizon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>25,357</stars>
-      <forks>3,245</forks>
+      <stars>25,509</stars>
+      <forks>3,264</forks>
       <addStars>7,767</addStars>
       <contributors>
         <contributor>
@@ -87,8 +87,8 @@
       <guid>https://github.com/opendatalab/MinerU</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>91,104</stars>
-      <forks>7,314</forks>
+      <stars>91,232</stars>
+      <forks>7,319</forks>
       <addStars>5,320</addStars>
       <contributors>
         <contributor>
@@ -114,52 +114,14 @@
       </contributors>
     </item>
     <item>
-      <title>kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
-      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>18,605</stars>
-      <forks>1,706</forks>
-      <addStars>7,012</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4</avatar>
-          <name>kalil0321</name>
-          <url>https://github.com/kalil0321</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/38157959?s=40&amp;v=4</avatar>
-          <name>johnson020202</name>
-          <url>https://github.com/johnson020202</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/405711?s=40&amp;v=4</avatar>
-          <name>maxazure</name>
-          <url>https://github.com/maxazure</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <description>Autonomous Hacking Agent for Red Team</description>
       <guid>https://github.com/BitterSecurity/Decepticon</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>34,530</stars>
-      <forks>6,106</forks>
+      <stars>35,140</stars>
+      <forks>6,214</forks>
       <addStars>9,949</addStars>
       <contributors>
         <contributor>
@@ -190,14 +152,90 @@
       </contributors>
     </item>
     <item>
+      <title>kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <description>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</description>
+      <guid>https://github.com/kalil0321/reverse-api-engineer</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>19,058</stars>
+      <forks>1,739</forks>
+      <addStars>7,012</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/92564081?s=40&amp;v=4</avatar>
+          <name>kalil0321</name>
+          <url>https://github.com/kalil0321</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/38157959?s=40&amp;v=4</avatar>
+          <name>johnson020202</name>
+          <url>https://github.com/johnson020202</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/405711?s=40&amp;v=4</avatar>
+          <name>maxazure</name>
+          <url>https://github.com/maxazure</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
+          <name>cursoragent</name>
+          <url>https://github.com/cursoragent</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>shinyobjectz/raea</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
+      <guid>https://github.com/shinyobjectz/raea</guid>
+      <language>TypeScript</language>
+      <languageColor>#3178c6</languageColor>
+      <stars>10,981</stars>
+      <forks>765</forks>
+      <addStars>3,557</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/198368214?s=40&amp;v=4</avatar>
+          <name>shinyobjectz</name>
+          <url>https://github.com/shinyobjectz</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/29676193?s=40&amp;v=4</avatar>
+          <name>Sarverott</name>
+          <url>https://github.com/Sarverott</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/292991971?s=40&amp;v=4</avatar>
+          <name>JimGHTB12</name>
+          <url>https://github.com/JimGHTB12</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/69670970?s=40&amp;v=4</avatar>
+          <name>SirSicard</name>
+          <url>https://github.com/SirSicard</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>Panniantong/Agent-Reach</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
       <description>Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</description>
       <guid>https://github.com/Panniantong/Agent-Reach</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>132,357</stars>
-      <forks>11,884</forks>
+      <stars>132,596</stars>
+      <forks>11,914</forks>
       <addStars>8,655</addStars>
       <contributors>
         <contributor>
@@ -234,8 +272,8 @@
       <guid>https://github.com/anhao/ai-pose-gallery-zh</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>14,062</stars>
-      <forks>3,510</forks>
+      <stars>14,206</stars>
+      <forks>3,529</forks>
       <addStars>2,851</addStars>
       <contributors>
         <contributor>
@@ -266,90 +304,14 @@
       </contributors>
     </item>
     <item>
-      <title>nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <description>An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</description>
-      <guid>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</guid>
-      <language>Python</language>
-      <languageColor>#3572A5</languageColor>
-      <stars>178,149</stars>
-      <forks>18,386</forks>
-      <addStars>6,816</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3197896?s=40&amp;v=4</avatar>
-          <name>viettranx</name>
-          <url>https://github.com/viettranx</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6857382?s=40&amp;v=4</avatar>
-          <name>mrgoonie</name>
-          <url>https://github.com/mrgoonie</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127024890?s=40&amp;v=4</avatar>
-          <name>clark-cant</name>
-          <url>https://github.com/clark-cant</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/99131573?s=40&amp;v=4</avatar>
-          <name>ryrk1020</name>
-          <url>https://github.com/ryrk1020</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>shinyobjectz/raea</title>
-      <link>https://github.com/shinyobjectz/raea</link>
-      <description>Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</description>
-      <guid>https://github.com/shinyobjectz/raea</guid>
-      <language>TypeScript</language>
-      <languageColor>#3178c6</languageColor>
-      <stars>10,418</stars>
-      <forks>737</forks>
-      <addStars>3,557</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/198368214?s=40&amp;v=4</avatar>
-          <name>shinyobjectz</name>
-          <url>https://github.com/shinyobjectz</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/29676193?s=40&amp;v=4</avatar>
-          <name>Sarverott</name>
-          <url>https://github.com/Sarverott</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/292991971?s=40&amp;v=4</avatar>
-          <name>JimGHTB12</name>
-          <url>https://github.com/JimGHTB12</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/69670970?s=40&amp;v=4</avatar>
-          <name>SirSicard</name>
-          <url>https://github.com/SirSicard</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>sergebulaev/linkedin-skills</title>
       <link>https://github.com/sergebulaev/linkedin-skills</link>
       <description>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</description>
       <guid>https://github.com/sergebulaev/linkedin-skills</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>10,007</stars>
-      <forks>1,249</forks>
+      <stars>10,094</stars>
+      <forks>1,253</forks>
       <addStars>3,072</addStars>
       <contributors>
         <contributor>
@@ -376,8 +338,8 @@
       <guid>https://github.com/OpenBMB/VoxCPM</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>47,320</stars>
-      <forks>5,341</forks>
+      <stars>47,408</stars>
+      <forks>5,348</forks>
       <addStars>2,621</addStars>
       <contributors>
         <contributor>
@@ -414,8 +376,8 @@
       <guid>https://github.com/bytedance/deer-flow</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>88,678</stars>
-      <forks>12,715</forks>
+      <stars>88,782</stars>
+      <forks>12,736</forks>
       <addStars>1,784</addStars>
       <contributors>
         <contributor>
@@ -446,52 +408,14 @@
       </contributors>
     </item>
     <item>
-      <title>Gamer92000/echo-dot-assist</title>
-      <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <description>Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</description>
-      <guid>https://github.com/Gamer92000/echo-dot-assist</guid>
-      <language>C</language>
-      <languageColor>#555555</languageColor>
-      <stars>4,975</stars>
-      <forks>442</forks>
-      <addStars>1,356</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/42619277?s=40&amp;v=4</avatar>
-          <name>Gamer92000</name>
-          <url>https://github.com/Gamer92000</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/68986198?s=40&amp;v=4</avatar>
-          <name>rafaeljabbour</name>
-          <url>https://github.com/rafaeljabbour</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/122494589?s=40&amp;v=4</avatar>
-          <name>Nt-f</name>
-          <url>https://github.com/Nt-f</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/86508179?s=40&amp;v=4</avatar>
-          <name>baudneo</name>
-          <url>https://github.com/baudneo</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>NVIDIA/warp</title>
       <link>https://github.com/NVIDIA/warp</link>
       <description>A Python framework for GPU-accelerated simulation, robotics, and machine learning.</description>
       <guid>https://github.com/NVIDIA/warp</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>9,110</stars>
-      <forks>903</forks>
+      <stars>9,148</stars>
+      <forks>906</forks>
       <addStars>1,550</addStars>
       <contributors>
         <contributor>
@@ -518,6 +442,34 @@
           <avatar>https://avatars.githubusercontent.com/u/1659707?s=40&amp;v=4</avatar>
           <name>c0d1f1ed</name>
           <url>https://github.com/c0d1f1ed</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>soxoj/maigret</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <description>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
+      <guid>https://github.com/soxoj/maigret</guid>
+      <language>Python</language>
+      <languageColor>#3572A5</languageColor>
+      <stars>44,383</stars>
+      <forks>3,672</forks>
+      <addStars>1,849</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/31013580?s=40&amp;v=4</avatar>
+          <name>soxoj</name>
+          <url>https://github.com/soxoj</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/99247491?s=40&amp;v=4</avatar>
+          <name>kustermariocoding</name>
+          <url>https://github.com/kustermariocoding</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/144252170?s=40&amp;v=4</avatar>
+          <name>GeneralTony007</name>
+          <url>https://github.com/GeneralTony007</url>
         </contributor>
       </contributors>
     </item>

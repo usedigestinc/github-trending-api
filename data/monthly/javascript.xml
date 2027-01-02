@@ -3,40 +3,7 @@
     <title>GitHub Javascript Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:46:04 GMT</pubDate>
-    <item>
-      <title>google-gemini/demolab</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
-      <guid>https://github.com/google-gemini/demolab</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>12,534</stars>
-      <forks>769</forks>
-      <addStars>8,586</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
-          <name>philschmid</name>
-          <url>https://github.com/philschmid</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/352363009?s=40&amp;v=4</avatar>
-          <name>genevieve-h</name>
-          <url>https://github.com/genevieve-h</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/19182598?s=40&amp;v=4</avatar>
-          <name>bebechien</name>
-          <url>https://github.com/bebechien</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/191003133?s=40&amp;v=4</avatar>
-          <name>ASCCJR</name>
-          <url>https://github.com/ASCCJR</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Sat, 02 Jan 2027 18:58:11 GMT</pubDate>
     <item>
       <title>openai/plugins</title>
       <link>https://github.com/openai/plugins</link>
@@ -44,8 +11,8 @@
       <guid>https://github.com/openai/plugins</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>13,847</stars>
-      <forks>1,598</forks>
+      <stars>13,879</stars>
+      <forks>1,602</forks>
       <addStars>5,453</addStars>
       <contributors>
         <contributor>
@@ -76,14 +43,47 @@
       </contributors>
     </item>
     <item>
+      <title>google-gemini/demolab</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <description>Skills, prompts, and scripts used to build and reproduce Gemini model demos</description>
+      <guid>https://github.com/google-gemini/demolab</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>12,648</stars>
+      <forks>780</forks>
+      <addStars>8,586</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32632186?s=40&amp;v=4</avatar>
+          <name>philschmid</name>
+          <url>https://github.com/philschmid</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/352363009?s=40&amp;v=4</avatar>
+          <name>genevieve-h</name>
+          <url>https://github.com/genevieve-h</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/19182598?s=40&amp;v=4</avatar>
+          <name>bebechien</name>
+          <url>https://github.com/bebechien</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/191003133?s=40&amp;v=4</avatar>
+          <name>ASCCJR</name>
+          <url>https://github.com/ASCCJR</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>mksglu/context-mode</title>
       <link>https://github.com/mksglu/context-mode</link>
       <description>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</description>
       <guid>https://github.com/mksglu/context-mode</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>45,682</stars>
-      <forks>3,006</forks>
+      <stars>45,767</stars>
+      <forks>3,013</forks>
       <addStars>11,168</addStars>
       <contributors>
         <contributor>
@@ -115,8 +115,8 @@
       <guid>https://github.com/mrdoob/three.js</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>123,902</stars>
-      <forks>37,729</forks>
+      <stars>123,987</stars>
+      <forks>37,752</forks>
       <addStars>4,029</addStars>
       <contributors>
         <contributor>
@@ -153,8 +153,8 @@
       <guid>https://github.com/jackwener/OpenCLI</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>34,026</stars>
-      <forks>3,342</forks>
+      <stars>34,046</stars>
+      <forks>3,343</forks>
       <addStars>2,601</addStars>
       <contributors>
         <contributor>
@@ -185,14 +185,52 @@
       </contributors>
     </item>
     <item>
+      <title>coreyhaines31/marketingskills</title>
+      <link>https://github.com/coreyhaines31/marketingskills</link>
+      <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</description>
+      <guid>https://github.com/coreyhaines31/marketingskills</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>70,753</stars>
+      <forks>10,599</forks>
+      <addStars>6,982</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/34802794?s=40&amp;v=4</avatar>
+          <name>coreyhaines31</name>
+          <url>https://github.com/coreyhaines31</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4</avatar>
+          <name>rudycelekli</name>
+          <url>https://github.com/rudycelekli</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/289058786?s=40&amp;v=4</avatar>
+          <name>ampagent</name>
+          <url>https://github.com/ampagent</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/93219218?s=40&amp;v=4</avatar>
+          <name>aaronbeashel</name>
+          <url>https://github.com/aaronbeashel</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>tt-a1i/archify</title>
       <link>https://github.com/tt-a1i/archify</link>
       <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill &amp; MCP server for Claude Code, Codex, Cursor and more.</description>
       <guid>https://github.com/tt-a1i/archify</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>116,952</stars>
-      <forks>8,030</forks>
+      <stars>117,198</stars>
+      <forks>8,047</forks>
       <addStars>15,015</addStars>
       <contributors>
         <contributor>
@@ -224,8 +262,8 @@
       <guid>https://github.com/iart-ai/motion-skills</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>4,049</stars>
-      <forks>502</forks>
+      <stars>4,079</stars>
+      <forks>507</forks>
       <addStars>1,550</addStars>
       <contributors>
         <contributor>
@@ -246,40 +284,25 @@
       </contributors>
     </item>
     <item>
-      <title>coreyhaines31/marketingskills</title>
-      <link>https://github.com/coreyhaines31/marketingskills</link>
-      <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</description>
-      <guid>https://github.com/coreyhaines31/marketingskills</guid>
+      <title>greensock/GSAP</title>
+      <link>https://github.com/greensock/GSAP</link>
+      <description>GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.</description>
+      <guid>https://github.com/greensock/GSAP</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>70,644</stars>
-      <forks>10,578</forks>
-      <addStars>6,982</addStars>
+      <stars>33,630</stars>
+      <forks>2,743</forks>
+      <addStars>2,010</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34802794?s=40&amp;v=4</avatar>
-          <name>coreyhaines31</name>
-          <url>https://github.com/coreyhaines31</url>
+          <avatar>https://avatars.githubusercontent.com/u/2389714?s=40&amp;v=4</avatar>
+          <name>jackdoyle</name>
+          <url>https://github.com/jackdoyle</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4</avatar>
-          <name>rudycelekli</name>
-          <url>https://github.com/rudycelekli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/289058786?s=40&amp;v=4</avatar>
-          <name>ampagent</name>
-          <url>https://github.com/ampagent</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/93219218?s=40&amp;v=4</avatar>
-          <name>aaronbeashel</name>
-          <url>https://github.com/aaronbeashel</url>
+          <avatar>https://avatars.githubusercontent.com/u/3691490?s=40&amp;v=4</avatar>
+          <name>PeterDaveHello</name>
+          <url>https://github.com/PeterDaveHello</url>
         </contributor>
       </contributors>
     </item>
@@ -290,8 +313,8 @@
       <guid>https://github.com/DietrichGebert/ponytail</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>224,058</stars>
-      <forks>13,412</forks>
+      <stars>224,434</stars>
+      <forks>13,458</forks>
       <addStars>21,805</addStars>
       <contributors>
         <contributor>
@@ -322,78 +345,35 @@
       </contributors>
     </item>
     <item>
-      <title>heydamir/unslop</title>
-      <link>https://github.com/heydamir/unslop</link>
-      <description>A Claude skill that turns vibecoded, AI-looking UI into a designed interface</description>
-      <guid>https://github.com/heydamir/unslop</guid>
+      <title>DavidHDev/react-bits</title>
+      <link>https://github.com/DavidHDev/react-bits</link>
+      <description>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.</description>
+      <guid>https://github.com/DavidHDev/react-bits</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>36,432</stars>
-      <forks>2,453</forks>
-      <addStars>11,756</addStars>
+      <stars>57,150</stars>
+      <forks>2,979</forks>
+      <addStars>3,281</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/97800728?s=40&amp;v=4</avatar>
-          <name>heydamir</name>
-          <url>https://github.com/heydamir</url>
+          <avatar>https://avatars.githubusercontent.com/u/48634587?s=40&amp;v=4</avatar>
+          <name>DavidHDev</name>
+          <url>https://github.com/DavidHDev</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35871415?s=40&amp;v=4</avatar>
-          <name>dhruv1220</name>
-          <url>https://github.com/dhruv1220</url>
+          <avatar>https://avatars.githubusercontent.com/u/176131572?s=40&amp;v=4</avatar>
+          <name>EnderRomantice</name>
+          <url>https://github.com/EnderRomantice</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/111167585?s=40&amp;v=4</avatar>
-          <name>Parsa-Emami</name>
-          <url>https://github.com/Parsa-Emami</url>
+          <avatar>https://avatars.githubusercontent.com/u/59484474?s=40&amp;v=4</avatar>
+          <name>PedroMarianoAlmeida</name>
+          <url>https://github.com/PedroMarianoAlmeida</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/208817291?s=40&amp;v=4</avatar>
-          <name>ryoaonetsuki</name>
-          <url>https://github.com/ryoaonetsuki</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>affaan-m/ECC</title>
-      <link>https://github.com/affaan-m/ECC</link>
-      <description>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</description>
-      <guid>https://github.com/affaan-m/ECC</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>333,294</stars>
-      <forks>48,493</forks>
-      <addStars>20,069</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/124439313?s=40&amp;v=4</avatar>
-          <name>affaan-m</name>
-          <url>https://github.com/affaan-m</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49814733?s=40&amp;v=4</avatar>
-          <name>haelyra</name>
-          <url>https://github.com/haelyra</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24193489?s=40&amp;v=4</avatar>
-          <name>montjeffrey</name>
-          <url>https://github.com/montjeffrey</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/132809511?s=40&amp;v=4</avatar>
-          <name>Afloat16</name>
-          <url>https://github.com/Afloat16</url>
+          <avatar>https://avatars.githubusercontent.com/u/144530321?s=40&amp;v=4</avatar>
+          <name>joyalgeorgekj</name>
+          <url>https://github.com/joyalgeorgekj</url>
         </contributor>
       </contributors>
     </item>
@@ -404,8 +384,8 @@
       <guid>https://github.com/HeyPuter/everything</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>19,698</stars>
-      <forks>1,870</forks>
+      <stars>19,822</stars>
+      <forks>1,882</forks>
       <addStars>9,452</addStars>
       <contributors>
         <contributor>
@@ -438,7 +418,7 @@
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
       <stars>52,876</stars>
-      <forks>5,136</forks>
+      <forks>5,135</forks>
       <addStars>514</addStars>
       <contributors>
         <contributor>
@@ -459,96 +439,78 @@
       </contributors>
     </item>
     <item>
-      <title>DavidHDev/react-bits</title>
-      <link>https://github.com/DavidHDev/react-bits</link>
-      <description>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.</description>
-      <guid>https://github.com/DavidHDev/react-bits</guid>
+      <title>heydamir/unslop</title>
+      <link>https://github.com/heydamir/unslop</link>
+      <description>A Claude skill that turns vibecoded, AI-looking UI into a designed interface</description>
+      <guid>https://github.com/heydamir/unslop</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>56,967</stars>
-      <forks>2,970</forks>
-      <addStars>3,281</addStars>
+      <stars>36,565</stars>
+      <forks>2,463</forks>
+      <addStars>11,756</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48634587?s=40&amp;v=4</avatar>
-          <name>DavidHDev</name>
-          <url>https://github.com/DavidHDev</url>
+          <avatar>https://avatars.githubusercontent.com/u/97800728?s=40&amp;v=4</avatar>
+          <name>heydamir</name>
+          <url>https://github.com/heydamir</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/176131572?s=40&amp;v=4</avatar>
-          <name>EnderRomantice</name>
-          <url>https://github.com/EnderRomantice</url>
+          <avatar>https://avatars.githubusercontent.com/u/35871415?s=40&amp;v=4</avatar>
+          <name>dhruv1220</name>
+          <url>https://github.com/dhruv1220</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/59484474?s=40&amp;v=4</avatar>
-          <name>PedroMarianoAlmeida</name>
-          <url>https://github.com/PedroMarianoAlmeida</url>
+          <avatar>https://avatars.githubusercontent.com/u/111167585?s=40&amp;v=4</avatar>
+          <name>Parsa-Emami</name>
+          <url>https://github.com/Parsa-Emami</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/144530321?s=40&amp;v=4</avatar>
-          <name>joyalgeorgekj</name>
-          <url>https://github.com/joyalgeorgekj</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>citrolabs/ego-lite</title>
-      <link>https://github.com/citrolabs/ego-lite</link>
-      <description>The fastest browser for AI agents to run browser automation, built for sharing your logged-in browser state with your AI agents, like Codex or Claude Code, without disturbing you. Zero cost, zero config.</description>
-      <guid>https://github.com/citrolabs/ego-lite</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>30,919</stars>
-      <forks>1,739</forks>
-      <addStars>5,501</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8353464?s=40&amp;v=4</avatar>
-          <name>joway</name>
-          <url>https://github.com/joway</url>
+          <avatar>https://avatars.githubusercontent.com/u/208817291?s=40&amp;v=4</avatar>
+          <name>ryoaonetsuki</name>
+          <url>https://github.com/ryoaonetsuki</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
         </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/22140958?s=40&amp;v=4</avatar>
-          <name>section9-lab</name>
-          <url>https://github.com/section9-lab</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17873165?s=40&amp;v=4</avatar>
-          <name>aute</name>
-          <url>https://github.com/aute</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/77671587?s=40&amp;v=4</avatar>
-          <name>WUXM5</name>
-          <url>https://github.com/WUXM5</url>
-        </contributor>
       </contributors>
     </item>
     <item>
-      <title>greensock/GSAP</title>
-      <link>https://github.com/greensock/GSAP</link>
-      <description>GSAP (GreenSock Animation Platform): high-performance JavaScript animation for anything JavaScript can touch. 100% free, including every plugin.</description>
-      <guid>https://github.com/greensock/GSAP</guid>
+      <title>projectdiscovery/nuclei-templates</title>
+      <link>https://github.com/projectdiscovery/nuclei-templates</link>
+      <description>Community curated list of templates for the nuclei engine to find security vulnerabilities.</description>
+      <guid>https://github.com/projectdiscovery/nuclei-templates</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>33,582</stars>
-      <forks>2,735</forks>
-      <addStars>2,010</addStars>
+      <stars>13,656</stars>
+      <forks>3,918</forks>
+      <addStars>225</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2389714?s=40&amp;v=4</avatar>
-          <name>jackdoyle</name>
-          <url>https://github.com/jackdoyle</url>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3691490?s=40&amp;v=4</avatar>
-          <name>PeterDaveHello</name>
-          <url>https://github.com/PeterDaveHello</url>
+          <avatar>https://avatars.githubusercontent.com/u/24750220?s=40&amp;v=4</avatar>
+          <name>DhiyaneshGeek</name>
+          <url>https://github.com/DhiyaneshGeek</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/16654365?s=40&amp;v=4</avatar>
+          <name>princechaddha</name>
+          <url>https://github.com/princechaddha</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/44563978?s=40&amp;v=4</avatar>
+          <name>ritikchaddha</name>
+          <url>https://github.com/ritikchaddha</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8293321?s=40&amp;v=4</avatar>
+          <name>ehsandeep</name>
+          <url>https://github.com/ehsandeep</url>
         </contributor>
       </contributors>
     </item>
@@ -559,8 +521,8 @@
       <guid>https://github.com/serhii-londar/open-source-mac-os-apps</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>52,750</stars>
-      <forks>4,114</forks>
+      <stars>52,754</stars>
+      <forks>4,130</forks>
       <addStars>1,207</addStars>
       <contributors>
         <contributor>
@@ -591,40 +553,40 @@
       </contributors>
     </item>
     <item>
-      <title>projectdiscovery/nuclei-templates</title>
-      <link>https://github.com/projectdiscovery/nuclei-templates</link>
-      <description>Community curated list of templates for the nuclei engine to find security vulnerabilities.</description>
-      <guid>https://github.com/projectdiscovery/nuclei-templates</guid>
+      <title>Anil-matcha/Open-Generative-AI</title>
+      <link>https://github.com/Anil-matcha/Open-Generative-AI</link>
+      <description>Uncensored AI Image &amp; Video Generator — Free AI image &amp; video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.</description>
+      <guid>https://github.com/Anil-matcha/Open-Generative-AI</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>13,654</stars>
-      <forks>3,914</forks>
-      <addStars>225</addStars>
+      <stars>41,408</stars>
+      <forks>7,927</forks>
+      <addStars>4,102</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
-          <name>actions-user</name>
-          <url>https://github.com/actions-user</url>
+          <avatar>https://avatars.githubusercontent.com/u/4326215?s=40&amp;v=4</avatar>
+          <name>Anil-matcha</name>
+          <url>https://github.com/Anil-matcha</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/24750220?s=40&amp;v=4</avatar>
-          <name>DhiyaneshGeek</name>
-          <url>https://github.com/DhiyaneshGeek</url>
+          <avatar>https://avatars.githubusercontent.com/u/114457757?s=40&amp;v=4</avatar>
+          <name>jaiprasad04</name>
+          <url>https://github.com/jaiprasad04</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16654365?s=40&amp;v=4</avatar>
-          <name>princechaddha</name>
-          <url>https://github.com/princechaddha</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44563978?s=40&amp;v=4</avatar>
-          <name>ritikchaddha</name>
-          <url>https://github.com/ritikchaddha</url>
+          <avatar>https://avatars.githubusercontent.com/u/866399?s=40&amp;v=4</avatar>
+          <name>chemacabeza</name>
+          <url>https://github.com/chemacabeza</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8293321?s=40&amp;v=4</avatar>
-          <name>ehsandeep</name>
-          <url>https://github.com/ehsandeep</url>
+          <avatar>https://avatars.githubusercontent.com/u/66267222?s=40&amp;v=4</avatar>
+          <name>ayobamiseun</name>
+          <url>https://github.com/ayobamiseun</url>
         </contributor>
       </contributors>
     </item>

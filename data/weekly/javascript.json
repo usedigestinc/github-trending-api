@@ -2,154 +2,16 @@
   "title": "GitHub Javascript Languages Weekly Trending",
   "description": "Weekly Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:46:04 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:58:11 GMT",
   "items": [
-    {
-      "title": "google-gemini/demolab",
-      "url": "https://github.com/google-gemini/demolab",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "12,534",
-      "forks": "769",
-      "addStars": "2,525",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32632186?s=40&v=4",
-          "name": "philschmid",
-          "url": "https://github.com/philschmid"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/352363009?s=40&v=4",
-          "name": "genevieve-h",
-          "url": "https://github.com/genevieve-h"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19182598?s=40&v=4",
-          "name": "bebechien",
-          "url": "https://github.com/bebechien"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/191003133?s=40&v=4",
-          "name": "ASCCJR",
-          "url": "https://github.com/ASCCJR"
-        }
-      ]
-    },
-    {
-      "title": "HKUDS/AI-Trader",
-      "url": "https://github.com/HKUDS/AI-Trader",
-      "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "23,910",
-      "forks": "3,582",
-      "addStars": "165",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/87062283?s=40&v=4",
-          "name": "TianyuFan0504",
-          "url": "https://github.com/TianyuFan0504"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/204865953?s=40&v=4",
-          "name": "chaohuang-ai",
-          "url": "https://github.com/chaohuang-ai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99672513?s=40&v=4",
-          "name": "Dennis-yxchen",
-          "url": "https://github.com/Dennis-yxchen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/73508057?s=40&v=4",
-          "name": "Hoder-zyf",
-          "url": "https://github.com/Hoder-zyf"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
-          "name": "yuh-yang",
-          "url": "https://github.com/yuh-yang"
-        }
-      ]
-    },
-    {
-      "title": "HeyPuter/everything",
-      "url": "https://github.com/HeyPuter/everything",
-      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "19,698",
-      "forks": "1,870",
-      "addStars": "8,177",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1715019?s=40&v=4",
-          "name": "jelveh",
-          "url": "https://github.com/jelveh"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/25314977?s=40&v=4",
-          "name": "Salazareo",
-          "url": "https://github.com/Salazareo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/233973883?s=40&v=4",
-          "name": "tokg-venv",
-          "url": "https://github.com/tokg-venv"
-        }
-      ]
-    },
-    {
-      "title": "RxinnotRstar/Rxinns-video-museum",
-      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
-      "description": "收录某些奇怪的视频。",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "8,218",
-      "forks": "468",
-      "addStars": "2,975",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56676566?s=40&v=4",
-          "name": "RxinnotRstar",
-          "url": "https://github.com/RxinnotRstar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/139828046?s=40&v=4",
-          "name": "BUGDey",
-          "url": "https://github.com/BUGDey"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/213371072?s=40&v=4",
-          "name": "xyss415",
-          "url": "https://github.com/xyss415"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/205401620?s=40&v=4",
-          "name": "C4me11i4",
-          "url": "https://github.com/C4me11i4"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/176872030?s=40&v=4",
-          "name": "tompuffer",
-          "url": "https://github.com/tompuffer"
-        }
-      ]
-    },
     {
       "title": "coreyhaines31/marketingskills",
       "url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "70,644",
-      "forks": "10,578",
+      "stars": "70,753",
+      "forks": "10,599",
       "addStars": "2,148",
       "contributors": [
         {
@@ -180,13 +42,151 @@
       ]
     },
     {
+      "title": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "19,822",
+      "forks": "1,882",
+      "addStars": "8,177",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1715019?s=40&v=4",
+          "name": "jelveh",
+          "url": "https://github.com/jelveh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25314977?s=40&v=4",
+          "name": "Salazareo",
+          "url": "https://github.com/Salazareo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/233973883?s=40&v=4",
+          "name": "tokg-venv",
+          "url": "https://github.com/tokg-venv"
+        }
+      ]
+    },
+    {
+      "title": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "57,150",
+      "forks": "2,979",
+      "addStars": "1,285",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/48634587?s=40&v=4",
+          "name": "DavidHDev",
+          "url": "https://github.com/DavidHDev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/176131572?s=40&v=4",
+          "name": "EnderRomantice",
+          "url": "https://github.com/EnderRomantice"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/59484474?s=40&v=4",
+          "name": "PedroMarianoAlmeida",
+          "url": "https://github.com/PedroMarianoAlmeida"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/144530321?s=40&v=4",
+          "name": "joyalgeorgekj",
+          "url": "https://github.com/joyalgeorgekj"
+        }
+      ]
+    },
+    {
+      "title": "HKUDS/AI-Trader",
+      "url": "https://github.com/HKUDS/AI-Trader",
+      "description": "AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "23,922",
+      "forks": "3,583",
+      "addStars": "165",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/87062283?s=40&v=4",
+          "name": "TianyuFan0504",
+          "url": "https://github.com/TianyuFan0504"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/204865953?s=40&v=4",
+          "name": "chaohuang-ai",
+          "url": "https://github.com/chaohuang-ai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99672513?s=40&v=4",
+          "name": "Dennis-yxchen",
+          "url": "https://github.com/Dennis-yxchen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/73508057?s=40&v=4",
+          "name": "Hoder-zyf",
+          "url": "https://github.com/Hoder-zyf"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/43330997?s=40&v=4",
+          "name": "yuh-yang",
+          "url": "https://github.com/yuh-yang"
+        }
+      ]
+    },
+    {
+      "title": "RxinnotRstar/Rxinns-video-museum",
+      "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "description": "收录某些奇怪的视频。",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "8,317",
+      "forks": "473",
+      "addStars": "2,975",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/56676566?s=40&v=4",
+          "name": "RxinnotRstar",
+          "url": "https://github.com/RxinnotRstar"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/139828046?s=40&v=4",
+          "name": "BUGDey",
+          "url": "https://github.com/BUGDey"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213371072?s=40&v=4",
+          "name": "xyss415",
+          "url": "https://github.com/xyss415"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/205401620?s=40&v=4",
+          "name": "C4me11i4",
+          "url": "https://github.com/C4me11i4"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/176872030?s=40&v=4",
+          "name": "tompuffer",
+          "url": "https://github.com/tompuffer"
+        }
+      ]
+    },
+    {
       "title": "MyLuxy/overdrive",
       "url": "https://github.com/MyLuxy/overdrive",
       "description": "Overdrive, a PS5 homebrew game store with 3,000+ games.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "1,947",
-      "forks": "343",
+      "stars": "1,952",
+      "forks": "345",
       "addStars": "272",
       "contributors": [
         {
@@ -217,66 +217,39 @@
       ]
     },
     {
-      "title": "DavidHDev/react-bits",
-      "url": "https://github.com/DavidHDev/react-bits",
-      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "title": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "description": "JavaScript 3D Library.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "56,967",
-      "forks": "2,970",
-      "addStars": "1,285",
+      "stars": "123,987",
+      "forks": "37,752",
+      "addStars": "1,220",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/48634587?s=40&v=4",
-          "name": "DavidHDev",
-          "url": "https://github.com/DavidHDev"
+          "avatar": "https://avatars.githubusercontent.com/u/97088?s=40&v=4",
+          "name": "mrdoob",
+          "url": "https://github.com/mrdoob"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/176131572?s=40&v=4",
-          "name": "EnderRomantice",
-          "url": "https://github.com/EnderRomantice"
+          "avatar": "https://avatars.githubusercontent.com/u/12612165?s=40&v=4",
+          "name": "Mugen87",
+          "url": "https://github.com/Mugen87"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/59484474?s=40&v=4",
-          "name": "PedroMarianoAlmeida",
-          "url": "https://github.com/PedroMarianoAlmeida"
+          "avatar": "https://avatars.githubusercontent.com/u/502810?s=40&v=4",
+          "name": "sunag",
+          "url": "https://github.com/sunag"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/144530321?s=40&v=4",
-          "name": "joyalgeorgekj",
-          "url": "https://github.com/joyalgeorgekj"
-        }
-      ]
-    },
-    {
-      "title": "open-gsd/gsd-core",
-      "url": "https://github.com/open-gsd/gsd-core",
-      "description": "Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "12,799",
-      "forks": "962",
-      "addStars": "209",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4738965?s=40&v=4",
-          "name": "trek-e",
-          "url": "https://github.com/trek-e"
+          "avatar": "https://avatars.githubusercontent.com/u/438022?s=40&v=4",
+          "name": "alteredq",
+          "url": "https://github.com/alteredq"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/186001655?s=40&v=4",
-          "name": "glittercowboy",
-          "url": "https://github.com/glittercowboy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3037759?s=40&v=4",
-          "name": "davesienkowski",
-          "url": "https://github.com/davesienkowski"
+          "avatar": "https://avatars.githubusercontent.com/u/1000017?s=40&v=4",
+          "name": "WestLangley",
+          "url": "https://github.com/WestLangley"
         }
       ]
     },
@@ -286,7 +259,7 @@
       "description": "One home instead of many subscriptions. Yuvomi is a self-hosted family planner: tasks, calendar, budget, meals, shopping, health and more in one PWA on your own server or NAS. Docker, Podman, TrueNAS, Umbrel, Unraid, Portainer, Home Assistant, YunoHost, Proxmox. No tracking, MIT.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,805",
+      "stars": "2,811",
       "forks": "307",
       "addStars": "89",
       "contributors": [
@@ -318,124 +291,13 @@
       ]
     },
     {
-      "title": "mrdoob/three.js",
-      "url": "https://github.com/mrdoob/three.js",
-      "description": "JavaScript 3D Library.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "123,902",
-      "forks": "37,729",
-      "addStars": "1,220",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97088?s=40&v=4",
-          "name": "mrdoob",
-          "url": "https://github.com/mrdoob"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/12612165?s=40&v=4",
-          "name": "Mugen87",
-          "url": "https://github.com/Mugen87"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/502810?s=40&v=4",
-          "name": "sunag",
-          "url": "https://github.com/sunag"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/438022?s=40&v=4",
-          "name": "alteredq",
-          "url": "https://github.com/alteredq"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1000017?s=40&v=4",
-          "name": "WestLangley",
-          "url": "https://github.com/WestLangley"
-        }
-      ]
-    },
-    {
-      "title": "InukaAsith/TwinDesk",
-      "url": "https://github.com/InukaAsith/TwinDesk",
-      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
-      "language": "C++",
-      "languageColor": "#f34b7d",
-      "stars": "8,785",
-      "forks": "747",
-      "addStars": "947",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70461117?s=40&v=4",
-          "name": "InukaAsith",
-          "url": "https://github.com/InukaAsith"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2768693?s=40&v=4",
-          "name": "icariantk",
-          "url": "https://github.com/icariantk"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/189544159?s=40&v=4",
-          "name": "r1shabhsharma05",
-          "url": "https://github.com/r1shabhsharma05"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/66647299?s=40&v=4",
-          "name": "VoronUA1",
-          "url": "https://github.com/VoronUA1"
-        }
-      ]
-    },
-    {
-      "title": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "333,294",
-      "forks": "48,493",
-      "addStars": "4,717",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/124439313?s=40&v=4",
-          "name": "affaan-m",
-          "url": "https://github.com/affaan-m"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/49814733?s=40&v=4",
-          "name": "haelyra",
-          "url": "https://github.com/haelyra"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24193489?s=40&v=4",
-          "name": "montjeffrey",
-          "url": "https://github.com/montjeffrey"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/132809511?s=40&v=4",
-          "name": "Afloat16",
-          "url": "https://github.com/Afloat16"
-        }
-      ]
-    },
-    {
       "title": "rorygallagher2024/glasshouse",
       "url": "https://github.com/rorygallagher2024/glasshouse",
       "description": "Take control of your rooted LG webOS TV. A lightweight, privacy-focused toolkit with custom launchers and screensavers, ad and telemetry blocking, remote remapping, IPTV, system monitoring and deep Home Assistant integration. Runs directly on the TV.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "3,194",
-      "forks": "267",
+      "stars": "3,206",
+      "forks": "268",
       "addStars": "324",
       "contributors": [
         {
@@ -466,13 +328,82 @@
       ]
     },
     {
+      "title": "InukaAsith/TwinDesk",
+      "url": "https://github.com/InukaAsith/TwinDesk",
+      "description": "All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+      "language": "C++",
+      "languageColor": "#f34b7d",
+      "stars": "8,848",
+      "forks": "750",
+      "addStars": "947",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70461117?s=40&v=4",
+          "name": "InukaAsith",
+          "url": "https://github.com/InukaAsith"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2768693?s=40&v=4",
+          "name": "icariantk",
+          "url": "https://github.com/icariantk"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/189544159?s=40&v=4",
+          "name": "r1shabhsharma05",
+          "url": "https://github.com/r1shabhsharma05"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/66647299?s=40&v=4",
+          "name": "VoronUA1",
+          "url": "https://github.com/VoronUA1"
+        }
+      ]
+    },
+    {
+      "title": "poteto/hiring-without-whiteboards",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "description": "⭐️ Companies that don't have a broken hiring process",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "55,211",
+      "forks": "4,063",
+      "addStars": "589",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
+          "name": "poteto",
+          "url": "https://github.com/poteto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/147104355?s=40&v=4",
+          "name": "desjardinsalec",
+          "url": "https://github.com/desjardinsalec"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/25670682?s=40&v=4",
+          "name": "abdusabri",
+          "url": "https://github.com/abdusabri"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21343927?s=40&v=4",
+          "name": "alecdesjardins",
+          "url": "https://github.com/alecdesjardins"
+        }
+      ]
+    },
+    {
       "title": "hexgrad/kokoro",
       "url": "https://github.com/hexgrad/kokoro",
       "description": "https://hf.co/hexgrad/Kokoro-82M",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "11,319",
-      "forks": "1,338",
+      "stars": "11,336",
+      "forks": "1,343",
       "addStars": "283",
       "contributors": [
         {

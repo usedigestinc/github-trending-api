@@ -2,7 +2,7 @@
   "title": "GitHub All Languages Weekly Trending",
   "description": "Weekly Trending of All Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:46:04 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:58:11 GMT",
   "items": [
     {
       "title": "0x0funky/agent-sprite-forge",
@@ -10,8 +10,8 @@
       "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "16,852",
-      "forks": "1,362",
+      "stars": "17,152",
+      "forks": "1,381",
       "addStars": "9,273",
       "contributors": [
         {
@@ -47,8 +47,8 @@
       "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "25,357",
-      "forks": "3,245",
+      "stars": "25,509",
+      "forks": "3,264",
       "addStars": "7,767",
       "contributors": [
         {
@@ -84,8 +84,8 @@
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "91,104",
-      "forks": "7,314",
+      "stars": "91,232",
+      "forks": "7,319",
       "addStars": "5,320",
       "contributors": [
         {
@@ -111,50 +111,13 @@
       ]
     },
     {
-      "title": "kalil0321/reverse-api-engineer",
-      "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "18,605",
-      "forks": "1,706",
-      "addStars": "7,012",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
-          "name": "kalil0321",
-          "url": "https://github.com/kalil0321"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
-          "name": "johnson020202",
-          "url": "https://github.com/johnson020202"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/405711?s=40&v=4",
-          "name": "maxazure",
-          "url": "https://github.com/maxazure"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        }
-      ]
-    },
-    {
       "title": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "description": "Autonomous Hacking Agent for Red Team",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "34,530",
-      "forks": "6,106",
+      "stars": "35,140",
+      "forks": "6,214",
       "addStars": "9,949",
       "contributors": [
         {
@@ -185,13 +148,87 @@
       ]
     },
     {
+      "title": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "19,058",
+      "forks": "1,739",
+      "addStars": "7,012",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/92564081?s=40&v=4",
+          "name": "kalil0321",
+          "url": "https://github.com/kalil0321"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/38157959?s=40&v=4",
+          "name": "johnson020202",
+          "url": "https://github.com/johnson020202"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/405711?s=40&v=4",
+          "name": "maxazure",
+          "url": "https://github.com/maxazure"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        }
+      ]
+    },
+    {
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "10,981",
+      "forks": "765",
+      "addStars": "3,557",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
+          "name": "shinyobjectz",
+          "url": "https://github.com/shinyobjectz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29676193?s=40&v=4",
+          "name": "Sarverott",
+          "url": "https://github.com/Sarverott"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292991971?s=40&v=4",
+          "name": "JimGHTB12",
+          "url": "https://github.com/JimGHTB12"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69670970?s=40&v=4",
+          "name": "SirSicard",
+          "url": "https://github.com/SirSicard"
+        }
+      ]
+    },
+    {
       "title": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "132,357",
-      "forks": "11,884",
+      "stars": "132,596",
+      "forks": "11,914",
       "addStars": "8,655",
       "contributors": [
         {
@@ -227,8 +264,8 @@
       "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "14,062",
-      "forks": "3,510",
+      "stars": "14,206",
+      "forks": "3,529",
       "addStars": "2,851",
       "contributors": [
         {
@@ -259,87 +296,13 @@
       ]
     },
     {
-      "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "178,149",
-      "forks": "18,386",
-      "addStars": "6,816",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3197896?s=40&v=4",
-          "name": "viettranx",
-          "url": "https://github.com/viettranx"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6857382?s=40&v=4",
-          "name": "mrgoonie",
-          "url": "https://github.com/mrgoonie"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/127024890?s=40&v=4",
-          "name": "clark-cant",
-          "url": "https://github.com/clark-cant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/99131573?s=40&v=4",
-          "name": "ryrk1020",
-          "url": "https://github.com/ryrk1020"
-        }
-      ]
-    },
-    {
-      "title": "shinyobjectz/raea",
-      "url": "https://github.com/shinyobjectz/raea",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "10,418",
-      "forks": "737",
-      "addStars": "3,557",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
-          "name": "shinyobjectz",
-          "url": "https://github.com/shinyobjectz"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/29676193?s=40&v=4",
-          "name": "Sarverott",
-          "url": "https://github.com/Sarverott"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/292991971?s=40&v=4",
-          "name": "JimGHTB12",
-          "url": "https://github.com/JimGHTB12"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/69670970?s=40&v=4",
-          "name": "SirSicard",
-          "url": "https://github.com/SirSicard"
-        }
-      ]
-    },
-    {
       "title": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "10,007",
-      "forks": "1,249",
+      "stars": "10,094",
+      "forks": "1,253",
       "addStars": "3,072",
       "contributors": [
         {
@@ -365,8 +328,8 @@
       "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,320",
-      "forks": "5,341",
+      "stars": "47,408",
+      "forks": "5,348",
       "addStars": "2,621",
       "contributors": [
         {
@@ -402,8 +365,8 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "88,678",
-      "forks": "12,715",
+      "stars": "88,782",
+      "forks": "12,736",
       "addStars": "1,784",
       "contributors": [
         {
@@ -434,50 +397,13 @@
       ]
     },
     {
-      "title": "Gamer92000/echo-dot-assist",
-      "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
-      "language": "C",
-      "languageColor": "#555555",
-      "stars": "4,975",
-      "forks": "442",
-      "addStars": "1,356",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42619277?s=40&v=4",
-          "name": "Gamer92000",
-          "url": "https://github.com/Gamer92000"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/68986198?s=40&v=4",
-          "name": "rafaeljabbour",
-          "url": "https://github.com/rafaeljabbour"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/122494589?s=40&v=4",
-          "name": "Nt-f",
-          "url": "https://github.com/Nt-f"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/86508179?s=40&v=4",
-          "name": "baudneo",
-          "url": "https://github.com/baudneo"
-        }
-      ]
-    },
-    {
       "title": "NVIDIA/warp",
       "url": "https://github.com/NVIDIA/warp",
       "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "9,110",
-      "forks": "903",
+      "stars": "9,148",
+      "forks": "906",
       "addStars": "1,550",
       "contributors": [
         {
@@ -504,6 +430,33 @@
           "avatar": "https://avatars.githubusercontent.com/u/1659707?s=40&v=4",
           "name": "c0d1f1ed",
           "url": "https://github.com/c0d1f1ed"
+        }
+      ]
+    },
+    {
+      "title": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "44,383",
+      "forks": "3,672",
+      "addStars": "1,849",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
+          "name": "soxoj",
+          "url": "https://github.com/soxoj"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/99247491?s=40&v=4",
+          "name": "kustermariocoding",
+          "url": "https://github.com/kustermariocoding"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/144252170?s=40&v=4",
+          "name": "GeneralTony007",
+          "url": "https://github.com/GeneralTony007"
         }
       ]
     }

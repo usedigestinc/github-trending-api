@@ -2,54 +2,17 @@
   "title": "GitHub Python Languages Daily Trending",
   "description": "Daily Trending of Python Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:46:04 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:58:11 GMT",
   "items": [
-    {
-      "title": "OpenBMB/MiniCPM-o",
-      "url": "https://github.com/OpenBMB/MiniCPM-o",
-      "description": "See, listen, and speak while thinking and acting.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "28,447",
-      "forks": "2,235",
-      "addStars": "362",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/28106858?s=40&v=4",
-          "name": "yiranyyu",
-          "url": "https://github.com/yiranyyu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/157115220?s=40&v=4",
-          "name": "tc-mb",
-          "url": "https://github.com/tc-mb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5380770?s=40&v=4",
-          "name": "iceflame89",
-          "url": "https://github.com/iceflame89"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/19372848?s=40&v=4",
-          "name": "yaoyuanTHU",
-          "url": "https://github.com/yaoyuanTHU"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18023954?s=40&v=4",
-          "name": "YuzaChongyi",
-          "url": "https://github.com/YuzaChongyi"
-        }
-      ]
-    },
     {
       "title": "soxoj/maigret",
       "url": "https://github.com/soxoj/maigret",
       "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "43,963",
-      "forks": "3,640",
-      "addStars": "684",
+      "stars": "44,383",
+      "forks": "3,672",
+      "addStars": "832",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/31013580?s=40&v=4",
@@ -69,83 +32,14 @@
       ]
     },
     {
-      "title": "unslothai/unsloth",
-      "url": "https://github.com/unslothai/unsloth",
-      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "86,710",
-      "forks": "8,141",
-      "addStars": "200",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
-          "name": "danielhanchen",
-          "url": "https://github.com/danielhanchen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/107991372?s=40&v=4",
-          "name": "shimmyshimmer",
-          "url": "https://github.com/shimmyshimmer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/118994073?s=40&v=4",
-          "name": "NilayYadav",
-          "url": "https://github.com/NilayYadav"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/112222186?s=40&v=4",
-          "name": "oobabooga",
-          "url": "https://github.com/oobabooga"
-        }
-      ]
-    },
-    {
-      "title": "huggingface/speech-to-speech",
-      "url": "https://github.com/huggingface/speech-to-speech",
-      "description": "Build voice agents with open-source models",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "14,902",
-      "forks": "1,821",
-      "addStars": "195",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9143109?s=40&v=4",
-          "name": "andimarafioti",
-          "url": "https://github.com/andimarafioti"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/70636379?s=40&v=4",
-          "name": "jackboyla",
-          "url": "https://github.com/jackboyla"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/94853470?s=40&v=4",
-          "name": "eustlb",
-          "url": "https://github.com/eustlb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/89754740?s=40&v=4",
-          "name": "A-Mahla",
-          "url": "https://github.com/A-Mahla"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/127528818?s=40&v=4",
-          "name": "salignatmoandal",
-          "url": "https://github.com/salignatmoandal"
-        }
-      ]
-    },
-    {
       "title": "NVIDIA/SkillEvaluator",
       "url": "https://github.com/NVIDIA/SkillEvaluator",
       "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,070",
-      "forks": "532",
-      "addStars": "177",
+      "stars": "6,428",
+      "forks": "551",
+      "addStars": "783",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/32655573?s=40&v=4",
@@ -175,88 +69,14 @@
       ]
     },
     {
-      "title": "zhayujie/CowAgent",
-      "url": "https://github.com/zhayujie/CowAgent",
-      "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "48,686",
-      "forks": "10,563",
-      "addStars": "33",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26161723?s=40&v=4",
-          "name": "zhayujie",
-          "url": "https://github.com/zhayujie"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/258554581?s=40&v=4",
-          "name": "cowagent",
-          "url": "https://github.com/cowagent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26515464?s=40&v=4",
-          "name": "lanvent",
-          "url": "https://github.com/lanvent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/38057450?s=40&v=4",
-          "name": "6vision",
-          "url": "https://github.com/6vision"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        }
-      ]
-    },
-    {
-      "title": "ZhuLinsen/daily_stock_analysis",
-      "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
-      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "79,312",
-      "forks": "60,626",
-      "addStars": "85",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/42829555?s=40&v=4",
-          "name": "ZhuLinsen",
-          "url": "https://github.com/ZhuLinsen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/176381099?s=40&v=4",
-          "name": "massif-01",
-          "url": "https://github.com/massif-01"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/56824280?s=40&v=4",
-          "name": "freesme",
-          "url": "https://github.com/freesme"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/30621586?s=40&v=4",
-          "name": "Activer007",
-          "url": "https://github.com/Activer007"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/36181736?s=40&v=4",
-          "name": "birdxs",
-          "url": "https://github.com/birdxs"
-        }
-      ]
-    },
-    {
       "title": "stanfordnlp/dspy",
       "url": "https://github.com/stanfordnlp/dspy",
       "description": "DSPy: The framework for programming—not prompting—language models",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "40,175",
-      "forks": "3,726",
-      "addStars": "50",
+      "stars": "40,368",
+      "forks": "3,737",
+      "addStars": "364",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/963532?s=40&v=4",
@@ -286,19 +106,204 @@
       ]
     },
     {
-      "title": "opendatalab/MinerU",
-      "url": "https://github.com/opendatalab/MinerU",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "title": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "91,104",
-      "forks": "7,314",
-      "addStars": "614",
+      "stars": "86,930",
+      "forks": "8,150",
+      "addStars": "454",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/11393164?s=40&v=4",
-          "name": "myhloli",
-          "url": "https://github.com/myhloli"
+          "avatar": "https://avatars.githubusercontent.com/u/23090290?s=40&v=4",
+          "name": "danielhanchen",
+          "url": "https://github.com/danielhanchen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107991372?s=40&v=4",
+          "name": "shimmyshimmer",
+          "url": "https://github.com/shimmyshimmer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/118994073?s=40&v=4",
+          "name": "NilayYadav",
+          "url": "https://github.com/NilayYadav"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/112222186?s=40&v=4",
+          "name": "oobabooga",
+          "url": "https://github.com/oobabooga"
+        }
+      ]
+    },
+    {
+      "title": "datahub-project/datahub",
+      "url": "https://github.com/datahub-project/datahub",
+      "description": "The Context Platform for your Data and AI Stack",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "13,290",
+      "forks": "3,815",
+      "addStars": "87",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/12566801?s=40&v=4",
+          "name": "hsheth2",
+          "url": "https://github.com/hsheth2"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/114954101?s=40&v=4",
+          "name": "david-leifker",
+          "url": "https://github.com/david-leifker"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/906477?s=40&v=4",
+          "name": "shirshanka",
+          "url": "https://github.com/shirshanka"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/4127841?s=40&v=4",
+          "name": "anshbansal",
+          "url": "https://github.com/anshbansal"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3725821?s=40&v=4",
+          "name": "theseyi",
+          "url": "https://github.com/theseyi"
+        }
+      ]
+    },
+    {
+      "title": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "description": "Build voice agents with open-source models",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "14,999",
+      "forks": "1,827",
+      "addStars": "533",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9143109?s=40&v=4",
+          "name": "andimarafioti",
+          "url": "https://github.com/andimarafioti"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/70636379?s=40&v=4",
+          "name": "jackboyla",
+          "url": "https://github.com/jackboyla"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/94853470?s=40&v=4",
+          "name": "eustlb",
+          "url": "https://github.com/eustlb"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/89754740?s=40&v=4",
+          "name": "A-Mahla",
+          "url": "https://github.com/A-Mahla"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/127528818?s=40&v=4",
+          "name": "salignatmoandal",
+          "url": "https://github.com/salignatmoandal"
+        }
+      ]
+    },
+    {
+      "title": "CloakHQ/CloakBrowser",
+      "url": "https://github.com/CloakHQ/CloakBrowser",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "36,704",
+      "forks": "3,133",
+      "addStars": "169",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/263726196?s=40&v=4",
+          "name": "Cloak-HQ",
+          "url": "https://github.com/Cloak-HQ"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/189992797?s=40&v=4",
+          "name": "evelaa123",
+          "url": "https://github.com/evelaa123"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/7827228?s=40&v=4",
+          "name": "Durafen",
+          "url": "https://github.com/Durafen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/19909783?s=40&v=4",
+          "name": "honor2030",
+          "url": "https://github.com/honor2030"
+        }
+      ]
+    },
+    {
+      "title": "NVIDIA/NVFlare",
+      "url": "https://github.com/NVIDIA/NVFlare",
+      "description": "NVIDIA Federated Learning Application Runtime Environment",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "1,171",
+      "forks": "356",
+      "addStars": "38",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13113932?s=40&v=4",
+          "name": "YuanTingHsieh",
+          "url": "https://github.com/YuanTingHsieh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/512707?s=40&v=4",
+          "name": "chesterxgchen",
+          "url": "https://github.com/chesterxgchen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6304754?s=40&v=4",
+          "name": "holgerroth",
+          "url": "https://github.com/holgerroth"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5758988?s=40&v=4",
+          "name": "IsaacYangSLA",
+          "url": "https://github.com/IsaacYangSLA"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/100308595?s=40&v=4",
+          "name": "nvidianz",
+          "url": "https://github.com/nvidianz"
+        }
+      ]
+    },
+    {
+      "title": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "79,599",
+      "forks": "9,662",
+      "addStars": "780",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/23314389?s=40&v=4",
+          "name": "nicoloboschi",
+          "url": "https://github.com/nicoloboschi"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22917476?s=40&v=4",
+          "name": "cdbartholomew",
+          "url": "https://github.com/cdbartholomew"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62250174?s=40&v=4",
+          "name": "benfrank241",
+          "url": "https://github.com/benfrank241"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -306,36 +311,26 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/54933042?s=40&v=4",
-          "name": "Sidney233",
-          "url": "https://github.com/Sidney233"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102640628?s=40&v=4",
-          "name": "dt-yy",
-          "url": "https://github.com/dt-yy"
+          "avatar": "https://avatars.githubusercontent.com/u/233881301?s=40&v=4",
+          "name": "r266-tech",
+          "url": "https://github.com/r266-tech"
         }
       ]
     },
     {
-      "title": "awarexone/Agentic-Bug-Hunter",
-      "url": "https://github.com/awarexone/Agentic-Bug-Hunter",
-      "description": "AI-powered bug bounty hunting toolkit that works with or without subscription.",
+      "title": "ShinMegamiBoson/lookatmyquant",
+      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
+      "description": "Quantization compiler and Apple Silicon (MLX/Swift) + NVIDIA CUDA runtimes for trellis-quantized LLMs, flash-split mobile models, Turbo4 speculative decoding, and local Sentinel monitors",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "6,474",
-      "forks": "1,177",
-      "addStars": "19",
+      "stars": "1,684",
+      "forks": "133",
+      "addStars": "20",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/83355567?s=40&v=4",
-          "name": "shuvonsec",
-          "url": "https://github.com/shuvonsec"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/178245351?s=40&v=4",
-          "name": "awarexonedev",
-          "url": "https://github.com/awarexonedev"
+          "avatar": "https://avatars.githubusercontent.com/u/191285399?s=40&v=4",
+          "name": "ShinMegamiBoson",
+          "url": "https://github.com/ShinMegamiBoson"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -343,162 +338,56 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/56811154?s=40&v=4",
-          "name": "letztek",
-          "url": "https://github.com/letztek"
+          "avatar": "https://avatars.githubusercontent.com/u/2466053?s=40&v=4",
+          "name": "patrickdugan",
+          "url": "https://github.com/patrickdugan"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1777272?s=40&v=4",
-          "name": "venkatas",
-          "url": "https://github.com/venkatas"
+          "avatar": "https://avatars.githubusercontent.com/u/10478477?s=40&v=4",
+          "name": "ifkb99",
+          "url": "https://github.com/ifkb99"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16530987?s=40&v=4",
+          "name": "khalildh",
+          "url": "https://github.com/khalildh"
         }
       ]
     },
     {
-      "title": "OpenBMB/VoxCPM",
-      "url": "https://github.com/OpenBMB/VoxCPM",
-      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "title": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "description": "An omni-modal full-duplex model that can see, listen, and speak while thinking and acting.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "47,320",
-      "forks": "5,341",
-      "addStars": "115",
+      "stars": "28,510",
+      "forks": "2,239",
+      "addStars": "292",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/63361337?s=40&v=4",
-          "name": "Labmem-Zhouyx",
-          "url": "https://github.com/Labmem-Zhouyx"
+          "avatar": "https://avatars.githubusercontent.com/u/28106858?s=40&v=4",
+          "name": "yiranyyu",
+          "url": "https://github.com/yiranyyu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/8132992?s=40&v=4",
-          "name": "a710128",
-          "url": "https://github.com/a710128"
+          "avatar": "https://avatars.githubusercontent.com/u/157115220?s=40&v=4",
+          "name": "tc-mb",
+          "url": "https://github.com/tc-mb"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/40820394?s=40&v=4",
-          "name": "bcsdcox",
-          "url": "https://github.com/bcsdcox"
+          "avatar": "https://avatars.githubusercontent.com/u/5380770?s=40&v=4",
+          "name": "iceflame89",
+          "url": "https://github.com/iceflame89"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/33060143?s=40&v=4",
-          "name": "liuxin99",
-          "url": "https://github.com/liuxin99"
+          "avatar": "https://avatars.githubusercontent.com/u/19372848?s=40&v=4",
+          "name": "yaoyuanTHU",
+          "url": "https://github.com/yaoyuanTHU"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/167593451?s=40&v=4",
-          "name": "VoxInstruct",
-          "url": "https://github.com/VoxInstruct"
-        }
-      ]
-    },
-    {
-      "title": "0x0funky/agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "16,852",
-      "forks": "1,362",
-      "addStars": "884",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/148287731?s=40&v=4",
-          "name": "0x0funky",
-          "url": "https://github.com/0x0funky"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/219405606?s=40&v=4",
-          "name": "hwl668",
-          "url": "https://github.com/hwl668"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4084411?s=40&v=4",
-          "name": "freespace8",
-          "url": "https://github.com/freespace8"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        }
-      ]
-    },
-    {
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "3,372",
-      "forks": "518",
-      "addStars": "217",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/117440161?s=40&v=4",
-          "name": "yushui2022",
-          "url": "https://github.com/yushui2022"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/159981397?s=40&v=4",
-          "name": "aydu7",
-          "url": "https://github.com/aydu7"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/169969531?s=40&v=4",
-          "name": "Yeadon8888",
-          "url": "https://github.com/Yeadon8888"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/256258267?s=40&v=4",
-          "name": "tbs567-rgb",
-          "url": "https://github.com/tbs567-rgb"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102034064?s=40&v=4",
-          "name": "xwhder",
-          "url": "https://github.com/xwhder"
-        }
-      ]
-    },
-    {
-      "title": "headroomlabs-ai/headroom",
-      "url": "https://github.com/headroomlabs-ai/headroom",
-      "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
-      "language": "Python",
-      "languageColor": "#3572A5",
-      "stars": "82,940",
-      "forks": "6,612",
-      "addStars": "57",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/3607994?s=40&v=4",
-          "name": "chopratejas",
-          "url": "https://github.com/chopratejas"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2610199?s=40&v=4",
-          "name": "JerrettDavis",
-          "url": "https://github.com/JerrettDavis"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1226415?s=40&v=4",
-          "name": "gglucass",
-          "url": "https://github.com/gglucass"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/182421137?s=40&v=4",
-          "name": "abhay-codes07",
-          "url": "https://github.com/abhay-codes07"
+          "avatar": "https://avatars.githubusercontent.com/u/18023954?s=40&v=4",
+          "name": "YuzaChongyi",
+          "url": "https://github.com/YuzaChongyi"
         }
       ]
     },
@@ -508,9 +397,9 @@
       "description": "HarnessRouter Community Edition: the self-hosted, Apache-2.0 edition of the unified interface for agent harnesses. Run Codex, Claude Code, Hermes, PI, DSH, and more through one API, with sessions, streaming, files, cancellation, and failure handling. Implements the Unified Harness Protocol (UHP), an open standard. Your keys, your infrastructure.",
       "language": "Python",
       "languageColor": "#3572A5",
-      "stars": "4,938",
-      "forks": "571",
-      "addStars": "45",
+      "stars": "4,944",
+      "forks": "572",
+      "addStars": "36",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/131846445?s=40&v=4",
@@ -531,6 +420,117 @@
           "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
           "name": "rudycelekli",
           "url": "https://github.com/rudycelekli"
+        }
+      ]
+    },
+    {
+      "title": "OpenDCAI/GameFactory-3A",
+      "url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "description": "A comprehensive open-source 3A game-generation skill and asset framework.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "2,219",
+      "forks": "260",
+      "addStars": "45",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/57429238?s=40&v=4",
+          "name": "zengbohan0217",
+          "url": "https://github.com/zengbohan0217"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/135614157?s=40&v=4",
+          "name": "YF0224",
+          "url": "https://github.com/YF0224"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/139837117?s=40&v=4",
+          "name": "Chriszkxxx",
+          "url": "https://github.com/Chriszkxxx"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/139034298?s=40&v=4",
+          "name": "Nijikadesu",
+          "url": "https://github.com/Nijikadesu"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/198177668?s=40&v=4",
+          "name": "DongYu2005",
+          "url": "https://github.com/DongYu2005"
+        }
+      ]
+    },
+    {
+      "title": "paperswithbacktest/awesome-systematic-trading",
+      "url": "https://github.com/paperswithbacktest/awesome-systematic-trading",
+      "description": "A curated list of awesome libraries, packages, strategies, books, blogs, tutorials for systematic trading.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "16,923",
+      "forks": "2,082",
+      "addStars": "73",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13941363?s=40&v=4",
+          "name": "edarchimbaud",
+          "url": "https://github.com/edarchimbaud"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/158068248?s=40&v=4",
+          "name": "Blave-Wei",
+          "url": "https://github.com/Blave-Wei"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/283605?s=40&v=4",
+          "name": "jamesmunro",
+          "url": "https://github.com/jamesmunro"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/832917?s=40&v=4",
+          "name": "ss18",
+          "url": "https://github.com/ss18"
+        }
+      ]
+    },
+    {
+      "title": "aicodedecode/awesome-muse-skills",
+      "url": "https://github.com/aicodedecode/awesome-muse-skills",
+      "description": "3,485 agent awesome skills for Muse & other AI agents — 960 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "stars": "1,447",
+      "forks": "285",
+      "addStars": "88",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199326508?s=40&v=4",
+          "name": "aicodedecode",
+          "url": "https://github.com/aicodedecode"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/369334507?s=40&v=4",
+          "name": "oaze-aigc",
+          "url": "https://github.com/oaze-aigc"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/298511657?s=40&v=4",
+          "name": "wobuliangren",
+          "url": "https://github.com/wobuliangren"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21976231?s=40&v=4",
+          "name": "jonathancruzate",
+          "url": "https://github.com/jonathancruzate"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/361590514?s=40&v=4",
+          "name": "lis022892-dot",
+          "url": "https://github.com/lis022892-dot"
         }
       ]
     }

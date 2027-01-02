@@ -2,7 +2,7 @@
   "title": "GitHub Typescript Languages Monthly Trending",
   "description": "Monthly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:46:04 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:58:11 GMT",
   "items": [
     {
       "title": "Leonxlnx/cinetic",
@@ -10,8 +10,8 @@
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,448",
-      "forks": "1,130",
+      "stars": "17,644",
+      "forks": "1,142",
       "addStars": "15,627",
       "contributors": [
         {
@@ -42,8 +42,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "230,447",
-      "forks": "15,103",
+      "stars": "231,367",
+      "forks": "15,193",
       "addStars": "81,861",
       "contributors": [
         {
@@ -79,8 +79,8 @@
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,599",
-      "forks": "3,683",
+      "stars": "34,836",
+      "forks": "3,711",
       "addStars": "13,642",
       "contributors": [
         {
@@ -116,8 +116,8 @@
       "description": "The Open Standard for Generative UI",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "29,505",
-      "forks": "1,904",
+      "stars": "29,572",
+      "forks": "1,910",
       "addStars": "13,793",
       "contributors": [
         {
@@ -148,13 +148,45 @@
       ]
     },
     {
+      "title": "ArnasDon/wacrm",
+      "url": "https://github.com/ArnasDon/wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "5,362",
+      "forks": "8,515",
+      "addStars": "2,507",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/61235555?s=40&v=4",
+          "name": "ArnasDon",
+          "url": "https://github.com/ArnasDon"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/53806989?s=40&v=4",
+          "name": "ivanmercedes",
+          "url": "https://github.com/ivanmercedes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/68306729?s=40&v=4",
+          "name": "opastorello",
+          "url": "https://github.com/opastorello"
+        }
+      ]
+    },
+    {
       "title": "heygen-com/hyperframes",
       "url": "https://github.com/heygen-com/hyperframes",
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "118,407",
-      "forks": "11,667",
+      "stars": "118,820",
+      "forks": "11,748",
       "addStars": "24,688",
       "contributors": [
         {
@@ -185,12 +217,44 @@
       ]
     },
     {
+      "title": "koala73/worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "96,830",
+      "forks": "14,839",
+      "addStars": "5,687",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
+          "name": "koala73",
+          "url": "https://github.com/koala73"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5787993?s=40&v=4",
+          "name": "SebastienMelki",
+          "url": "https://github.com/SebastienMelki"
+        }
+      ]
+    },
+    {
       "title": "Infisical/infisical",
       "url": "https://github.com/Infisical/infisical",
       "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,644",
+      "stars": "34,659",
       "forks": "2,803",
       "addStars": "3,806",
       "contributors": [
@@ -222,45 +286,13 @@
       ]
     },
     {
-      "title": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "96,766",
-      "forks": "14,830",
-      "addStars": "5,687",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/996596?s=40&v=4",
-          "name": "koala73",
-          "url": "https://github.com/koala73"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5787993?s=40&v=4",
-          "name": "SebastienMelki",
-          "url": "https://github.com/SebastienMelki"
-        }
-      ]
-    },
-    {
       "title": "arjun988/blender-skills",
       "url": "https://github.com/arjun988/blender-skills",
       "description": "94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,694",
-      "forks": "883",
+      "stars": "10,772",
+      "forks": "888",
       "addStars": "5,114",
       "contributors": [
         {
@@ -286,8 +318,8 @@
       "description": "High performance self-hosted photo and video management solution.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "125,069",
-      "forks": "8,183",
+      "stars": "125,105",
+      "forks": "8,191",
       "addStars": "4,775",
       "contributors": [
         {
@@ -318,8 +350,8 @@
       "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "56,585",
-      "forks": "6,662",
+      "stars": "56,668",
+      "forks": "6,670",
       "addStars": "3,975",
       "contributors": [
         {
@@ -350,40 +382,13 @@
       ]
     },
     {
-      "title": "bookorbit/bookorbit",
-      "url": "https://github.com/bookorbit/bookorbit",
-      "description": "BookOrbit: Your Reading Space",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "9,346",
-      "forks": "727",
-      "addStars": "2,437",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/18559658?s=40&v=4",
-          "name": "neonsolstice",
-          "url": "https://github.com/neonsolstice"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/213777310?s=40&v=4",
-          "name": "chrismansell26",
-          "url": "https://github.com/chrismansell26"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/333657?s=40&v=4",
-          "name": "jadehawk",
-          "url": "https://github.com/jadehawk"
-        }
-      ]
-    },
-    {
       "title": "motiondivision/motion",
       "url": "https://github.com/motiondivision/motion",
       "description": "A modern animation library for React and JavaScript",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "38,087",
-      "forks": "1,884",
+      "stars": "38,115",
+      "forks": "1,885",
       "addStars": "2,224",
       "contributors": [
         {
@@ -409,13 +414,40 @@
       ]
     },
     {
+      "title": "bookorbit/bookorbit",
+      "url": "https://github.com/bookorbit/bookorbit",
+      "description": "BookOrbit: Your Reading Space",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "9,382",
+      "forks": "729",
+      "addStars": "2,437",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18559658?s=40&v=4",
+          "name": "neonsolstice",
+          "url": "https://github.com/neonsolstice"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/213777310?s=40&v=4",
+          "name": "chrismansell26",
+          "url": "https://github.com/chrismansell26"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/333657?s=40&v=4",
+          "name": "jadehawk",
+          "url": "https://github.com/jadehawk"
+        }
+      ]
+    },
+    {
       "title": "honojs/hono",
       "url": "https://github.com/honojs/hono",
       "description": "Web framework built on Web Standards",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "33,786",
-      "forks": "1,678",
+      "stars": "33,789",
+      "forks": "1,674",
       "addStars": "876",
       "contributors": [
         {
@@ -441,13 +473,50 @@
       ]
     },
     {
+      "title": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "10,981",
+      "forks": "765",
+      "addStars": "4,944",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/198368214?s=40&v=4",
+          "name": "shinyobjectz",
+          "url": "https://github.com/shinyobjectz"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/29676193?s=40&v=4",
+          "name": "Sarverott",
+          "url": "https://github.com/Sarverott"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/292991971?s=40&v=4",
+          "name": "JimGHTB12",
+          "url": "https://github.com/JimGHTB12"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/69670970?s=40&v=4",
+          "name": "SirSicard",
+          "url": "https://github.com/SirSicard"
+        }
+      ]
+    },
+    {
       "title": "THU-MAIC/OpenMAIC",
       "url": "https://github.com/THU-MAIC/OpenMAIC",
       "description": "Open Multi-Agent Interactive Classroom — Get an immersive, multi-agent learning experience in just one click",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "49,945",
-      "forks": "7,653",
+      "stars": "50,028",
+      "forks": "7,665",
       "addStars": "4,730",
       "contributors": [
         {
@@ -483,7 +552,7 @@
       "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "27,178",
+      "stars": "27,193",
       "forks": "3,411",
       "addStars": "1,326",
       "contributors": [
@@ -520,8 +589,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "120,800",
-      "forks": "19,568",
+      "stars": "121,367",
+      "forks": "19,628",
       "addStars": "35,178",
       "contributors": [
         {
@@ -552,13 +621,45 @@
       ]
     },
     {
+      "title": "CodebuffAI/freebuff",
+      "url": "https://github.com/CodebuffAI/freebuff",
+      "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "15,347",
+      "forks": "1,698",
+      "addStars": "993",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1593821?s=40&v=4",
+          "name": "jahooma",
+          "url": "https://github.com/jahooma"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/9735006?s=40&v=4",
+          "name": "brandonkachen",
+          "url": "https://github.com/brandonkachen"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26100741?s=40&v=4",
+          "name": "charleslien",
+          "url": "https://github.com/charleslien"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/21302375?s=40&v=4",
+          "name": "venkr",
+          "url": "https://github.com/venkr"
+        }
+      ]
+    },
+    {
       "title": "trpc/trpc",
       "url": "https://github.com/trpc/trpc",
       "description": "🧙‍♀️ Move Fast and Break Nothing. End-to-end typesafe APIs made easy.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "41,187",
-      "forks": "1,833",
+      "stars": "41,192",
+      "forks": "1,834",
       "addStars": "565",
       "contributors": [
         {
@@ -579,8 +680,8 @@
       "description": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "55,070",
-      "forks": "5,532",
+      "stars": "55,079",
+      "forks": "5,542",
       "addStars": "1,268",
       "contributors": [
         {
@@ -611,45 +712,13 @@
       ]
     },
     {
-      "title": "CodebuffAI/freebuff",
-      "url": "https://github.com/CodebuffAI/freebuff",
-      "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "15,332",
-      "forks": "1,694",
-      "addStars": "993",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1593821?s=40&v=4",
-          "name": "jahooma",
-          "url": "https://github.com/jahooma"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9735006?s=40&v=4",
-          "name": "brandonkachen",
-          "url": "https://github.com/brandonkachen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26100741?s=40&v=4",
-          "name": "charleslien",
-          "url": "https://github.com/charleslien"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/21302375?s=40&v=4",
-          "name": "venkr",
-          "url": "https://github.com/venkr"
-        }
-      ]
-    },
-    {
       "title": "ant-design/ant-design",
       "url": "https://github.com/ant-design/ant-design",
       "description": "An enterprise-class UI design language and React UI library",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "100,870",
-      "forks": "54,667",
+      "stars": "100,887",
+      "forks": "54,668",
       "addStars": "554",
       "contributors": [
         {
@@ -680,34 +749,39 @@
       ]
     },
     {
-      "title": "TanStack/query",
-      "url": "https://github.com/TanStack/query",
-      "description": "🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.",
+      "title": "sansan0/TrendRadar",
+      "url": "https://github.com/sansan0/TrendRadar",
+      "description": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "50,961",
-      "forks": "4,238",
-      "addStars": "580",
+      "stars": "65,390",
+      "forks": "25,098",
+      "addStars": "1,514",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/66409882?s=40&v=4",
-          "name": "sukvvon",
-          "url": "https://github.com/sukvvon"
+          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
+          "name": "actions-user",
+          "url": "https://github.com/actions-user"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5580297?s=40&v=4",
-          "name": "tannerlinsley",
-          "url": "https://github.com/tannerlinsley"
+          "avatar": "https://avatars.githubusercontent.com/u/77180927?s=40&v=4",
+          "name": "sansan0",
+          "url": "https://github.com/sansan0"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1021430?s=40&v=4",
-          "name": "TkDodo",
-          "url": "https://github.com/TkDodo"
+          "avatar": "https://avatars.githubusercontent.com/u/209603985?s=40&v=4",
+          "name": "Ryan02I5",
+          "url": "https://github.com/Ryan02I5"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1667261?s=40&v=4",
-          "name": "lachlancollins",
-          "url": "https://github.com/lachlancollins"
+          "avatar": "https://avatars.githubusercontent.com/u/74749461?s=40&v=4",
+          "name": "yuga-hashimoto",
+          "url": "https://github.com/yuga-hashimoto"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/126048986?s=40&v=4",
+          "name": "Iams4kura",
+          "url": "https://github.com/Iams4kura"
         }
       ]
     }

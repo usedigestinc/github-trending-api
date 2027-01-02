@@ -3,7 +3,40 @@
     <title>GitHub Rust Languages Monthly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Monthly Trending of Rust Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:46:04 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:58:11 GMT</pubDate>
+    <item>
+      <title>magnitudedev/magnitude</title>
+      <link>https://github.com/magnitudedev/magnitude</link>
+      <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
+      <guid>https://github.com/magnitudedev/magnitude</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>26,679</stars>
+      <forks>2,306</forks>
+      <addStars>17,272</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4</avatar>
+          <name>anerli</name>
+          <url>https://github.com/anerli</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32600629?s=40&amp;v=4</avatar>
+          <name>thrgreenwald</name>
+          <url>https://github.com/thrgreenwald</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/47555435?s=40&amp;v=4</avatar>
+          <name>AdzerKI</name>
+          <url>https://github.com/AdzerKI</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>fastrepl/anarlog</title>
       <link>https://github.com/fastrepl/anarlog</link>
@@ -11,8 +44,8 @@
       <guid>https://github.com/fastrepl/anarlog</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,600</stars>
-      <forks>1,135</forks>
+      <stars>15,648</stars>
+      <forks>1,141</forks>
       <addStars>5,578</addStars>
       <contributors>
         <contributor>
@@ -44,8 +77,8 @@
       <guid>https://github.com/andrewyng/openworker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>24,340</stars>
-      <forks>3,435</forks>
+      <stars>24,347</stars>
+      <forks>3,440</forks>
       <addStars>4,672</addStars>
       <contributors>
         <contributor>
@@ -82,8 +115,8 @@
       <guid>https://github.com/rustdesk/rustdesk</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>139,154</stars>
-      <forks>22,980</forks>
+      <stars>139,293</stars>
+      <forks>22,987</forks>
       <addStars>7,042</addStars>
       <contributors>
         <contributor>
@@ -120,8 +153,8 @@
       <guid>https://github.com/anomalyco/rune</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>15,746</stars>
-      <forks>765</forks>
+      <stars>15,803</stars>
+      <forks>767</forks>
       <addStars>6,641</addStars>
       <contributors>
         <contributor>
@@ -147,14 +180,42 @@
       </contributors>
     </item>
     <item>
+      <title>AlexsJones/llmfit</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
+      <guid>https://github.com/AlexsJones/llmfit</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>42,768</stars>
+      <forks>2,833</forks>
+      <addStars>2,942</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
+          <name>AlexsJones</name>
+          <url>https://github.com/AlexsJones</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/261414774?s=40&amp;v=4</avatar>
+          <name>three-foxes-in-a-trenchcoat</name>
+          <url>https://github.com/three-foxes-in-a-trenchcoat</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>kajisho5/ffmpeg-skill</title>
       <link>https://github.com/kajisho5/ffmpeg-skill</link>
       <description>Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.</description>
       <guid>https://github.com/kajisho5/ffmpeg-skill</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>20,151</stars>
-      <forks>1,633</forks>
+      <stars>20,319</stars>
+      <forks>1,651</forks>
       <addStars>6,814</addStars>
       <contributors>
         <contributor>
@@ -175,14 +236,47 @@
       </contributors>
     </item>
     <item>
+      <title>1jehuang/jcode</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
+      <guid>https://github.com/1jehuang/jcode</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>24,379</stars>
+      <forks>2,857</forks>
+      <addStars>2,301</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4</avatar>
+          <name>1jehuang</name>
+          <url>https://github.com/1jehuang</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/98006245?s=40&amp;v=4</avatar>
+          <name>SiavZ</name>
+          <url>https://github.com/SiavZ</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/276261816?s=40&amp;v=4</avatar>
+          <name>gdamprint-cmyk</name>
+          <url>https://github.com/gdamprint-cmyk</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>ruvnet/RuView</title>
       <link>https://github.com/ruvnet/RuView</link>
       <description>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</description>
       <guid>https://github.com/ruvnet/RuView</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>111,090</stars>
-      <forks>14,275</forks>
+      <stars>111,129</stars>
+      <forks>14,279</forks>
       <addStars>5,653</addStars>
       <contributors>
         <contributor>
@@ -214,8 +308,8 @@
       <guid>https://github.com/longbridge/nsh</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,264</stars>
-      <forks>545</forks>
+      <stars>6,281</stars>
+      <forks>547</forks>
       <addStars>2,527</addStars>
       <contributors>
         <contributor>
@@ -246,283 +340,14 @@
       </contributors>
     </item>
     <item>
-      <title>AlexsJones/llmfit</title>
-      <link>https://github.com/AlexsJones/llmfit</link>
-      <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
-      <guid>https://github.com/AlexsJones/llmfit</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>42,586</stars>
-      <forks>2,816</forks>
-      <addStars>2,942</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
-          <name>AlexsJones</name>
-          <url>https://github.com/AlexsJones</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/261414774?s=40&amp;v=4</avatar>
-          <name>three-foxes-in-a-trenchcoat</name>
-          <url>https://github.com/three-foxes-in-a-trenchcoat</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>1jehuang/jcode</title>
-      <link>https://github.com/1jehuang/jcode</link>
-      <description>High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</description>
-      <guid>https://github.com/1jehuang/jcode</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>24,362</stars>
-      <forks>2,858</forks>
-      <addStars>2,301</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/94247773?s=40&amp;v=4</avatar>
-          <name>1jehuang</name>
-          <url>https://github.com/1jehuang</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/98006245?s=40&amp;v=4</avatar>
-          <name>SiavZ</name>
-          <url>https://github.com/SiavZ</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/276261816?s=40&amp;v=4</avatar>
-          <name>gdamprint-cmyk</name>
-          <url>https://github.com/gdamprint-cmyk</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>rust-lang/rust-analyzer</title>
-      <link>https://github.com/rust-lang/rust-analyzer</link>
-      <description>A Rust compiler front-end for IDEs</description>
-      <guid>https://github.com/rust-lang/rust-analyzer</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>17,261</stars>
-      <forks>2,359</forks>
-      <addStars>262</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1711539?s=40&amp;v=4</avatar>
-          <name>matklad</name>
-          <url>https://github.com/matklad</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3372342?s=40&amp;v=4</avatar>
-          <name>bors</name>
-          <url>https://github.com/bors</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3757771?s=40&amp;v=4</avatar>
-          <name>Veykril</name>
-          <url>https://github.com/Veykril</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>ardia-browser/ardia</title>
-      <link>https://github.com/ardia-browser/ardia</link>
-      <description>Free, open-source Chromium browser with a vertical sidebar, uBlock Origin, and a CLI for your own agents. Mac, Windows, Linux, iOS &amp; Android.</description>
-      <guid>https://github.com/ardia-browser/ardia</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>6,485</stars>
-      <forks>848</forks>
-      <addStars>3,050</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/87142457?s=40&amp;v=4</avatar>
-          <name>mantrakp04</name>
-          <url>https://github.com/mantrakp04</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91240327?s=40&amp;v=4</avatar>
-          <name>shivamhwp</name>
-          <url>https://github.com/shivamhwp</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/191039812?s=40&amp;v=4</avatar>
-          <name>araeyn</name>
-          <url>https://github.com/araeyn</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61931072?s=40&amp;v=4</avatar>
-          <name>narasaka</name>
-          <url>https://github.com/narasaka</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>cube-js/cube</title>
-      <link>https://github.com/cube-js/cube</link>
-      <description>📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics</description>
-      <guid>https://github.com/cube-js/cube</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>21,857</stars>
-      <forks>2,287</forks>
-      <addStars>564</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/323320?s=40&amp;v=4</avatar>
-          <name>paveltiunov</name>
-          <url>https://github.com/paveltiunov</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/572096?s=40&amp;v=4</avatar>
-          <name>ovr</name>
-          <url>https://github.com/ovr</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3852894?s=40&amp;v=4</avatar>
-          <name>igorlukanin</name>
-          <url>https://github.com/igorlukanin</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4973437?s=40&amp;v=4</avatar>
-          <name>vasilev-alex</name>
-          <url>https://github.com/vasilev-alex</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>Ray-lea/Argus</title>
-      <link>https://github.com/Ray-lea/Argus</link>
-      <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
-      <guid>https://github.com/Ray-lea/Argus</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>47,841</stars>
-      <forks>1,524</forks>
-      <addStars>44,044</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4</avatar>
-          <name>Ray-lea</name>
-          <url>https://github.com/Ray-lea</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/264752859?s=40&amp;v=4</avatar>
-          <name>bronyaicu</name>
-          <url>https://github.com/bronyaicu</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/133905554?s=40&amp;v=4</avatar>
-          <name>hayxe1</name>
-          <url>https://github.com/hayxe1</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/225719517?s=40&amp;v=4</avatar>
-          <name>digital-bombyx</name>
-          <url>https://github.com/digital-bombyx</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>magnitudedev/magnitude</title>
-      <link>https://github.com/magnitudedev/magnitude</link>
-      <description>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</description>
-      <guid>https://github.com/magnitudedev/magnitude</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>26,561</stars>
-      <forks>2,294</forks>
-      <addStars>17,272</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28166244?s=40&amp;v=4</avatar>
-          <name>anerli</name>
-          <url>https://github.com/anerli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32600629?s=40&amp;v=4</avatar>
-          <name>thrgreenwald</name>
-          <url>https://github.com/thrgreenwald</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47555435?s=40&amp;v=4</avatar>
-          <name>AdzerKI</name>
-          <url>https://github.com/AdzerKI</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>clash-verge-rev/clash-verge-rev</title>
-      <link>https://github.com/clash-verge-rev/clash-verge-rev</link>
-      <description>A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.</description>
-      <guid>https://github.com/clash-verge-rev/clash-verge-rev</guid>
-      <language>Rust</language>
-      <languageColor>#dea584</languageColor>
-      <stars>169,731</stars>
-      <forks>12,075</forks>
-      <addStars>8,357</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4</avatar>
-          <name>Tunglies</name>
-          <url>https://github.com/Tunglies</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27361820?s=40&amp;v=4</avatar>
-          <name>zzzgydi</name>
-          <url>https://github.com/zzzgydi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/96291150?s=40&amp;v=4</avatar>
-          <name>wonfen</name>
-          <url>https://github.com/wonfen</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/152463842?s=40&amp;v=4</avatar>
-          <name>MystiPanda</name>
-          <url>https://github.com/MystiPanda</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
       <title>bevyengine/bevy</title>
       <link>https://github.com/bevyengine/bevy</link>
       <description>A refreshingly simple data-driven game engine built in Rust</description>
       <guid>https://github.com/bevyengine/bevy</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>51,102</stars>
-      <forks>5,300</forks>
+      <stars>51,116</stars>
+      <forks>5,305</forks>
       <addStars>1,053</addStars>
       <contributors>
         <contributor>
@@ -553,14 +378,47 @@
       </contributors>
     </item>
     <item>
+      <title>clash-verge-rev/clash-verge-rev</title>
+      <link>https://github.com/clash-verge-rev/clash-verge-rev</link>
+      <description>A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.</description>
+      <guid>https://github.com/clash-verge-rev/clash-verge-rev</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>169,881</stars>
+      <forks>12,083</forks>
+      <addStars>8,357</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/77394545?s=40&amp;v=4</avatar>
+          <name>Tunglies</name>
+          <url>https://github.com/Tunglies</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27361820?s=40&amp;v=4</avatar>
+          <name>zzzgydi</name>
+          <url>https://github.com/zzzgydi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/96291150?s=40&amp;v=4</avatar>
+          <name>wonfen</name>
+          <url>https://github.com/wonfen</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/152463842?s=40&amp;v=4</avatar>
+          <name>MystiPanda</name>
+          <url>https://github.com/MystiPanda</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>pydantic/monty</title>
       <link>https://github.com/pydantic/monty</link>
       <description>A secure Python sandbox, written in Rust, for code written by AI.</description>
       <guid>https://github.com/pydantic/monty</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>10,565</stars>
-      <forks>644</forks>
+      <stars>10,571</stars>
+      <forks>646</forks>
       <addStars>1,374</addStars>
       <contributors>
         <contributor>
@@ -591,14 +449,123 @@
       </contributors>
     </item>
     <item>
+      <title>Ray-lea/Argus</title>
+      <link>https://github.com/Ray-lea/Argus</link>
+      <description>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</description>
+      <guid>https://github.com/Ray-lea/Argus</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>48,423</stars>
+      <forks>1,545</forks>
+      <addStars>44,044</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4</avatar>
+          <name>Ray-lea</name>
+          <url>https://github.com/Ray-lea</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/264752859?s=40&amp;v=4</avatar>
+          <name>bronyaicu</name>
+          <url>https://github.com/bronyaicu</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/133905554?s=40&amp;v=4</avatar>
+          <name>hayxe1</name>
+          <url>https://github.com/hayxe1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/225719517?s=40&amp;v=4</avatar>
+          <name>digital-bombyx</name>
+          <url>https://github.com/digital-bombyx</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>GeorgeXie2333/usque-app</title>
+      <link>https://github.com/GeorgeXie2333/usque-app</link>
+      <description>Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.</description>
+      <guid>https://github.com/GeorgeXie2333/usque-app</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>2,646</stars>
+      <forks>424</forks>
+      <addStars>2,187</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65408965?s=40&amp;v=4</avatar>
+          <name>GeorgeXie2333</name>
+          <url>https://github.com/GeorgeXie2333</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/29148882?s=40&amp;v=4</avatar>
+          <name>Diniboy1123</name>
+          <url>https://github.com/Diniboy1123</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/20227709?s=40&amp;v=4</avatar>
+          <name>HynoR</name>
+          <url>https://github.com/HynoR</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48514997?s=40&amp;v=4</avatar>
+          <name>DevonTM</name>
+          <url>https://github.com/DevonTM</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>physicsdolphin/nv-uefi-unlocker</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 10 Series.</description>
+      <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
+      <language>Rust</language>
+      <languageColor>#dea584</languageColor>
+      <stars>11,109</stars>
+      <forks>731</forks>
+      <addStars>7,302</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4</avatar>
+          <name>physicsdolphin</name>
+          <url>https://github.com/physicsdolphin</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35616917?s=40&amp;v=4</avatar>
+          <name>Catnip202X</name>
+          <url>https://github.com/Catnip202X</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/182636351?s=40&amp;v=4</avatar>
+          <name>steppergg</name>
+          <url>https://github.com/steppergg</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/112902220?s=40&amp;v=4</avatar>
+          <name>Unbistrackted</name>
+          <url>https://github.com/Unbistrackted</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
       <title>zed-industries/gpui</title>
       <link>https://github.com/zed-industries/gpui</link>
       <description>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</description>
       <guid>https://github.com/zed-industries/gpui</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,535</stars>
-      <forks>707</forks>
+      <stars>9,586</stars>
+      <forks>715</forks>
       <addStars>6,737</addStars>
       <contributors>
         <contributor>

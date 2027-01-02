@@ -2,17 +2,54 @@
   "title": "GitHub Javascript Languages Daily Trending",
   "description": "Daily Trending of Javascript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:46:04 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:58:11 GMT",
   "items": [
+    {
+      "title": "DuarteSantos8/openGym",
+      "url": "https://github.com/DuarteSantos8/openGym",
+      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "28,635",
+      "forks": "3,978",
+      "addStars": "176",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/171949022?s=40&v=4",
+          "name": "DuarteSantos8",
+          "url": "https://github.com/DuarteSantos8"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/35905733?s=40&v=4",
+          "name": "cubetes",
+          "url": "https://github.com/cubetes"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5804477?s=40&v=4",
+          "name": "kurktchiev",
+          "url": "https://github.com/kurktchiev"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/10131418?s=40&v=4",
+          "name": "gerrydoro",
+          "url": "https://github.com/gerrydoro"
+        }
+      ]
+    },
     {
       "title": "DavidHDev/react-bits",
       "url": "https://github.com/DavidHDev/react-bits",
       "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "56,967",
-      "forks": "2,970",
-      "addStars": "397",
+      "stars": "57,150",
+      "forks": "2,979",
+      "addStars": "994",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/48634587?s=40&v=4",
@@ -37,125 +74,34 @@
       ]
     },
     {
-      "title": "kingcharleslzy-ai/dsh-purge",
-      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
-      "description": "dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。",
+      "title": "poteto/hiring-without-whiteboards",
+      "url": "https://github.com/poteto/hiring-without-whiteboards",
+      "description": "⭐️ Companies that don't have a broken hiring process",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "24,011",
-      "forks": "6,678",
-      "addStars": "246",
+      "stars": "55,211",
+      "forks": "4,063",
+      "addStars": "97",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/260348840?s=40&v=4",
-          "name": "kingcharleslzy-ai",
-          "url": "https://github.com/kingcharleslzy-ai"
+          "avatar": "https://avatars.githubusercontent.com/u/1390709?s=40&v=4",
+          "name": "poteto",
+          "url": "https://github.com/poteto"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
+          "avatar": "https://avatars.githubusercontent.com/u/147104355?s=40&v=4",
+          "name": "desjardinsalec",
+          "url": "https://github.com/desjardinsalec"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/176532870?s=40&v=4",
-          "name": "AkiraNyx",
-          "url": "https://github.com/AkiraNyx"
+          "avatar": "https://avatars.githubusercontent.com/u/25670682?s=40&v=4",
+          "name": "abdusabri",
+          "url": "https://github.com/abdusabri"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109896752?s=40&v=4",
-          "name": "xinspark",
-          "url": "https://github.com/xinspark"
-        }
-      ]
-    },
-    {
-      "title": "decolua/9router",
-      "url": "https://github.com/decolua/9router",
-      "description": "Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "33,868",
-      "forks": "6,615",
-      "addStars": "38",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8282593?s=40&v=4",
-          "name": "decolua",
-          "url": "https://github.com/decolua"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/209439886?s=40&v=4",
-          "name": "mqa8668",
-          "url": "https://github.com/mqa8668"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/17893081?s=40&v=4",
-          "name": "anuragg-saxenaa",
-          "url": "https://github.com/anuragg-saxenaa"
-        }
-      ]
-    },
-    {
-      "title": "michael-denyer/pstack-claude",
-      "url": "https://github.com/michael-denyer/pstack-claude",
-      "description": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "5,997",
-      "forks": "578",
-      "addStars": "22",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/97485362?s=40&v=4",
-          "name": "michael-denyer",
-          "url": "https://github.com/michael-denyer"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/257484394?s=40&v=4",
-          "name": "EthanYoQ",
-          "url": "https://github.com/EthanYoQ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102673257?s=40&v=4",
-          "name": "oliver-mee",
-          "url": "https://github.com/oliver-mee"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55299417?s=40&v=4",
-          "name": "xinlihhh",
-          "url": "https://github.com/xinlihhh"
-        }
-      ]
-    },
-    {
-      "title": "github/awesome-copilot",
-      "url": "https://github.com/github/awesome-copilot",
-      "description": "Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "42,623",
-      "forks": "5,695",
-      "addStars": "29",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/434140?s=40&v=4",
-          "name": "aaronpowell",
-          "url": "https://github.com/aaronpowell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10998676?s=40&v=4",
-          "name": "jhauga",
-          "url": "https://github.com/jhauga"
+          "avatar": "https://avatars.githubusercontent.com/u/21343927?s=40&v=4",
+          "name": "alecdesjardins",
+          "url": "https://github.com/alecdesjardins"
         }
       ]
     },
@@ -165,9 +111,9 @@
       "description": "A post processing library for three.js.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "3,469",
+      "stars": "3,490",
       "forks": "338",
-      "addStars": "118",
+      "addStars": "38",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/9214917?s=40&v=4",
@@ -197,19 +143,46 @@
       ]
     },
     {
-      "title": "coreyhaines31/marketingskills",
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+      "title": "aston314/hongguo-tv-releases",
+      "url": "https://github.com/aston314/hongguo-tv-releases",
+      "description": "红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "70,644",
-      "forks": "10,578",
-      "addStars": "197",
+      "stars": "2,460",
+      "forks": "167",
+      "addStars": "29",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/34802794?s=40&v=4",
-          "name": "coreyhaines31",
-          "url": "https://github.com/coreyhaines31"
+          "avatar": "https://avatars.githubusercontent.com/u/2224932?s=40&v=4",
+          "name": "aston314",
+          "url": "https://github.com/aston314"
+        }
+      ]
+    },
+    {
+      "title": "superdesigndev/superdesign-skill",
+      "url": "https://github.com/superdesigndev/superdesign-skill",
+      "description": "The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev",
+      "language": "JavaScript",
+      "languageColor": "#f1e05a",
+      "stars": "1,338",
+      "forks": "106",
+      "addStars": "88",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6255130?s=40&v=4",
+          "name": "stonexer",
+          "url": "https://github.com/stonexer"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/22532527?s=40&v=4",
+          "name": "JayZeeDesign",
+          "url": "https://github.com/JayZeeDesign"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39261479?s=40&v=4",
+          "name": "sanyuan0704",
+          "url": "https://github.com/sanyuan0704"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -217,56 +190,41 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/47457359?s=40&v=4",
-          "name": "rudycelekli",
-          "url": "https://github.com/rudycelekli"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/289058786?s=40&v=4",
-          "name": "ampagent",
-          "url": "https://github.com/ampagent"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/93219218?s=40&v=4",
-          "name": "aaronbeashel",
-          "url": "https://github.com/aaronbeashel"
+          "avatar": "https://avatars.githubusercontent.com/u/64325867?s=40&v=4",
+          "name": "shehjad-dev",
+          "url": "https://github.com/shehjad-dev"
         }
       ]
     },
     {
-      "title": "truelockmc/streambert",
-      "url": "https://github.com/truelockmc/streambert",
-      "description": "A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking",
+      "title": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "7,778",
-      "forks": "781",
-      "addStars": "23",
+      "stars": "117,197",
+      "forks": "8,047",
+      "addStars": "515",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/168660625?s=40&v=4",
-          "name": "truelockmc",
-          "url": "https://github.com/truelockmc"
+          "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
+          "name": "tt-a1i",
+          "url": "https://github.com/tt-a1i"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/92167671?s=40&v=4",
-          "name": "rogueburger21",
-          "url": "https://github.com/rogueburger21"
+          "avatar": "https://avatars.githubusercontent.com/u/198414770?s=40&v=4",
+          "name": "outlier27-cell",
+          "url": "https://github.com/outlier27-cell"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/202310749?s=40&v=4",
-          "name": "alirezaghnz",
-          "url": "https://github.com/alirezaghnz"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/286138502?s=40&v=4",
-          "name": "jeremyHOT",
-          "url": "https://github.com/jeremyHOT"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32209952?s=40&v=4",
-          "name": "aimen08",
-          "url": "https://github.com/aimen08"
+          "avatar": "https://avatars.githubusercontent.com/u/55621390?s=40&v=4",
+          "name": "sunsunsun-java",
+          "url": "https://github.com/sunsunsun-java"
         }
       ]
     },
@@ -276,9 +234,9 @@
       "description": "Procedural tree generator written with JavaScript and Three.js",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "2,009",
+      "stars": "2,013",
       "forks": "268",
-      "addStars": "48",
+      "addStars": "10",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/3814912?s=40&v=4",
@@ -313,9 +271,9 @@
       "description": "Play with fluids in your browser (works even on mobile)",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "17,181",
-      "forks": "1,966",
-      "addStars": "34",
+      "stars": "17,189",
+      "forks": "1,967",
+      "addStars": "15",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/24439787?s=40&v=4",
@@ -330,108 +288,39 @@
       ]
     },
     {
-      "title": "DuarteSantos8/openGym",
-      "url": "https://github.com/DuarteSantos8/openGym",
-      "description": "Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.",
+      "title": "bilawalsidhu/gods-eye-view",
+      "url": "https://github.com/bilawalsidhu/gods-eye-view",
+      "description": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai",
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "stars": "28,546",
-      "forks": "3,962",
-      "addStars": "116",
+      "stars": "71,178",
+      "forks": "14,140",
+      "addStars": "169",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/171949022?s=40&v=4",
-          "name": "DuarteSantos8",
-          "url": "https://github.com/DuarteSantos8"
+          "avatar": "https://avatars.githubusercontent.com/u/845989?s=40&v=4",
+          "name": "samehkhamis",
+          "url": "https://github.com/samehkhamis"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/2000000?s=40&v=4",
+          "name": "gekh",
+          "url": "https://github.com/gekh"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/40889490?s=40&v=4",
+          "name": "ZloyS",
+          "url": "https://github.com/ZloyS"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/28983926?s=40&v=4",
+          "name": "asturksever",
+          "url": "https://github.com/asturksever"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35905733?s=40&v=4",
-          "name": "cubetes",
-          "url": "https://github.com/cubetes"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5804477?s=40&v=4",
-          "name": "kurktchiev",
-          "url": "https://github.com/kurktchiev"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10131418?s=40&v=4",
-          "name": "gerrydoro",
-          "url": "https://github.com/gerrydoro"
-        }
-      ]
-    },
-    {
-      "title": "gorhill/uBlock",
-      "url": "https://github.com/gorhill/uBlock",
-      "description": "uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "70,743",
-      "forks": "4,521",
-      "addStars": "33",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/585534?s=40&v=4",
-          "name": "gorhill",
-          "url": "https://github.com/gorhill"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5853030?s=40&v=4",
-          "name": "Deathamns",
-          "url": "https://github.com/Deathamns"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2351359?s=40&v=4",
-          "name": "chrisaljoudi",
-          "url": "https://github.com/chrisaljoudi"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/617358?s=40&v=4",
-          "name": "mjethani",
-          "url": "https://github.com/mjethani"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/531706?s=40&v=4",
-          "name": "AlexVallat",
-          "url": "https://github.com/AlexVallat"
-        }
-      ]
-    },
-    {
-      "title": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.",
-      "language": "JavaScript",
-      "languageColor": "#f1e05a",
-      "stars": "116,952",
-      "forks": "8,030",
-      "addStars": "469",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/53142663?s=40&v=4",
-          "name": "tt-a1i",
-          "url": "https://github.com/tt-a1i"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/198414770?s=40&v=4",
-          "name": "outlier27-cell",
-          "url": "https://github.com/outlier27-cell"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/55621390?s=40&v=4",
-          "name": "sunsunsun-java",
-          "url": "https://github.com/sunsunsun-java"
         }
       ]
     }

@@ -3,7 +3,45 @@
     <title>GitHub Javascript Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of Javascript Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:46:04 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 18:58:11 GMT</pubDate>
+    <item>
+      <title>DuarteSantos8/openGym</title>
+      <link>https://github.com/DuarteSantos8/openGym</link>
+      <description>Open-source gym &amp; body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.</description>
+      <guid>https://github.com/DuarteSantos8/openGym</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>28,635</stars>
+      <forks>3,978</forks>
+      <addStars>176</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/171949022?s=40&amp;v=4</avatar>
+          <name>DuarteSantos8</name>
+          <url>https://github.com/DuarteSantos8</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/35905733?s=40&amp;v=4</avatar>
+          <name>cubetes</name>
+          <url>https://github.com/cubetes</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5804477?s=40&amp;v=4</avatar>
+          <name>kurktchiev</name>
+          <url>https://github.com/kurktchiev</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10131418?s=40&amp;v=4</avatar>
+          <name>gerrydoro</name>
+          <url>https://github.com/gerrydoro</url>
+        </contributor>
+      </contributors>
+    </item>
     <item>
       <title>DavidHDev/react-bits</title>
       <link>https://github.com/DavidHDev/react-bits</link>
@@ -11,9 +49,9 @@
       <guid>https://github.com/DavidHDev/react-bits</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>56,967</stars>
-      <forks>2,970</forks>
-      <addStars>397</addStars>
+      <stars>57,150</stars>
+      <forks>2,979</forks>
+      <addStars>994</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/48634587?s=40&amp;v=4</avatar>
@@ -38,129 +76,35 @@
       </contributors>
     </item>
     <item>
-      <title>kingcharleslzy-ai/dsh-purge</title>
-      <link>https://github.com/kingcharleslzy-ai/dsh-purge</link>
-      <description>dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。</description>
-      <guid>https://github.com/kingcharleslzy-ai/dsh-purge</guid>
+      <title>poteto/hiring-without-whiteboards</title>
+      <link>https://github.com/poteto/hiring-without-whiteboards</link>
+      <description>⭐️ Companies that don't have a broken hiring process</description>
+      <guid>https://github.com/poteto/hiring-without-whiteboards</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>24,011</stars>
-      <forks>6,678</forks>
-      <addStars>246</addStars>
+      <stars>55,211</stars>
+      <forks>4,063</forks>
+      <addStars>97</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/260348840?s=40&amp;v=4</avatar>
-          <name>kingcharleslzy-ai</name>
-          <url>https://github.com/kingcharleslzy-ai</url>
+          <avatar>https://avatars.githubusercontent.com/u/1390709?s=40&amp;v=4</avatar>
+          <name>poteto</name>
+          <url>https://github.com/poteto</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
+          <avatar>https://avatars.githubusercontent.com/u/147104355?s=40&amp;v=4</avatar>
+          <name>desjardinsalec</name>
+          <url>https://github.com/desjardinsalec</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/176532870?s=40&amp;v=4</avatar>
-          <name>AkiraNyx</name>
-          <url>https://github.com/AkiraNyx</url>
+          <avatar>https://avatars.githubusercontent.com/u/25670682?s=40&amp;v=4</avatar>
+          <name>abdusabri</name>
+          <url>https://github.com/abdusabri</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/109896752?s=40&amp;v=4</avatar>
-          <name>xinspark</name>
-          <url>https://github.com/xinspark</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>decolua/9router</title>
-      <link>https://github.com/decolua/9router</link>
-      <description>Unlimited FREE AI coding. Connect Claude Code, Codex, Cursor, Cline, Copilot, Antigravity to FREE Claude/GPT/Gemini via 40+ providers. Auto-fallback, RTK -40% tokens, never hit limits.</description>
-      <guid>https://github.com/decolua/9router</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>33,868</stars>
-      <forks>6,615</forks>
-      <addStars>38</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8282593?s=40&amp;v=4</avatar>
-          <name>decolua</name>
-          <url>https://github.com/decolua</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/199161495?s=40&amp;v=4</avatar>
-          <name>cursoragent</name>
-          <url>https://github.com/cursoragent</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/209439886?s=40&amp;v=4</avatar>
-          <name>mqa8668</name>
-          <url>https://github.com/mqa8668</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17893081?s=40&amp;v=4</avatar>
-          <name>anuragg-saxenaa</name>
-          <url>https://github.com/anuragg-saxenaa</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>michael-denyer/pstack-claude</title>
-      <link>https://github.com/michael-denyer/pstack-claude</link>
-      <description>Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for other harnesses.</description>
-      <guid>https://github.com/michael-denyer/pstack-claude</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>5,997</stars>
-      <forks>578</forks>
-      <addStars>22</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/97485362?s=40&amp;v=4</avatar>
-          <name>michael-denyer</name>
-          <url>https://github.com/michael-denyer</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/257484394?s=40&amp;v=4</avatar>
-          <name>EthanYoQ</name>
-          <url>https://github.com/EthanYoQ</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/102673257?s=40&amp;v=4</avatar>
-          <name>oliver-mee</name>
-          <url>https://github.com/oliver-mee</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/55299417?s=40&amp;v=4</avatar>
-          <name>xinlihhh</name>
-          <url>https://github.com/xinlihhh</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>github/awesome-copilot</title>
-      <link>https://github.com/github/awesome-copilot</link>
-      <description>Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.</description>
-      <guid>https://github.com/github/awesome-copilot</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>42,623</stars>
-      <forks>5,695</forks>
-      <addStars>29</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/434140?s=40&amp;v=4</avatar>
-          <name>aaronpowell</name>
-          <url>https://github.com/aaronpowell</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10998676?s=40&amp;v=4</avatar>
-          <name>jhauga</name>
-          <url>https://github.com/jhauga</url>
+          <avatar>https://avatars.githubusercontent.com/u/21343927?s=40&amp;v=4</avatar>
+          <name>alecdesjardins</name>
+          <url>https://github.com/alecdesjardins</url>
         </contributor>
       </contributors>
     </item>
@@ -171,9 +115,9 @@
       <guid>https://github.com/pmndrs/postprocessing</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>3,469</stars>
+      <stars>3,490</stars>
       <forks>338</forks>
-      <addStars>118</addStars>
+      <addStars>38</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/9214917?s=40&amp;v=4</avatar>
@@ -203,20 +147,48 @@
       </contributors>
     </item>
     <item>
-      <title>coreyhaines31/marketingskills</title>
-      <link>https://github.com/coreyhaines31/marketingskills</link>
-      <description>Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.</description>
-      <guid>https://github.com/coreyhaines31/marketingskills</guid>
+      <title>aston314/hongguo-tv-releases</title>
+      <link>https://github.com/aston314/hongguo-tv-releases</link>
+      <description>红果短剧 Android TV 及webOS、Mac、Windows 、Linux正式安装包、版本信息与更新说明 Android TV,webOS,Mac,Windows,Linux app for Hongguo short dramas.</description>
+      <guid>https://github.com/aston314/hongguo-tv-releases</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>70,644</stars>
-      <forks>10,578</forks>
-      <addStars>197</addStars>
+      <stars>2,460</stars>
+      <forks>167</forks>
+      <addStars>29</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/34802794?s=40&amp;v=4</avatar>
-          <name>coreyhaines31</name>
-          <url>https://github.com/coreyhaines31</url>
+          <avatar>https://avatars.githubusercontent.com/u/2224932?s=40&amp;v=4</avatar>
+          <name>aston314</name>
+          <url>https://github.com/aston314</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>superdesigndev/superdesign-skill</title>
+      <link>https://github.com/superdesigndev/superdesign-skill</link>
+      <description>The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slop UI: turn it into shippable, tasteful frontend. Install: npx skills add superdesigndev/superdesign-skill. Powered by superdesign.dev</description>
+      <guid>https://github.com/superdesigndev/superdesign-skill</guid>
+      <language>JavaScript</language>
+      <languageColor>#f1e05a</languageColor>
+      <stars>1,338</stars>
+      <forks>106</forks>
+      <addStars>88</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6255130?s=40&amp;v=4</avatar>
+          <name>stonexer</name>
+          <url>https://github.com/stonexer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/22532527?s=40&amp;v=4</avatar>
+          <name>JayZeeDesign</name>
+          <url>https://github.com/JayZeeDesign</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/39261479?s=40&amp;v=4</avatar>
+          <name>sanyuan0704</name>
+          <url>https://github.com/sanyuan0704</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
@@ -224,57 +196,42 @@
           <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47457359?s=40&amp;v=4</avatar>
-          <name>rudycelekli</name>
-          <url>https://github.com/rudycelekli</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/289058786?s=40&amp;v=4</avatar>
-          <name>ampagent</name>
-          <url>https://github.com/ampagent</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/93219218?s=40&amp;v=4</avatar>
-          <name>aaronbeashel</name>
-          <url>https://github.com/aaronbeashel</url>
+          <avatar>https://avatars.githubusercontent.com/u/64325867?s=40&amp;v=4</avatar>
+          <name>shehjad-dev</name>
+          <url>https://github.com/shehjad-dev</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>truelockmc/streambert</title>
-      <link>https://github.com/truelockmc/streambert</link>
-      <description>A cross-platform Electron Desktop App to stream and download any Movie, TV Series or Anime in the World. Zero Ads and Tracking</description>
-      <guid>https://github.com/truelockmc/streambert</guid>
+      <title>tt-a1i/archify</title>
+      <link>https://github.com/tt-a1i/archify</link>
+      <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill &amp; MCP server for Claude Code, Codex, Cursor and more.</description>
+      <guid>https://github.com/tt-a1i/archify</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>7,778</stars>
-      <forks>781</forks>
-      <addStars>23</addStars>
+      <stars>117,197</stars>
+      <forks>8,047</forks>
+      <addStars>515</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168660625?s=40&amp;v=4</avatar>
-          <name>truelockmc</name>
-          <url>https://github.com/truelockmc</url>
+          <avatar>https://avatars.githubusercontent.com/u/53142663?s=40&amp;v=4</avatar>
+          <name>tt-a1i</name>
+          <url>https://github.com/tt-a1i</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/92167671?s=40&amp;v=4</avatar>
-          <name>rogueburger21</name>
-          <url>https://github.com/rogueburger21</url>
+          <avatar>https://avatars.githubusercontent.com/u/198414770?s=40&amp;v=4</avatar>
+          <name>outlier27-cell</name>
+          <url>https://github.com/outlier27-cell</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/202310749?s=40&amp;v=4</avatar>
-          <name>alirezaghnz</name>
-          <url>https://github.com/alirezaghnz</url>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/286138502?s=40&amp;v=4</avatar>
-          <name>jeremyHOT</name>
-          <url>https://github.com/jeremyHOT</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32209952?s=40&amp;v=4</avatar>
-          <name>aimen08</name>
-          <url>https://github.com/aimen08</url>
+          <avatar>https://avatars.githubusercontent.com/u/55621390?s=40&amp;v=4</avatar>
+          <name>sunsunsun-java</name>
+          <url>https://github.com/sunsunsun-java</url>
         </contributor>
       </contributors>
     </item>
@@ -285,9 +242,9 @@
       <guid>https://github.com/dgreenheck/ez-tree</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>2,009</stars>
+      <stars>2,013</stars>
       <forks>268</forks>
-      <addStars>48</addStars>
+      <addStars>10</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/3814912?s=40&amp;v=4</avatar>
@@ -323,9 +280,9 @@
       <guid>https://github.com/PavelDoGreat/WebGL-Fluid-Simulation</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>17,181</stars>
-      <forks>1,966</forks>
-      <addStars>34</addStars>
+      <stars>17,189</stars>
+      <forks>1,967</forks>
+      <addStars>15</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/24439787?s=40&amp;v=4</avatar>
@@ -340,111 +297,40 @@
       </contributors>
     </item>
     <item>
-      <title>DuarteSantos8/openGym</title>
-      <link>https://github.com/DuarteSantos8/openGym</link>
-      <description>Open-source gym &amp; body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.</description>
-      <guid>https://github.com/DuarteSantos8/openGym</guid>
+      <title>bilawalsidhu/gods-eye-view</title>
+      <link>https://github.com/bilawalsidhu/gods-eye-view</link>
+      <description>God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai</description>
+      <guid>https://github.com/bilawalsidhu/gods-eye-view</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>28,546</stars>
-      <forks>3,962</forks>
-      <addStars>116</addStars>
+      <stars>71,178</stars>
+      <forks>14,140</forks>
+      <addStars>169</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/171949022?s=40&amp;v=4</avatar>
-          <name>DuarteSantos8</name>
-          <url>https://github.com/DuarteSantos8</url>
+          <avatar>https://avatars.githubusercontent.com/u/845989?s=40&amp;v=4</avatar>
+          <name>samehkhamis</name>
+          <url>https://github.com/samehkhamis</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2000000?s=40&amp;v=4</avatar>
+          <name>gekh</name>
+          <url>https://github.com/gekh</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/40889490?s=40&amp;v=4</avatar>
+          <name>ZloyS</name>
+          <url>https://github.com/ZloyS</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/28983926?s=40&amp;v=4</avatar>
+          <name>asturksever</name>
+          <url>https://github.com/asturksever</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
           <name>claude</name>
           <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/35905733?s=40&amp;v=4</avatar>
-          <name>cubetes</name>
-          <url>https://github.com/cubetes</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5804477?s=40&amp;v=4</avatar>
-          <name>kurktchiev</name>
-          <url>https://github.com/kurktchiev</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/10131418?s=40&amp;v=4</avatar>
-          <name>gerrydoro</name>
-          <url>https://github.com/gerrydoro</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>gorhill/uBlock</title>
-      <link>https://github.com/gorhill/uBlock</link>
-      <description>uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.</description>
-      <guid>https://github.com/gorhill/uBlock</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>70,743</stars>
-      <forks>4,521</forks>
-      <addStars>33</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/585534?s=40&amp;v=4</avatar>
-          <name>gorhill</name>
-          <url>https://github.com/gorhill</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5853030?s=40&amp;v=4</avatar>
-          <name>Deathamns</name>
-          <url>https://github.com/Deathamns</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2351359?s=40&amp;v=4</avatar>
-          <name>chrisaljoudi</name>
-          <url>https://github.com/chrisaljoudi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/617358?s=40&amp;v=4</avatar>
-          <name>mjethani</name>
-          <url>https://github.com/mjethani</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/531706?s=40&amp;v=4</avatar>
-          <name>AlexVallat</name>
-          <url>https://github.com/AlexVallat</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>tt-a1i/archify</title>
-      <link>https://github.com/tt-a1i/archify</link>
-      <description>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill &amp; MCP server for Claude Code, Codex, Cursor and more.</description>
-      <guid>https://github.com/tt-a1i/archify</guid>
-      <language>JavaScript</language>
-      <languageColor>#f1e05a</languageColor>
-      <stars>116,952</stars>
-      <forks>8,030</forks>
-      <addStars>469</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53142663?s=40&amp;v=4</avatar>
-          <name>tt-a1i</name>
-          <url>https://github.com/tt-a1i</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/198414770?s=40&amp;v=4</avatar>
-          <name>outlier27-cell</name>
-          <url>https://github.com/outlier27-cell</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/55621390?s=40&amp;v=4</avatar>
-          <name>sunsunsun-java</name>
-          <url>https://github.com/sunsunsun-java</url>
         </contributor>
       </contributors>
     </item>

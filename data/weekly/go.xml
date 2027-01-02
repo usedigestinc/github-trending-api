@@ -3,225 +3,7 @@
     <title>GitHub Go Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Go Languages in GitHub</description>
-    <pubDate>Sat, 02 Jan 2027 07:46:04 GMT</pubDate>
-    <item>
-      <title>alibaba/open-code-review</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
-      <guid>https://github.com/alibaba/open-code-review</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>62,494</stars>
-      <forks>4,871</forks>
-      <addStars>1,385</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4</avatar>
-          <name>lizhengfeng101</name>
-          <url>https://github.com/lizhengfeng101</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/149216116?s=40&amp;v=4</avatar>
-          <name>wu21-web</name>
-          <url>https://github.com/wu21-web</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/16241795?s=40&amp;v=4</avatar>
-          <name>chethanuk</name>
-          <url>https://github.com/chethanuk</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/267806965?s=40&amp;v=4</avatar>
-          <name>Qiyuanqiii</name>
-          <url>https://github.com/Qiyuanqiii</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/61303077?s=40&amp;v=4</avatar>
-          <name>stay-foolish-forever</name>
-          <url>https://github.com/stay-foolish-forever</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>armanlife/arman-vpn-client</title>
-      <link>https://github.com/armanlife/arman-vpn-client</link>
-      <description>Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
-      <guid>https://github.com/armanlife/arman-vpn-client</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>3,702</stars>
-      <forks>209</forks>
-      <addStars>1,325</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33343170?s=40&amp;v=4</avatar>
-          <name>armanlife</name>
-          <url>https://github.com/armanlife</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81646149?s=40&amp;v=4</avatar>
-          <name>EVOL-ution</name>
-          <url>https://github.com/EVOL-ution</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/47793698?s=40&amp;v=4</avatar>
-          <name>hosni</name>
-          <url>https://github.com/hosni</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/213623030?s=40&amp;v=4</avatar>
-          <name>mehdichamani</name>
-          <url>https://github.com/mehdichamani</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/230074674?s=40&amp;v=4</avatar>
-          <name>EbiDevSharp</name>
-          <url>https://github.com/EbiDevSharp</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>infiniflow/ragflow</title>
-      <link>https://github.com/infiniflow/ragflow</link>
-      <description>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
-      <guid>https://github.com/infiniflow/ragflow</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>97,551</stars>
-      <forks>11,977</forks>
-      <addStars>1,707</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8089971?s=40&amp;v=4</avatar>
-          <name>cike8899</name>
-          <url>https://github.com/cike8899</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/12318111?s=40&amp;v=4</avatar>
-          <name>KevinHuSh</name>
-          <url>https://github.com/KevinHuSh</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/33142505?s=40&amp;v=4</avatar>
-          <name>JinHai-CN</name>
-          <url>https://github.com/JinHai-CN</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/20180003?s=40&amp;v=4</avatar>
-          <name>chanx88</name>
-          <url>https://github.com/chanx88</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/15903574?s=40&amp;v=4</avatar>
-          <name>wangq8</name>
-          <url>https://github.com/wangq8</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>binwiederhier/ntfy</title>
-      <link>https://github.com/binwiederhier/ntfy</link>
-      <description>Send push notifications to your phone or desktop using PUT/POST</description>
-      <guid>https://github.com/binwiederhier/ntfy</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>36,844</stars>
-      <forks>1,889</forks>
-      <addStars>349</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/664597?s=40&amp;v=4</avatar>
-          <name>binwiederhier</name>
-          <url>https://github.com/binwiederhier</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/132819643?s=40&amp;v=4</avatar>
-          <name>nimbleghost</name>
-          <url>https://github.com/nimbleghost</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8421688?s=40&amp;v=4</avatar>
-          <name>wunter8</name>
-          <url>https://github.com/wunter8</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/121599022?s=40&amp;v=4</avatar>
-          <name>costowell</name>
-          <url>https://github.com/costowell</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>BaaRai/ARTEX</title>
-      <link>https://github.com/BaaRai/ARTEX</link>
-      <description>Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.</description>
-      <guid>https://github.com/BaaRai/ARTEX</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>62,096</stars>
-      <forks>22,446</forks>
-      <addStars>9,295</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4</avatar>
-          <name>BaaRai</name>
-          <url>https://github.com/BaaRai</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/53844290?s=40&amp;v=4</avatar>
-          <name>Autumn-27</name>
-          <url>https://github.com/Autumn-27</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/87436029?s=40&amp;v=4</avatar>
-          <name>sisantaChhatoi</name>
-          <url>https://github.com/sisantaChhatoi</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5894477?s=40&amp;v=4</avatar>
-          <name>renaesop</name>
-          <url>https://github.com/renaesop</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>vllm-project/semantic-router</title>
-      <link>https://github.com/vllm-project/semantic-router</link>
-      <description>An open, programmable decision layer for models and compute.</description>
-      <guid>https://github.com/vllm-project/semantic-router</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>7,109</stars>
-      <forks>1,315</forks>
-      <addStars>177</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/48784001?s=40&amp;v=4</avatar>
-          <name>Xunzhuo</name>
-          <url>https://github.com/Xunzhuo</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/101092510?s=40&amp;v=4</avatar>
-          <name>subin9</name>
-          <url>https://github.com/subin9</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7062400?s=40&amp;v=4</avatar>
-          <name>rootfs</name>
-          <url>https://github.com/rootfs</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/189140091?s=40&amp;v=4</avatar>
-          <name>Zi-Yi-Ming</name>
-          <url>https://github.com/Zi-Yi-Ming</url>
-        </contributor>
-      </contributors>
-    </item>
+    <pubDate>Sat, 02 Jan 2027 18:58:11 GMT</pubDate>
     <item>
       <title>margbug01/OpenBar</title>
       <link>https://github.com/margbug01/OpenBar</link>
@@ -229,8 +11,8 @@
       <guid>https://github.com/margbug01/OpenBar</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,398</stars>
-      <forks>278</forks>
+      <stars>1,415</stars>
+      <forks>281</forks>
       <addStars>495</addStars>
       <contributors>
         <contributor>
@@ -261,154 +43,106 @@
       </contributors>
     </item>
     <item>
-      <title>meshery/meshery</title>
-      <link>https://github.com/meshery/meshery</link>
-      <description>Meshery, the cloud native manager</description>
-      <guid>https://github.com/meshery/meshery</guid>
+      <title>hatchet-dev/hatchet</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <description>🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
+      <guid>https://github.com/hatchet-dev/hatchet</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,850</stars>
-      <forks>4,772</forks>
-      <addStars>181</addStars>
+      <stars>9,396</stars>
+      <forks>634</forks>
+      <addStars>538</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4</avatar>
-          <name>leecalcote</name>
-          <url>https://github.com/leecalcote</url>
+          <avatar>https://avatars.githubusercontent.com/u/25448214?s=40&amp;v=4</avatar>
+          <name>abelanger5</name>
+          <url>https://github.com/abelanger5</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/79860504?s=40&amp;v=4</avatar>
-          <name>MUzairS15</name>
-          <url>https://github.com/MUzairS15</url>
+          <avatar>https://avatars.githubusercontent.com/u/44219491?s=40&amp;v=4</avatar>
+          <name>mrkaye97</name>
+          <url>https://github.com/mrkaye97</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/65964225?s=40&amp;v=4</avatar>
-          <name>aabidsofi19</name>
-          <url>https://github.com/aabidsofi19</url>
+          <avatar>https://avatars.githubusercontent.com/u/17765478?s=40&amp;v=4</avatar>
+          <name>grutt</name>
+          <url>https://github.com/grutt</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/91112485?s=40&amp;v=4</avatar>
-          <name>amitamrutiya</name>
-          <url>https://github.com/amitamrutiya</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/73700530?s=40&amp;v=4</avatar>
-          <name>theBeginner86</name>
-          <url>https://github.com/theBeginner86</url>
+          <avatar>https://avatars.githubusercontent.com/u/1763885?s=40&amp;v=4</avatar>
+          <name>mnafees</name>
+          <url>https://github.com/mnafees</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>HuskerMinion/techo5</title>
-      <link>https://github.com/HuskerMinion/techo5</link>
-      <description>Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.</description>
-      <guid>https://github.com/HuskerMinion/techo5</guid>
+      <title>binwiederhier/ntfy</title>
+      <link>https://github.com/binwiederhier/ntfy</link>
+      <description>Send push notifications to your phone or desktop using PUT/POST</description>
+      <guid>https://github.com/binwiederhier/ntfy</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>2,615</stars>
-      <forks>312</forks>
-      <addStars>391</addStars>
+      <stars>36,897</stars>
+      <forks>1,894</forks>
+      <addStars>349</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4</avatar>
-          <name>HuskerMinion</name>
-          <url>https://github.com/HuskerMinion</url>
+          <avatar>https://avatars.githubusercontent.com/u/664597?s=40&amp;v=4</avatar>
+          <name>binwiederhier</name>
+          <url>https://github.com/binwiederhier</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/121130758?s=40&amp;v=4</avatar>
-          <name>SwayneManor</name>
-          <url>https://github.com/SwayneManor</url>
+          <avatar>https://avatars.githubusercontent.com/u/132819643?s=40&amp;v=4</avatar>
+          <name>nimbleghost</name>
+          <url>https://github.com/nimbleghost</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/11352538?s=40&amp;v=4</avatar>
-          <name>nuno407</name>
-          <url>https://github.com/nuno407</url>
+          <avatar>https://avatars.githubusercontent.com/u/8421688?s=40&amp;v=4</avatar>
+          <name>wunter8</name>
+          <url>https://github.com/wunter8</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/54080913?s=40&amp;v=4</avatar>
-          <name>Uthrom</name>
-          <url>https://github.com/Uthrom</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/8182532?s=40&amp;v=4</avatar>
-          <name>gitze</name>
-          <url>https://github.com/gitze</url>
+          <avatar>https://avatars.githubusercontent.com/u/121599022?s=40&amp;v=4</avatar>
+          <name>costowell</name>
+          <url>https://github.com/costowell</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>google/osv-scanner</title>
-      <link>https://github.com/google/osv-scanner</link>
-      <description>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</description>
-      <guid>https://github.com/google/osv-scanner</guid>
+      <title>armanlife/arman-vpn-client</title>
+      <link>https://github.com/armanlife/arman-vpn-client</link>
+      <description>Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.</description>
+      <guid>https://github.com/armanlife/arman-vpn-client</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,747</stars>
-      <forks>984</forks>
-      <addStars>507</addStars>
+      <stars>3,735</stars>
+      <forks>212</forks>
+      <addStars>1,325</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3151613?s=40&amp;v=4</avatar>
-          <name>G-Rath</name>
-          <url>https://github.com/G-Rath</url>
+          <avatar>https://avatars.githubusercontent.com/u/33343170?s=40&amp;v=4</avatar>
+          <name>armanlife</name>
+          <url>https://github.com/armanlife</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/106129829?s=40&amp;v=4</avatar>
-          <name>another-rex</name>
-          <url>https://github.com/another-rex</url>
+          <avatar>https://avatars.githubusercontent.com/u/81646149?s=40&amp;v=4</avatar>
+          <name>EVOL-ution</name>
+          <url>https://github.com/EVOL-ution</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4</avatar>
-          <name>renovate-bot</name>
-          <url>https://github.com/renovate-bot</url>
+          <avatar>https://avatars.githubusercontent.com/u/47793698?s=40&amp;v=4</avatar>
+          <name>hosni</name>
+          <url>https://github.com/hosni</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/80022306?s=40&amp;v=4</avatar>
-          <name>osv-robot</name>
-          <url>https://github.com/osv-robot</url>
+          <avatar>https://avatars.githubusercontent.com/u/213623030?s=40&amp;v=4</avatar>
+          <name>mehdichamani</name>
+          <url>https://github.com/mehdichamani</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/72771658?s=40&amp;v=4</avatar>
-          <name>cuixq</name>
-          <url>https://github.com/cuixq</url>
-        </contributor>
-      </contributors>
-    </item>
-    <item>
-      <title>misakano7545/workbuddy2api-panel</title>
-      <link>https://github.com/misakano7545/workbuddy2api-panel</link>
-      <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
-      <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
-      <language>Go</language>
-      <languageColor>#00ADD8</languageColor>
-      <stars>2,613</stars>
-      <forks>631</forks>
-      <addStars>274</addStars>
-      <contributors>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4</avatar>
-          <name>misakano7545</name>
-          <url>https://github.com/misakano7545</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/49717738?s=40&amp;v=4</avatar>
-          <name>linguo2625469</name>
-          <url>https://github.com/linguo2625469</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/271688242?s=40&amp;v=4</avatar>
-          <name>TYCT-tyct</name>
-          <url>https://github.com/TYCT-tyct</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/160254324?s=40&amp;v=4</avatar>
-          <name>SunshineR04</name>
-          <url>https://github.com/SunshineR04</url>
-        </contributor>
-        <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/75309282?s=40&amp;v=4</avatar>
-          <name>ptrel1</name>
-          <url>https://github.com/ptrel1</url>
+          <avatar>https://avatars.githubusercontent.com/u/230074674?s=40&amp;v=4</avatar>
+          <name>EbiDevSharp</name>
+          <url>https://github.com/EbiDevSharp</url>
         </contributor>
       </contributors>
     </item>
@@ -419,8 +153,8 @@
       <guid>https://github.com/Silo-Server/silo-server</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>1,708</stars>
-      <forks>169</forks>
+      <stars>1,718</stars>
+      <forks>170</forks>
       <addStars>140</addStars>
       <contributors>
         <contributor>
@@ -451,73 +185,225 @@
       </contributors>
     </item>
     <item>
-      <title>hatchet-dev/hatchet</title>
-      <link>https://github.com/hatchet-dev/hatchet</link>
-      <description>🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
-      <guid>https://github.com/hatchet-dev/hatchet</guid>
+      <title>infiniflow/ragflow</title>
+      <link>https://github.com/infiniflow/ragflow</link>
+      <description>RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</description>
+      <guid>https://github.com/infiniflow/ragflow</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>9,234</stars>
-      <forks>626</forks>
-      <addStars>538</addStars>
+      <stars>97,580</stars>
+      <forks>11,989</forks>
+      <addStars>1,707</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/25448214?s=40&amp;v=4</avatar>
-          <name>abelanger5</name>
-          <url>https://github.com/abelanger5</url>
+          <avatar>https://avatars.githubusercontent.com/u/8089971?s=40&amp;v=4</avatar>
+          <name>cike8899</name>
+          <url>https://github.com/cike8899</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/44219491?s=40&amp;v=4</avatar>
-          <name>mrkaye97</name>
-          <url>https://github.com/mrkaye97</url>
+          <avatar>https://avatars.githubusercontent.com/u/12318111?s=40&amp;v=4</avatar>
+          <name>KevinHuSh</name>
+          <url>https://github.com/KevinHuSh</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17765478?s=40&amp;v=4</avatar>
-          <name>grutt</name>
-          <url>https://github.com/grutt</url>
+          <avatar>https://avatars.githubusercontent.com/u/33142505?s=40&amp;v=4</avatar>
+          <name>JinHai-CN</name>
+          <url>https://github.com/JinHai-CN</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1763885?s=40&amp;v=4</avatar>
-          <name>mnafees</name>
-          <url>https://github.com/mnafees</url>
+          <avatar>https://avatars.githubusercontent.com/u/20180003?s=40&amp;v=4</avatar>
+          <name>chanx88</name>
+          <url>https://github.com/chanx88</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/15903574?s=40&amp;v=4</avatar>
+          <name>wangq8</name>
+          <url>https://github.com/wangq8</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>netbirdio/netbird</title>
-      <link>https://github.com/netbirdio/netbird</link>
-      <description>NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®</description>
-      <guid>https://github.com/netbirdio/netbird</guid>
+      <title>alibaba/open-code-review</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <description>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</description>
+      <guid>https://github.com/alibaba/open-code-review</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>32,512</stars>
-      <forks>2,013</forks>
-      <addStars>421</addStars>
+      <stars>62,539</stars>
+      <forks>4,874</forks>
+      <addStars>1,385</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7747744?s=40&amp;v=4</avatar>
-          <name>mlsmaycon</name>
-          <url>https://github.com/mlsmaycon</url>
+          <avatar>https://avatars.githubusercontent.com/u/254839944?s=40&amp;v=4</avatar>
+          <name>lizhengfeng101</name>
+          <url>https://github.com/lizhengfeng101</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/32096965?s=40&amp;v=4</avatar>
-          <name>pascal-fischer</name>
-          <url>https://github.com/pascal-fischer</url>
+          <avatar>https://avatars.githubusercontent.com/u/149216116?s=40&amp;v=4</avatar>
+          <name>wu21-web</name>
+          <url>https://github.com/wu21-web</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/17948409?s=40&amp;v=4</avatar>
-          <name>lixmal</name>
-          <url>https://github.com/lixmal</url>
+          <avatar>https://avatars.githubusercontent.com/u/16241795?s=40&amp;v=4</avatar>
+          <name>chethanuk</name>
+          <url>https://github.com/chethanuk</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/700848?s=40&amp;v=4</avatar>
-          <name>braginini</name>
-          <url>https://github.com/braginini</url>
+          <avatar>https://avatars.githubusercontent.com/u/267806965?s=40&amp;v=4</avatar>
+          <name>Qiyuanqiii</name>
+          <url>https://github.com/Qiyuanqiii</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/7756831?s=40&amp;v=4</avatar>
-          <name>pappz</name>
-          <url>https://github.com/pappz</url>
+          <avatar>https://avatars.githubusercontent.com/u/61303077?s=40&amp;v=4</avatar>
+          <name>stay-foolish-forever</name>
+          <url>https://github.com/stay-foolish-forever</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>BaaRai/ARTEX</title>
+      <link>https://github.com/BaaRai/ARTEX</link>
+      <description>Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.</description>
+      <guid>https://github.com/BaaRai/ARTEX</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>62,648</stars>
+      <forks>22,631</forks>
+      <addStars>9,295</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/130491490?s=40&amp;v=4</avatar>
+          <name>BaaRai</name>
+          <url>https://github.com/BaaRai</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/53844290?s=40&amp;v=4</avatar>
+          <name>Autumn-27</name>
+          <url>https://github.com/Autumn-27</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/87436029?s=40&amp;v=4</avatar>
+          <name>sisantaChhatoi</name>
+          <url>https://github.com/sisantaChhatoi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5894477?s=40&amp;v=4</avatar>
+          <name>renaesop</name>
+          <url>https://github.com/renaesop</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>meshery/meshery</title>
+      <link>https://github.com/meshery/meshery</link>
+      <description>Meshery, the cloud native manager</description>
+      <guid>https://github.com/meshery/meshery</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>12,863</stars>
+      <forks>4,791</forks>
+      <addStars>181</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7570704?s=40&amp;v=4</avatar>
+          <name>leecalcote</name>
+          <url>https://github.com/leecalcote</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/79860504?s=40&amp;v=4</avatar>
+          <name>MUzairS15</name>
+          <url>https://github.com/MUzairS15</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/65964225?s=40&amp;v=4</avatar>
+          <name>aabidsofi19</name>
+          <url>https://github.com/aabidsofi19</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/91112485?s=40&amp;v=4</avatar>
+          <name>amitamrutiya</name>
+          <url>https://github.com/amitamrutiya</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/73700530?s=40&amp;v=4</avatar>
+          <name>theBeginner86</name>
+          <url>https://github.com/theBeginner86</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>google/osv-scanner</title>
+      <link>https://github.com/google/osv-scanner</link>
+      <description>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</description>
+      <guid>https://github.com/google/osv-scanner</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>12,826</stars>
+      <forks>992</forks>
+      <addStars>507</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3151613?s=40&amp;v=4</avatar>
+          <name>G-Rath</name>
+          <url>https://github.com/G-Rath</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/106129829?s=40&amp;v=4</avatar>
+          <name>another-rex</name>
+          <url>https://github.com/another-rex</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/25180681?s=40&amp;v=4</avatar>
+          <name>renovate-bot</name>
+          <url>https://github.com/renovate-bot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/80022306?s=40&amp;v=4</avatar>
+          <name>osv-robot</name>
+          <url>https://github.com/osv-robot</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/72771658?s=40&amp;v=4</avatar>
+          <name>cuixq</name>
+          <url>https://github.com/cuixq</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>vllm-project/semantic-router</title>
+      <link>https://github.com/vllm-project/semantic-router</link>
+      <description>An open, programmable decision layer for models and compute.</description>
+      <guid>https://github.com/vllm-project/semantic-router</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>7,120</stars>
+      <forks>1,318</forks>
+      <addStars>177</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/48784001?s=40&amp;v=4</avatar>
+          <name>Xunzhuo</name>
+          <url>https://github.com/Xunzhuo</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/101092510?s=40&amp;v=4</avatar>
+          <name>subin9</name>
+          <url>https://github.com/subin9</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7062400?s=40&amp;v=4</avatar>
+          <name>rootfs</name>
+          <url>https://github.com/rootfs</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/189140091?s=40&amp;v=4</avatar>
+          <name>Zi-Yi-Ming</name>
+          <url>https://github.com/Zi-Yi-Ming</url>
         </contributor>
       </contributors>
     </item>
@@ -528,8 +414,8 @@
       <guid>https://github.com/google-gemini/gemini-api-cli</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,477</stars>
-      <forks>485</forks>
+      <stars>6,527</stars>
+      <forks>487</forks>
       <addStars>661</addStars>
       <contributors>
         <contributor>
@@ -560,106 +446,187 @@
       </contributors>
     </item>
     <item>
-      <title>ethereum/go-ethereum</title>
-      <link>https://github.com/ethereum/go-ethereum</link>
-      <description>Go implementation of the Ethereum protocol</description>
-      <guid>https://github.com/ethereum/go-ethereum</guid>
+      <title>t8y2/motty</title>
+      <link>https://github.com/t8y2/motty</link>
+      <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
+      <guid>https://github.com/t8y2/motty</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>51,528</stars>
-      <forks>22,100</forks>
-      <addStars>27</addStars>
+      <stars>7,388</stars>
+      <forks>663</forks>
+      <addStars>1,582</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6264126?s=40&amp;v=4</avatar>
-          <name>obscuren</name>
-          <url>https://github.com/obscuren</url>
+          <avatar>https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4</avatar>
+          <name>t8y2</name>
+          <url>https://github.com/t8y2</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/129561?s=40&amp;v=4</avatar>
-          <name>karalabe</name>
-          <url>https://github.com/karalabe</url>
+          <avatar>https://avatars.githubusercontent.com/u/241120292?s=40&amp;v=4</avatar>
+          <name>DeanCen</name>
+          <url>https://github.com/DeanCen</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/6915?s=40&amp;v=4</avatar>
-          <name>fjl</name>
-          <url>https://github.com/fjl</url>
+          <avatar>https://avatars.githubusercontent.com/u/71426102?s=40&amp;v=4</avatar>
+          <name>Ezreal-byte</name>
+          <url>https://github.com/Ezreal-byte</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/142290?s=40&amp;v=4</avatar>
-          <name>holiman</name>
-          <url>https://github.com/holiman</url>
+          <avatar>https://avatars.githubusercontent.com/u/3860625?s=40&amp;v=4</avatar>
+          <name>docooler</name>
+          <url>https://github.com/docooler</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/5959481?s=40&amp;v=4</avatar>
-          <name>rjl493456442</name>
-          <url>https://github.com/rjl493456442</url>
+          <avatar>https://avatars.githubusercontent.com/u/37362567?s=40&amp;v=4</avatar>
+          <name>ken0912</name>
+          <url>https://github.com/ken0912</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>danielmiessler/Fabric</title>
-      <link>https://github.com/danielmiessler/Fabric</link>
-      <description>Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowdsourced set of AI prompts that can be used anywhere.</description>
-      <guid>https://github.com/danielmiessler/Fabric</guid>
+      <title>HuskerMinion/techo5</title>
+      <link>https://github.com/HuskerMinion/techo5</link>
+      <description>Open firmware for Amazon Echo Shows, the Echo Spot and other smart displays: Alpine Linux instead of Fire OS, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word and signed A/B updates.</description>
+      <guid>https://github.com/HuskerMinion/techo5</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>45,057</stars>
-      <forks>4,485</forks>
-      <addStars>69</addStars>
+      <stars>2,637</stars>
+      <forks>316</forks>
+      <addStars>391</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/1226059?s=40&amp;v=4</avatar>
-          <name>ksylvan</name>
-          <url>https://github.com/ksylvan</url>
+          <avatar>https://avatars.githubusercontent.com/u/28571744?s=40&amp;v=4</avatar>
+          <name>HuskerMinion</name>
+          <url>https://github.com/HuskerMinion</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/50654?s=40&amp;v=4</avatar>
-          <name>danielmiessler</name>
-          <url>https://github.com/danielmiessler</url>
+          <avatar>https://avatars.githubusercontent.com/u/121130758?s=40&amp;v=4</avatar>
+          <name>SwayneManor</name>
+          <url>https://github.com/SwayneManor</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/609363?s=40&amp;v=4</avatar>
-          <name>eugeis</name>
-          <url>https://github.com/eugeis</url>
+          <avatar>https://avatars.githubusercontent.com/u/11352538?s=40&amp;v=4</avatar>
+          <name>nuno407</name>
+          <url>https://github.com/nuno407</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
-          <name>claude</name>
-          <url>https://github.com/claude</url>
+          <avatar>https://avatars.githubusercontent.com/u/54080913?s=40&amp;v=4</avatar>
+          <name>Uthrom</name>
+          <url>https://github.com/Uthrom</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8182532?s=40&amp;v=4</avatar>
+          <name>gitze</name>
+          <url>https://github.com/gitze</url>
         </contributor>
       </contributors>
     </item>
     <item>
-      <title>gin-gonic/gin</title>
-      <link>https://github.com/gin-gonic/gin</link>
-      <description>Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.</description>
-      <guid>https://github.com/gin-gonic/gin</guid>
+      <title>89luca89/distrobox</title>
+      <link>https://github.com/89luca89/distrobox</link>
+      <description>Use any linux distribution inside your terminal. Enable both backward and forward compatibility with software and freedom to use whatever distribution you’re more comfortable with. Mirror available at: https://gitlab.com/89luca89/distrobox</description>
+      <guid>https://github.com/89luca89/distrobox</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>89,920</stars>
-      <forks>8,931</forks>
-      <addStars>131</addStars>
+      <stars>13,414</stars>
+      <forks>586</forks>
+      <addStars>137</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/127379?s=40&amp;v=4</avatar>
-          <name>manucorporat</name>
-          <url>https://github.com/manucorporat</url>
+          <avatar>https://avatars.githubusercontent.com/u/598882?s=40&amp;v=4</avatar>
+          <name>89luca89</name>
+          <url>https://github.com/89luca89</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/21979?s=40&amp;v=4</avatar>
-          <name>appleboy</name>
-          <url>https://github.com/appleboy</url>
+          <avatar>https://avatars.githubusercontent.com/u/65916846?s=40&amp;v=4</avatar>
+          <name>actions-user</name>
+          <url>https://github.com/actions-user</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/2457529?s=40&amp;v=4</avatar>
-          <name>javierprovecho</name>
-          <url>https://github.com/javierprovecho</url>
+          <avatar>https://avatars.githubusercontent.com/u/20770?s=40&amp;v=4</avatar>
+          <name>dottorblaster</name>
+          <url>https://github.com/dottorblaster</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/4488261?s=40&amp;v=4</avatar>
-          <name>thinkerou</name>
-          <url>https://github.com/thinkerou</url>
+          <avatar>https://avatars.githubusercontent.com/u/265564?s=40&amp;v=4</avatar>
+          <name>balanza</name>
+          <url>https://github.com/balanza</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>misakano7545/workbuddy2api-panel</title>
+      <link>https://github.com/misakano7545/workbuddy2api-panel</link>
+      <description>把腾讯WorkBuddy账号变成 OpenAI 兼容 API 的多账号网关，同时自动完成任务中心全部任务，附 Web 管理面板（账号池可视化 / 积分任务 / 配置热更新）。基于 Sliverkiss/workbuddy2api 的增强分支</description>
+      <guid>https://github.com/misakano7545/workbuddy2api-panel</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>2,627</stars>
+      <forks>633</forks>
+      <addStars>274</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/168344685?s=40&amp;v=4</avatar>
+          <name>misakano7545</name>
+          <url>https://github.com/misakano7545</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/49717738?s=40&amp;v=4</avatar>
+          <name>linguo2625469</name>
+          <url>https://github.com/linguo2625469</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/271688242?s=40&amp;v=4</avatar>
+          <name>TYCT-tyct</name>
+          <url>https://github.com/TYCT-tyct</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/160254324?s=40&amp;v=4</avatar>
+          <name>SunshineR04</name>
+          <url>https://github.com/SunshineR04</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/75309282?s=40&amp;v=4</avatar>
+          <name>ptrel1</name>
+          <url>https://github.com/ptrel1</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>netbirdio/netbird</title>
+      <link>https://github.com/netbirdio/netbird</link>
+      <description>NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®</description>
+      <guid>https://github.com/netbirdio/netbird</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>32,526</stars>
+      <forks>2,014</forks>
+      <addStars>421</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7747744?s=40&amp;v=4</avatar>
+          <name>mlsmaycon</name>
+          <url>https://github.com/mlsmaycon</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/32096965?s=40&amp;v=4</avatar>
+          <name>pascal-fischer</name>
+          <url>https://github.com/pascal-fischer</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/17948409?s=40&amp;v=4</avatar>
+          <name>lixmal</name>
+          <url>https://github.com/lixmal</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/700848?s=40&amp;v=4</avatar>
+          <name>braginini</name>
+          <url>https://github.com/braginini</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/7756831?s=40&amp;v=4</avatar>
+          <name>pappz</name>
+          <url>https://github.com/pappz</url>
         </contributor>
       </contributors>
     </item>
@@ -670,8 +637,8 @@
       <guid>https://github.com/superplanehq/superplane</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>11,414</stars>
-      <forks>813</forks>
+      <stars>11,479</stars>
+      <forks>818</forks>
       <addStars>754</addStars>
       <contributors>
         <contributor>
@@ -698,6 +665,100 @@
           <avatar>https://avatars.githubusercontent.com/u/12387728?s=40&amp;v=4</avatar>
           <name>lucaspin</name>
           <url>https://github.com/lucaspin</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>prometheus/prometheus</title>
+      <link>https://github.com/prometheus/prometheus</link>
+      <description>The Prometheus monitoring system and time series database.</description>
+      <guid>https://github.com/prometheus/prometheus</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>68,643</stars>
+      <forks>11,269</forks>
+      <addStars>222</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4948210?s=40&amp;v=4</avatar>
+          <name>fabxc</name>
+          <url>https://github.com/fabxc</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/538008?s=40&amp;v=4</avatar>
+          <name>juliusv</name>
+          <url>https://github.com/juliusv</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5609886?s=40&amp;v=4</avatar>
+          <name>beorn7</name>
+          <url>https://github.com/beorn7</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/8125524?s=40&amp;v=4</avatar>
+          <name>bboreham</name>
+          <url>https://github.com/bboreham</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>gin-gonic/gin</title>
+      <link>https://github.com/gin-gonic/gin</link>
+      <description>Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 40 times faster—thanks to httprouter. Gin is designed for building REST APIs, web applications, and microservices.</description>
+      <guid>https://github.com/gin-gonic/gin</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>89,923</stars>
+      <forks>8,933</forks>
+      <addStars>131</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/127379?s=40&amp;v=4</avatar>
+          <name>manucorporat</name>
+          <url>https://github.com/manucorporat</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/21979?s=40&amp;v=4</avatar>
+          <name>appleboy</name>
+          <url>https://github.com/appleboy</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2457529?s=40&amp;v=4</avatar>
+          <name>javierprovecho</name>
+          <url>https://github.com/javierprovecho</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/4488261?s=40&amp;v=4</avatar>
+          <name>thinkerou</name>
+          <url>https://github.com/thinkerou</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>strelov1/freehire</title>
+      <link>https://github.com/strelov1/freehire</link>
+      <description>Free, open-source search engine for tech jobs from company career boards. Crawlers, API, MCP server, web app and browser extension.</description>
+      <guid>https://github.com/strelov1/freehire</guid>
+      <language>Go</language>
+      <languageColor>#00ADD8</languageColor>
+      <stars>4,358</stars>
+      <forks>460</forks>
+      <addStars>173</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/10761735?s=40&amp;v=4</avatar>
+          <name>strelov1</name>
+          <url>https://github.com/strelov1</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/81847?s=40&amp;v=4</avatar>
+          <name>claude</name>
+          <url>https://github.com/claude</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/307978323?s=40&amp;v=4</avatar>
+          <name>superplaneagent</name>
+          <url>https://github.com/superplaneagent</url>
         </contributor>
       </contributors>
     </item>

@@ -2,53 +2,16 @@
   "title": "GitHub Typescript Languages Weekly Trending",
   "description": "Weekly Trending of Typescript Languages in GitHub",
   "link": "https://github.com/usedigestinc/github-trending-api",
-  "pubDate": "Sat, 02 Jan 2027 07:46:04 GMT",
+  "pubDate": "Sat, 02 Jan 2027 18:58:11 GMT",
   "items": [
-    {
-      "title": "anhao/ai-pose-gallery-zh",
-      "url": "https://github.com/anhao/ai-pose-gallery-zh",
-      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "14,062",
-      "forks": "3,510",
-      "addStars": "2,851",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/9844218?s=40&v=4",
-          "name": "anhao",
-          "url": "https://github.com/anhao"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/102267145?s=40&v=4",
-          "name": "H-Bole",
-          "url": "https://github.com/H-Bole"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/120086134?s=40&v=4",
-          "name": "hamr-hub",
-          "url": "https://github.com/hamr-hub"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/145816002?s=40&v=4",
-          "name": "woaibiancheng111",
-          "url": "https://github.com/woaibiancheng111"
-        }
-      ]
-    },
     {
       "title": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "10,418",
-      "forks": "737",
+      "stars": "10,981",
+      "forks": "765",
       "addStars": "3,557",
       "contributors": [
         {
@@ -79,19 +42,29 @@
       ]
     },
     {
-      "title": "anthropics/claude-code-action",
-      "url": "https://github.com/anthropics/claude-code-action",
-      "description": "",
+      "title": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "11,350",
-      "forks": "2,458",
-      "addStars": "641",
+      "stars": "14,206",
+      "forks": "3,529",
+      "addStars": "2,851",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/65916846?s=40&v=4",
-          "name": "actions-user",
-          "url": "https://github.com/actions-user"
+          "avatar": "https://avatars.githubusercontent.com/u/9844218?s=40&v=4",
+          "name": "anhao",
+          "url": "https://github.com/anhao"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/102267145?s=40&v=4",
+          "name": "H-Bole",
+          "url": "https://github.com/H-Bole"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/120086134?s=40&v=4",
+          "name": "hamr-hub",
+          "url": "https://github.com/hamr-hub"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -99,31 +72,21 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/178951676?s=40&v=4",
-          "name": "ashwin-ant",
-          "url": "https://github.com/ashwin-ant"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/8000722?s=40&v=4",
-          "name": "mhegazy",
-          "url": "https://github.com/mhegazy"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11431944?s=40&v=4",
-          "name": "ltawfik",
-          "url": "https://github.com/ltawfik"
+          "avatar": "https://avatars.githubusercontent.com/u/145816002?s=40&v=4",
+          "name": "woaibiancheng111",
+          "url": "https://github.com/woaibiancheng111"
         }
       ]
     },
     {
-      "title": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "title": "agegr/pi-web",
+      "url": "https://github.com/agegr/pi-web",
+      "description": "Web UI for the pi coding agent",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "17,448",
-      "forks": "1,130",
-      "addStars": "4,557",
+      "stars": "10,012",
+      "forks": "1,502",
+      "addStars": "857",
       "contributors": [
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -131,19 +94,24 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
-          "name": "Leonxlnx",
-          "url": "https://github.com/Leonxlnx"
+          "avatar": "https://avatars.githubusercontent.com/u/12794925?s=40&v=4",
+          "name": "agegr",
+          "url": "https://github.com/agegr"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&v=4",
-          "name": "ThomasKirst",
-          "url": "https://github.com/ThomasKirst"
+          "avatar": "https://avatars.githubusercontent.com/u/190373053?s=40&v=4",
+          "name": "shani-singh1",
+          "url": "https://github.com/shani-singh1"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&v=4",
-          "name": "mogheess",
-          "url": "https://github.com/mogheess"
+          "avatar": "https://avatars.githubusercontent.com/u/143140385?s=40&v=4",
+          "name": "Zhangs-11",
+          "url": "https://github.com/Zhangs-11"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
+          "name": "cursoragent",
+          "url": "https://github.com/cursoragent"
         }
       ]
     },
@@ -153,8 +121,8 @@
       "description": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "98,968",
-      "forks": "15,897",
+      "stars": "99,178",
+      "forks": "15,938",
       "addStars": "2,527",
       "contributors": [
         {
@@ -185,76 +153,34 @@
       ]
     },
     {
-      "title": "cloudflare/kitesurf",
-      "url": "https://github.com/cloudflare/kitesurf",
-      "description": "Kitesurf is an experimental browser engine that runs on Cloudflare Workers.",
+      "title": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "3,424",
-      "forks": "218",
-      "addStars": "442",
+      "stars": "17,644",
+      "forks": "1,142",
+      "addStars": "4,557",
       "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/116907804?s=40&v=4",
-          "name": "BernardoPe",
-          "url": "https://github.com/BernardoPe"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1374559?s=40&v=4",
-          "name": "ruifigueira",
-          "url": "https://github.com/ruifigueira"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24589619?s=40&v=4",
-          "name": "LuisDuarte1",
-          "url": "https://github.com/LuisDuarte1"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14289?s=40&v=4",
-          "name": "celso",
-          "url": "https://github.com/celso"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6400000?s=40&v=4",
-          "name": "jonnyparris",
-          "url": "https://github.com/jonnyparris"
-        }
-      ]
-    },
-    {
-      "title": "Bennettxai/FounderOS",
-      "url": "https://github.com/Bennettxai/FounderOS",
-      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
-      "language": "TypeScript",
-      "languageColor": "#3178c6",
-      "stars": "3,575",
-      "forks": "799",
-      "addStars": "1,145",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/203468938?s=40&v=4",
-          "name": "Bennettxai",
-          "url": "https://github.com/Bennettxai"
-        },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
           "name": "claude",
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/266376606?s=40&v=4",
-          "name": "brodyautomates",
-          "url": "https://github.com/brodyautomates"
+          "avatar": "https://avatars.githubusercontent.com/u/219127460?s=40&v=4",
+          "name": "Leonxlnx",
+          "url": "https://github.com/Leonxlnx"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/90073564?s=40&v=4",
-          "name": "Alphanace",
-          "url": "https://github.com/Alphanace"
+          "avatar": "https://avatars.githubusercontent.com/u/4458383?s=40&v=4",
+          "name": "ThomasKirst",
+          "url": "https://github.com/ThomasKirst"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/144286463?s=40&v=4",
-          "name": "mind-g0",
-          "url": "https://github.com/mind-g0"
+          "avatar": "https://avatars.githubusercontent.com/u/49838847?s=40&v=4",
+          "name": "mogheess",
+          "url": "https://github.com/mogheess"
         }
       ]
     },
@@ -264,8 +190,8 @@
       "description": "User friendly sideloader",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "6,637",
-      "forks": "520",
+      "stars": "6,648",
+      "forks": "521",
       "addStars": "379",
       "contributors": [
         {
@@ -296,13 +222,50 @@
       ]
     },
     {
+      "title": "Bennettxai/FounderOS",
+      "url": "https://github.com/Bennettxai/FounderOS",
+      "description": "An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "3,640",
+      "forks": "814",
+      "addStars": "1,145",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/203468938?s=40&v=4",
+          "name": "Bennettxai",
+          "url": "https://github.com/Bennettxai"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/266376606?s=40&v=4",
+          "name": "brodyautomates",
+          "url": "https://github.com/brodyautomates"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/90073564?s=40&v=4",
+          "name": "Alphanace",
+          "url": "https://github.com/Alphanace"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/144286463?s=40&v=4",
+          "name": "mind-g0",
+          "url": "https://github.com/mind-g0"
+        }
+      ]
+    },
+    {
       "title": "cursor/plugins",
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "34,599",
-      "forks": "3,683",
+      "stars": "34,836",
+      "forks": "3,711",
       "addStars": "6,667",
       "contributors": [
         {
@@ -338,8 +301,8 @@
       "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "118,407",
-      "forks": "11,667",
+      "stars": "118,820",
+      "forks": "11,748",
       "addStars": "4,474",
       "contributors": [
         {
@@ -370,29 +333,51 @@
       ]
     },
     {
-      "title": "stablyai/orca",
-      "url": "https://github.com/stablyai/orca",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "title": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "230,447",
-      "forks": "15,103",
-      "addStars": "17,005",
+      "stars": "229,206",
+      "forks": "11,978",
+      "addStars": "4,902",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/4138956?s=40&v=4",
-          "name": "nwparker",
-          "url": "https://github.com/nwparker"
+          "avatar": "https://avatars.githubusercontent.com/u/66118807?s=40&v=4",
+          "name": "mogery",
+          "url": "https://github.com/mogery"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/79079362?s=40&v=4",
-          "name": "brennanb2025",
-          "url": "https://github.com/brennanb2025"
+          "avatar": "https://avatars.githubusercontent.com/u/20311743?s=40&v=4",
+          "name": "nickscamara",
+          "url": "https://github.com/nickscamara"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6427696?s=40&v=4",
-          "name": "AmethystLiang",
-          "url": "https://github.com/AmethystLiang"
+          "avatar": "https://avatars.githubusercontent.com/u/150964962?s=40&v=4",
+          "name": "rafaelsideguide",
+          "url": "https://github.com/rafaelsideguide"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1450169?s=40&v=4",
+          "name": "abimaelmartell",
+          "url": "https://github.com/abimaelmartell"
+        }
+      ]
+    },
+    {
+      "title": "EthanYoQ/Pagekin",
+      "url": "https://github.com/EthanYoQ/Pagekin",
+      "description": "书童 Pagekin，免费 AI 小说写作软件，适合长篇小说和网文写作。Free, open-source AI novel writing software for Windows and macOS. 用章节蓝图、人物时间线和伏笔追踪推进连载，支持续写、审稿和修稿。作品存在本机，模型自行配置。Pagekin (formerly AI Novel Writer) helps you plan and revise long-form fiction and web novels. Bring your own model. 觉得有用请点右上角 ⭐ Star。If it helps, please star the repo.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "4,220",
+      "forks": "469",
+      "addStars": "671",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/257484394?s=40&v=4",
+          "name": "EthanYoQ",
+          "url": "https://github.com/EthanYoQ"
         },
         {
           "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
@@ -400,46 +385,73 @@
           "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/97001695?s=40&v=4",
-          "name": "AmoabaKelvin",
-          "url": "https://github.com/AmoabaKelvin"
+          "avatar": "https://avatars.githubusercontent.com/u/131697961?s=40&v=4",
+          "name": "Burakceliks",
+          "url": "https://github.com/Burakceliks"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/188015371?s=40&v=4",
+          "name": "plolpl789",
+          "url": "https://github.com/plolpl789"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6883957?s=40&v=4",
+          "name": "mymusise",
+          "url": "https://github.com/mymusise"
         }
       ]
     },
     {
-      "title": "Ikaleio/dubias",
-      "url": "https://github.com/Ikaleio/dubias",
-      "description": "Model fingerprint detection with a shared Web and Bun CLI reference bank",
+      "title": "seerr-team/seerr",
+      "url": "https://github.com/seerr-team/seerr",
+      "description": "Open-source media request and discovery manager for Jellyfin, Plex, and Emby.",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "9,361",
-      "forks": "253",
-      "addStars": "1,715",
+      "stars": "13,725",
+      "forks": "1,220",
+      "addStars": "95",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/48874489?s=40&v=4",
-          "name": "Ikaleio",
-          "url": "https://github.com/Ikaleio"
+          "avatar": "https://avatars.githubusercontent.com/u/234213?s=40&v=4",
+          "name": "sct",
+          "url": "https://github.com/sct"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/180387319?s=40&v=4",
-          "name": "Alice39s",
-          "url": "https://github.com/Alice39s"
+          "avatar": "https://avatars.githubusercontent.com/u/98979876?s=40&v=4",
+          "name": "fallenbagel",
+          "url": "https://github.com/fallenbagel"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/61079068?s=40&v=4",
-          "name": "MiaM1ku",
-          "url": "https://github.com/MiaM1ku"
+          "avatar": "https://avatars.githubusercontent.com/u/52870424?s=40&v=4",
+          "name": "TheCatLady",
+          "url": "https://github.com/TheCatLady"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/87564515?s=40&v=4",
-          "name": "FengYing1314",
-          "url": "https://github.com/FengYing1314"
+          "avatar": "https://avatars.githubusercontent.com/u/37781713?s=40&v=4",
+          "name": "gauthier-th",
+          "url": "https://github.com/gauthier-th"
+        }
+      ]
+    },
+    {
+      "title": "anomalyco/models.dev",
+      "url": "https://github.com/anomalyco/models.dev",
+      "description": "An open-source database of AI models.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "8,273",
+      "forks": "2,581",
+      "addStars": "154",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/63023139?s=40&v=4",
+          "name": "rekram1-node",
+          "url": "https://github.com/rekram1-node"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/282551838?s=40&v=4",
-          "name": "heimixieb",
-          "url": "https://github.com/heimixieb"
+          "avatar": "https://avatars.githubusercontent.com/u/83515?s=40&v=4",
+          "name": "fwang",
+          "url": "https://github.com/fwang"
         }
       ]
     },
@@ -449,8 +461,8 @@
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
       "languageColor": "#3178c6",
-      "stars": "120,800",
-      "forks": "19,568",
+      "stars": "121,367",
+      "forks": "19,628",
       "addStars": "8,571",
       "contributors": [
         {
@@ -477,6 +489,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/6751787?s=40&v=4",
           "name": "t3dotgg",
           "url": "https://github.com/t3dotgg"
+        }
+      ]
+    },
+    {
+      "title": "LodyAI/Lody",
+      "url": "https://github.com/LodyAI/Lody",
+      "description": "Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.",
+      "language": "TypeScript",
+      "languageColor": "#3178c6",
+      "stars": "2,371",
+      "forks": "273",
+      "addStars": "176",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/18425020?s=40&v=4",
+          "name": "zxch3n",
+          "url": "https://github.com/zxch3n"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/30241095?s=40&v=4",
+          "name": "Leeeon233",
+          "url": "https://github.com/Leeeon233"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/62133302?s=40&v=4",
+          "name": "wibus-wee",
+          "url": "https://github.com/wibus-wee"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/235050209?s=40&v=4",
+          "name": "lody-ai",
+          "url": "https://github.com/lody-ai"
         }
       ]
     }
