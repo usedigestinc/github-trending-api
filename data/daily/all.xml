@@ -3,7 +3,7 @@
     <title>GitHub All Languages Daily Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Daily Trending of All Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 20:53:08 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 07:46:04 GMT</pubDate>
     <item>
       <title>physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,289</stars>
-      <forks>631</forks>
-      <addStars>1,568</addStars>
+      <stars>10,065</stars>
+      <forks>668</forks>
+      <addStars>1,564</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/mattpocock/skills</guid>
       <language>Shell</language>
       <languageColor>#89e051</languageColor>
-      <stars>364,597</stars>
-      <forks>30,831</forks>
-      <addStars>1,052</addStars>
+      <stars>365,255</stars>
+      <forks>30,877</forks>
+      <addStars>1,051</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28293365?s=40&amp;v=4</avatar>
@@ -77,9 +77,9 @@
       <guid>https://github.com/firecrawl/firecrawl</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>228,203</stars>
-      <forks>11,915</forks>
-      <addStars>912</addStars>
+      <stars>228,649</stars>
+      <forks>11,935</forks>
+      <addStars>909</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/66118807?s=40&amp;v=4</avatar>
@@ -110,9 +110,9 @@
       <guid>https://github.com/t8y2/motty</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>6,851</stars>
-      <forks>623</forks>
-      <addStars>160</addStars>
+      <stars>7,112</stars>
+      <forks>644</forks>
+      <addStars>124</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/77960507?s=40&amp;v=4</avatar>
@@ -148,9 +148,9 @@
       <guid>https://github.com/AlexsJones/llmfit</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>42,417</stars>
-      <forks>2,809</forks>
-      <addStars>37</addStars>
+      <stars>42,586</stars>
+      <forks>2,816</forks>
+      <addStars>45</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1235925?s=40&amp;v=4</avatar>
@@ -176,9 +176,9 @@
       <guid>https://github.com/OpenBMB/MiniCPM-o</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>28,324</stars>
-      <forks>2,228</forks>
-      <addStars>365</addStars>
+      <stars>28,447</stars>
+      <forks>2,235</forks>
+      <addStars>362</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/28106858?s=40&amp;v=4</avatar>
@@ -214,9 +214,9 @@
       <guid>https://github.com/KeygraphHQ/shannon</guid>
       <language>TypeScript</language>
       <languageColor>#3178c6</languageColor>
-      <stars>56,384</stars>
-      <forks>6,648</forks>
-      <addStars>450</addStars>
+      <stars>56,585</stars>
+      <forks>6,662</forks>
+      <addStars>444</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/178829317?s=40&amp;v=4</avatar>
@@ -252,9 +252,9 @@
       <guid>https://github.com/soxoj/maigret</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>43,625</stars>
-      <forks>3,624</forks>
-      <addStars>683</addStars>
+      <stars>43,963</stars>
+      <forks>3,640</forks>
+      <addStars>684</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/31013580?s=40&amp;v=4</avatar>
@@ -280,9 +280,9 @@
       <guid>https://github.com/google/osv-scanner</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>12,566</stars>
-      <forks>973</forks>
-      <addStars>160</addStars>
+      <stars>12,747</stars>
+      <forks>984</forks>
+      <addStars>144</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/3151613?s=40&amp;v=4</avatar>
@@ -318,9 +318,9 @@
       <guid>https://github.com/LadybirdBrowser/ladybird</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>73,563</stars>
-      <forks>3,562</forks>
-      <addStars>168</addStars>
+      <stars>73,718</stars>
+      <forks>3,566</forks>
+      <addStars>161</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/5954907?s=40&amp;v=4</avatar>
@@ -356,9 +356,9 @@
       <guid>https://github.com/unslothai/unsloth</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>86,529</stars>
-      <forks>8,123</forks>
-      <addStars>244</addStars>
+      <stars>86,710</stars>
+      <forks>8,141</forks>
+      <addStars>200</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/23090290?s=40&amp;v=4</avatar>
@@ -389,9 +389,9 @@
       <guid>https://github.com/huggingface/speech-to-speech</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>14,678</stars>
-      <forks>1,804</forks>
-      <addStars>225</addStars>
+      <stars>14,901</stars>
+      <forks>1,821</forks>
+      <addStars>195</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/9143109?s=40&amp;v=4</avatar>
@@ -427,9 +427,9 @@
       <guid>https://github.com/hatchet-dev/hatchet</guid>
       <language>Go</language>
       <languageColor>#00ADD8</languageColor>
-      <stars>9,092</stars>
-      <forks>617</forks>
-      <addStars>313</addStars>
+      <stars>9,234</stars>
+      <forks>626</forks>
+      <addStars>309</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/25448214?s=40&amp;v=4</avatar>
@@ -460,9 +460,9 @@
       <guid>https://github.com/NVIDIA/SkillEvaluator</guid>
       <language>Python</language>
       <languageColor>#3572A5</languageColor>
-      <stars>5,740</stars>
-      <forks>508</forks>
-      <addStars>153</addStars>
+      <stars>6,070</stars>
+      <forks>532</forks>
+      <addStars>177</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/32655573?s=40&amp;v=4</avatar>
@@ -498,9 +498,9 @@
       <guid>https://github.com/DavidHDev/react-bits</guid>
       <language>JavaScript</language>
       <languageColor>#f1e05a</languageColor>
-      <stars>56,546</stars>
-      <forks>2,953</forks>
-      <addStars>374</addStars>
+      <stars>56,967</stars>
+      <forks>2,970</forks>
+      <addStars>397</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/48634587?s=40&amp;v=4</avatar>

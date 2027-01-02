@@ -3,7 +3,7 @@
     <title>GitHub Rust Languages Weekly Trending</title>
     <link>https://github.com/usedigestinc/github-trending-api</link>
     <description>Weekly Trending of Rust Languages in GitHub</description>
-    <pubDate>Fri, 01 Jan 2027 20:53:08 GMT</pubDate>
+    <pubDate>Sat, 02 Jan 2027 07:46:04 GMT</pubDate>
     <item>
       <title>Ray-lea/Argus</title>
       <link>https://github.com/Ray-lea/Argus</link>
@@ -11,9 +11,9 @@
       <guid>https://github.com/Ray-lea/Argus</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>47,447</stars>
-      <forks>1,514</forks>
-      <addStars>10,673</addStars>
+      <stars>47,841</stars>
+      <forks>1,524</forks>
+      <addStars>10,417</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/101520596?s=40&amp;v=4</avatar>
@@ -49,9 +49,9 @@
       <guid>https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,292</stars>
-      <forks>631</forks>
-      <addStars>3,749</addStars>
+      <stars>10,067</stars>
+      <forks>668</forks>
+      <addStars>5,297</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/93106514?s=40&amp;v=4</avatar>
@@ -87,9 +87,9 @@
       <guid>https://github.com/servo/servo</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>39,341</stars>
-      <forks>4,034</forks>
-      <addStars>192</addStars>
+      <stars>39,347</stars>
+      <forks>4,035</forks>
+      <addStars>186</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1323194?s=40&amp;v=4</avatar>
@@ -120,9 +120,9 @@
       <guid>https://github.com/qarmin/czkawka</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>36,986</stars>
+      <stars>37,007</stars>
       <forks>1,351</forks>
-      <addStars>419</addStars>
+      <addStars>423</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/41945903?s=40&amp;v=4</avatar>
@@ -158,9 +158,9 @@
       <guid>https://github.com/pbakaus/impeccable</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>135,061</stars>
-      <forks>8,284</forks>
-      <addStars>4,241</addStars>
+      <stars>135,228</stars>
+      <forks>8,304</forks>
+      <addStars>4,281</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/43004?s=40&amp;v=4</avatar>
@@ -191,9 +191,9 @@
       <guid>https://github.com/alphaXiv/OpenResearch</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>9,928</stars>
-      <forks>730</forks>
-      <addStars>807</addStars>
+      <stars>9,961</stars>
+      <forks>731</forks>
+      <addStars>798</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/79390398?s=40&amp;v=4</avatar>
@@ -229,7 +229,7 @@
       <guid>https://github.com/eythaann/Seelen-UI</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>19,425</stars>
+      <stars>19,447</stars>
       <forks>752</forks>
       <addStars>259</addStars>
       <contributors>
@@ -257,9 +257,9 @@
       <guid>https://github.com/dimforge/rapier</guid>
       <language>Rust</language>
       <languageColor>#dea584</languageColor>
-      <stars>6,726</stars>
-      <forks>535</forks>
-      <addStars>204</addStars>
+      <stars>6,743</stars>
+      <forks>537</forks>
+      <addStars>206</addStars>
       <contributors>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/1734958?s=40&amp;v=4</avatar>
